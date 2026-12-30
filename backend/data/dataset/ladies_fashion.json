@@ -1,0 +1,2905 @@
+{
+  "category": "Ladies Fashion",
+  "product_count": 100,
+  "products": [
+    {
+      "product_id": "LF-001",
+      "name": "Black Cotton Saree 001",
+      "category": "Ladies Fashion",
+      "subcategory": "Sarees",
+      "description": "Cotton sarees in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 699,
+      "compare_at_price_inr": 840,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Black",
+        "Maroon"
+      ],
+      "stock_quantity": 5,
+      "sku": "LF-001-000",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-001.jpg",
+      "image_search_query": "Sarees Cotton Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-002",
+      "name": "Sky Blue Cotton Kurti 002",
+      "category": "Ladies Fashion",
+      "subcategory": "Kurtis",
+      "description": "Cotton kurtis in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 836,
+      "compare_at_price_inr": 1000,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Grey"
+      ],
+      "stock_quantity": 22,
+      "sku": "LF-002-029",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-002.jpg",
+      "image_search_query": "Kurtis Cotton Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-003",
+      "name": "Olive Cotton Dresse 003",
+      "category": "Ladies Fashion",
+      "subcategory": "Dresses",
+      "description": "Cotton dresses in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 973,
+      "compare_at_price_inr": 1170,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Olive",
+        "Mustard"
+      ],
+      "stock_quantity": 39,
+      "sku": "LF-003-058",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-003.jpg",
+      "image_search_query": "Dresses Cotton Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-004",
+      "name": "Pastel Pink Cotton Top 004",
+      "category": "Ladies Fashion",
+      "subcategory": "Tops",
+      "description": "Cotton tops in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1110,
+      "compare_at_price_inr": 1330,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Brown"
+      ],
+      "stock_quantity": 56,
+      "sku": "LF-004-087",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-004.jpg",
+      "image_search_query": "Tops Cotton Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-005",
+      "name": "Lavender Cotton Jean 005",
+      "category": "Ladies Fashion",
+      "subcategory": "Jeans",
+      "description": "Cotton jeans in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1247,
+      "compare_at_price_inr": 1500,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Lavender",
+        "White"
+      ],
+      "stock_quantity": 73,
+      "sku": "LF-005-116",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-005.jpg",
+      "image_search_query": "Jeans Cotton Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-006",
+      "name": "Cream Cotton Legging 006",
+      "category": "Ladies Fashion",
+      "subcategory": "Leggings",
+      "description": "Cotton leggings in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1384,
+      "compare_at_price_inr": 1660,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Cream",
+        "Red"
+      ],
+      "stock_quantity": 90,
+      "sku": "LF-006-145",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-006.jpg",
+      "image_search_query": "Leggings Cotton Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-007",
+      "name": "Navy Blue Cotton Co-ord Set 007",
+      "category": "Ladies Fashion",
+      "subcategory": "Co-ord Sets",
+      "description": "Cotton co-ord sets in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1521,
+      "compare_at_price_inr": 1830,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Beige"
+      ],
+      "stock_quantity": 11,
+      "sku": "LF-007-174",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-007.jpg",
+      "image_search_query": "Co-ord Sets Cotton Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-008",
+      "name": "Olive Cotton Ethnic Wear 008",
+      "category": "Ladies Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Cotton ethnic wear in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1658,
+      "compare_at_price_inr": 1990,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Olive",
+        "Forest Green"
+      ],
+      "stock_quantity": 28,
+      "sku": "LF-008-203",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-008.jpg",
+      "image_search_query": "Ethnic Wear Cotton Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-009",
+      "name": "Pastel Pink Cotton Skirt 009",
+      "category": "Ladies Fashion",
+      "subcategory": "Skirts",
+      "description": "Cotton skirts in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1795,
+      "compare_at_price_inr": 2150,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Teal"
+      ],
+      "stock_quantity": 45,
+      "sku": "LF-009-232",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-009.jpg",
+      "image_search_query": "Skirts Cotton Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-010",
+      "name": "Lavender Cotton Jacket 010",
+      "category": "Ladies Fashion",
+      "subcategory": "Jackets",
+      "description": "Cotton jackets in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1932,
+      "compare_at_price_inr": 2320,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Lavender",
+        "Black"
+      ],
+      "stock_quantity": 62,
+      "sku": "LF-010-261",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-010.jpg",
+      "image_search_query": "Jackets Cotton Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-011",
+      "name": "Cream Printed Saree 011",
+      "category": "Ladies Fashion",
+      "subcategory": "Sarees",
+      "description": "Printed sarees in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2069,
+      "compare_at_price_inr": 2480,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Cream",
+        "Sky Blue"
+      ],
+      "stock_quantity": 79,
+      "sku": "LF-011-290",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-011.jpg",
+      "image_search_query": "Sarees Printed Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-012",
+      "name": "Navy Blue Printed Kurti 012",
+      "category": "Ladies Fashion",
+      "subcategory": "Kurtis",
+      "description": "Printed kurtis in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2206,
+      "compare_at_price_inr": 2650,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Olive"
+      ],
+      "stock_quantity": 96,
+      "sku": "LF-012-319",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-012.jpg",
+      "image_search_query": "Kurtis Printed Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-013",
+      "name": "Maroon Printed Dresse 013",
+      "category": "Ladies Fashion",
+      "subcategory": "Dresses",
+      "description": "Printed dresses in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2343,
+      "compare_at_price_inr": 2810,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Maroon",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 17,
+      "sku": "LF-013-348",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-013.jpg",
+      "image_search_query": "Dresses Printed Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-014",
+      "name": "Grey Printed Top 014",
+      "category": "Ladies Fashion",
+      "subcategory": "Tops",
+      "description": "Printed tops in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2480,
+      "compare_at_price_inr": 2980,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Grey",
+        "Lavender"
+      ],
+      "stock_quantity": 34,
+      "sku": "LF-014-377",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-014.jpg",
+      "image_search_query": "Tops Printed Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-015",
+      "name": "Lavender Printed Jean 015",
+      "category": "Ladies Fashion",
+      "subcategory": "Jeans",
+      "description": "Printed jeans in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 817,
+      "compare_at_price_inr": 980,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Lavender",
+        "Cream"
+      ],
+      "stock_quantity": 51,
+      "sku": "LF-015-406",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-015.jpg",
+      "image_search_query": "Jeans Printed Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-016",
+      "name": "Cream Printed Legging 016",
+      "category": "Ladies Fashion",
+      "subcategory": "Leggings",
+      "description": "Printed leggings in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 954,
+      "compare_at_price_inr": 1140,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Cream",
+        "Navy Blue"
+      ],
+      "stock_quantity": 68,
+      "sku": "LF-016-435",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-016.jpg",
+      "image_search_query": "Leggings Printed Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-017",
+      "name": "Navy Blue Printed Co-ord Set 017",
+      "category": "Ladies Fashion",
+      "subcategory": "Co-ord Sets",
+      "description": "Printed co-ord sets in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1091,
+      "compare_at_price_inr": 1310,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Maroon"
+      ],
+      "stock_quantity": 85,
+      "sku": "LF-017-464",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-017.jpg",
+      "image_search_query": "Co-ord Sets Printed Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-018",
+      "name": "Maroon Printed Ethnic Wear 018",
+      "category": "Ladies Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Printed ethnic wear in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1228,
+      "compare_at_price_inr": 1470,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Maroon",
+        "Grey"
+      ],
+      "stock_quantity": 6,
+      "sku": "LF-018-493",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-018.jpg",
+      "image_search_query": "Ethnic Wear Printed Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-019",
+      "name": "Grey Printed Skirt 019",
+      "category": "Ladies Fashion",
+      "subcategory": "Skirts",
+      "description": "Printed skirts in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1365,
+      "compare_at_price_inr": 1640,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Grey",
+        "Mustard"
+      ],
+      "stock_quantity": 23,
+      "sku": "LF-019-522",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-019.jpg",
+      "image_search_query": "Skirts Printed Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-020",
+      "name": "Mustard Printed Jacket 020",
+      "category": "Ladies Fashion",
+      "subcategory": "Jackets",
+      "description": "Printed jackets in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1502,
+      "compare_at_price_inr": 1800,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Mustard",
+        "Brown"
+      ],
+      "stock_quantity": 40,
+      "sku": "LF-020-551",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-020.jpg",
+      "image_search_query": "Jackets Printed Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-021",
+      "name": "Brown Embroidered Saree 021",
+      "category": "Ladies Fashion",
+      "subcategory": "Sarees",
+      "description": "Embroidered sarees in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1639,
+      "compare_at_price_inr": 1970,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Brown",
+        "White"
+      ],
+      "stock_quantity": 57,
+      "sku": "LF-021-580",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-021.jpg",
+      "image_search_query": "Sarees Embroidered Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-022",
+      "name": "Navy Blue Embroidered Kurti 022",
+      "category": "Ladies Fashion",
+      "subcategory": "Kurtis",
+      "description": "Embroidered kurtis in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1776,
+      "compare_at_price_inr": 2130,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Red"
+      ],
+      "stock_quantity": 74,
+      "sku": "LF-022-609",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-022.jpg",
+      "image_search_query": "Kurtis Embroidered Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-023",
+      "name": "Maroon Embroidered Dresse 023",
+      "category": "Ladies Fashion",
+      "subcategory": "Dresses",
+      "description": "Embroidered dresses in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1913,
+      "compare_at_price_inr": 2300,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Maroon",
+        "Beige"
+      ],
+      "stock_quantity": 91,
+      "sku": "LF-023-638",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-023.jpg",
+      "image_search_query": "Dresses Embroidered Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-024",
+      "name": "Grey Embroidered Top 024",
+      "category": "Ladies Fashion",
+      "subcategory": "Tops",
+      "description": "Embroidered tops in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2050,
+      "compare_at_price_inr": 2460,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Grey",
+        "Forest Green"
+      ],
+      "stock_quantity": 12,
+      "sku": "LF-024-667",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-024.jpg",
+      "image_search_query": "Tops Embroidered Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-025",
+      "name": "Mustard Embroidered Jean 025",
+      "category": "Ladies Fashion",
+      "subcategory": "Jeans",
+      "description": "Embroidered jeans in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2187,
+      "compare_at_price_inr": 2620,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Mustard",
+        "Teal"
+      ],
+      "stock_quantity": 29,
+      "sku": "LF-025-696",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-025.jpg",
+      "image_search_query": "Jeans Embroidered Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-026",
+      "name": "Brown Embroidered Legging 026",
+      "category": "Ladies Fashion",
+      "subcategory": "Leggings",
+      "description": "Embroidered leggings in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2324,
+      "compare_at_price_inr": 2790,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Brown",
+        "Black"
+      ],
+      "stock_quantity": 46,
+      "sku": "LF-026-725",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-026.jpg",
+      "image_search_query": "Leggings Embroidered Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-027",
+      "name": "White Embroidered Co-ord Set 027",
+      "category": "Ladies Fashion",
+      "subcategory": "Co-ord Sets",
+      "description": "Embroidered co-ord sets in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2461,
+      "compare_at_price_inr": 2950,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "White",
+        "Sky Blue"
+      ],
+      "stock_quantity": 63,
+      "sku": "LF-027-754",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-027.jpg",
+      "image_search_query": "Co-ord Sets Embroidered White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-028",
+      "name": "Red Embroidered Ethnic Wear 028",
+      "category": "Ladies Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Embroidered ethnic wear in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 798,
+      "compare_at_price_inr": 960,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Red",
+        "Olive"
+      ],
+      "stock_quantity": 80,
+      "sku": "LF-028-783",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-028.jpg",
+      "image_search_query": "Ethnic Wear Embroidered Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-029",
+      "name": "Grey Embroidered Skirt 029",
+      "category": "Ladies Fashion",
+      "subcategory": "Skirts",
+      "description": "Embroidered skirts in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 935,
+      "compare_at_price_inr": 1120,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Grey",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 97,
+      "sku": "LF-029-812",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-029.jpg",
+      "image_search_query": "Skirts Embroidered Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-030",
+      "name": "Mustard Embroidered Jacket 030",
+      "category": "Ladies Fashion",
+      "subcategory": "Jackets",
+      "description": "Embroidered jackets in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1072,
+      "compare_at_price_inr": 1290,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Mustard",
+        "Lavender"
+      ],
+      "stock_quantity": 18,
+      "sku": "LF-030-841",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-030.jpg",
+      "image_search_query": "Jackets Embroidered Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-031",
+      "name": "Brown Floral Saree 031",
+      "category": "Ladies Fashion",
+      "subcategory": "Sarees",
+      "description": "Floral sarees in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1209,
+      "compare_at_price_inr": 1450,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Brown",
+        "Cream"
+      ],
+      "stock_quantity": 35,
+      "sku": "LF-031-870",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-031.jpg",
+      "image_search_query": "Sarees Floral Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-032",
+      "name": "White Floral Kurti 032",
+      "category": "Ladies Fashion",
+      "subcategory": "Kurtis",
+      "description": "Floral kurtis in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1346,
+      "compare_at_price_inr": 1620,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Navy Blue"
+      ],
+      "stock_quantity": 52,
+      "sku": "LF-032-899",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-032.jpg",
+      "image_search_query": "Kurtis Floral White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-033",
+      "name": "Red Floral Dresse 033",
+      "category": "Ladies Fashion",
+      "subcategory": "Dresses",
+      "description": "Floral dresses in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1483,
+      "compare_at_price_inr": 1780,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Red",
+        "Maroon"
+      ],
+      "stock_quantity": 69,
+      "sku": "LF-033-928",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-033.jpg",
+      "image_search_query": "Dresses Floral Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-034",
+      "name": "Beige Floral Top 034",
+      "category": "Ladies Fashion",
+      "subcategory": "Tops",
+      "description": "Floral tops in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1620,
+      "compare_at_price_inr": 1940,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Beige",
+        "Grey"
+      ],
+      "stock_quantity": 86,
+      "sku": "LF-034-957",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-034.jpg",
+      "image_search_query": "Tops Floral Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-035",
+      "name": "Forest Green Floral Jean 035",
+      "category": "Ladies Fashion",
+      "subcategory": "Jeans",
+      "description": "Floral jeans in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1757,
+      "compare_at_price_inr": 2110,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Mustard"
+      ],
+      "stock_quantity": 7,
+      "sku": "LF-035-986",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-035.jpg",
+      "image_search_query": "Jeans Floral Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-036",
+      "name": "Brown Floral Legging 036",
+      "category": "Ladies Fashion",
+      "subcategory": "Leggings",
+      "description": "Floral leggings in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1894,
+      "compare_at_price_inr": 2270,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Brown",
+        "Brown"
+      ],
+      "stock_quantity": 24,
+      "sku": "LF-036-018",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-036.jpg",
+      "image_search_query": "Leggings Floral Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-037",
+      "name": "White Floral Co-ord Set 037",
+      "category": "Ladies Fashion",
+      "subcategory": "Co-ord Sets",
+      "description": "Floral co-ord sets in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2031,
+      "compare_at_price_inr": 2440,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "White",
+        "White"
+      ],
+      "stock_quantity": 41,
+      "sku": "LF-037-047",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-037.jpg",
+      "image_search_query": "Co-ord Sets Floral White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-038",
+      "name": "Red Floral Ethnic Wear 038",
+      "category": "Ladies Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Floral ethnic wear in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2168,
+      "compare_at_price_inr": 2600,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Red",
+        "Red"
+      ],
+      "stock_quantity": 58,
+      "sku": "LF-038-076",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-038.jpg",
+      "image_search_query": "Ethnic Wear Floral Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-039",
+      "name": "Beige Floral Skirt 039",
+      "category": "Ladies Fashion",
+      "subcategory": "Skirts",
+      "description": "Floral skirts in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2305,
+      "compare_at_price_inr": 2770,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Beige",
+        "Beige"
+      ],
+      "stock_quantity": 75,
+      "sku": "LF-039-105",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-039.jpg",
+      "image_search_query": "Skirts Floral Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-040",
+      "name": "Forest Green Floral Jacket 040",
+      "category": "Ladies Fashion",
+      "subcategory": "Jackets",
+      "description": "Floral jackets in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2442,
+      "compare_at_price_inr": 2930,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Forest Green",
+        "Forest Green"
+      ],
+      "stock_quantity": 92,
+      "sku": "LF-040-134",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-040.jpg",
+      "image_search_query": "Jackets Floral Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-041",
+      "name": "Teal Solid Saree 041",
+      "category": "Ladies Fashion",
+      "subcategory": "Sarees",
+      "description": "Solid sarees in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 779,
+      "compare_at_price_inr": 930,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Teal",
+        "Teal"
+      ],
+      "stock_quantity": 13,
+      "sku": "LF-041-163",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-041.jpg",
+      "image_search_query": "Sarees Solid Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-042",
+      "name": "Black Solid Kurti 042",
+      "category": "Ladies Fashion",
+      "subcategory": "Kurtis",
+      "description": "Solid kurtis in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 916,
+      "compare_at_price_inr": 1100,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "Black"
+      ],
+      "stock_quantity": 30,
+      "sku": "LF-042-192",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-042.jpg",
+      "image_search_query": "Kurtis Solid Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-043",
+      "name": "Red Solid Dresse 043",
+      "category": "Ladies Fashion",
+      "subcategory": "Dresses",
+      "description": "Solid dresses in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1053,
+      "compare_at_price_inr": 1260,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Red",
+        "Sky Blue"
+      ],
+      "stock_quantity": 47,
+      "sku": "LF-043-221",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-043.jpg",
+      "image_search_query": "Dresses Solid Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-044",
+      "name": "Beige Solid Top 044",
+      "category": "Ladies Fashion",
+      "subcategory": "Tops",
+      "description": "Solid tops in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1190,
+      "compare_at_price_inr": 1430,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Beige",
+        "Olive"
+      ],
+      "stock_quantity": 64,
+      "sku": "LF-044-250",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-044.jpg",
+      "image_search_query": "Tops Solid Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-045",
+      "name": "Forest Green Solid Jean 045",
+      "category": "Ladies Fashion",
+      "subcategory": "Jeans",
+      "description": "Solid jeans in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1327,
+      "compare_at_price_inr": 1590,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 81,
+      "sku": "LF-045-279",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-045.jpg",
+      "image_search_query": "Jeans Solid Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-046",
+      "name": "Teal Solid Legging 046",
+      "category": "Ladies Fashion",
+      "subcategory": "Leggings",
+      "description": "Solid leggings in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1464,
+      "compare_at_price_inr": 1760,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Teal",
+        "Lavender"
+      ],
+      "stock_quantity": 98,
+      "sku": "LF-046-308",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-046.jpg",
+      "image_search_query": "Leggings Solid Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-047",
+      "name": "Black Solid Co-ord Set 047",
+      "category": "Ladies Fashion",
+      "subcategory": "Co-ord Sets",
+      "description": "Solid co-ord sets in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1601,
+      "compare_at_price_inr": 1920,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Cream"
+      ],
+      "stock_quantity": 19,
+      "sku": "LF-047-337",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-047.jpg",
+      "image_search_query": "Co-ord Sets Solid Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-048",
+      "name": "Sky Blue Solid Ethnic Wear 048",
+      "category": "Ladies Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Solid ethnic wear in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1738,
+      "compare_at_price_inr": 2090,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Navy Blue"
+      ],
+      "stock_quantity": 36,
+      "sku": "LF-048-366",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-048.jpg",
+      "image_search_query": "Ethnic Wear Solid Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-049",
+      "name": "Olive Solid Skirt 049",
+      "category": "Ladies Fashion",
+      "subcategory": "Skirts",
+      "description": "Solid skirts in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1875,
+      "compare_at_price_inr": 2250,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Olive",
+        "Maroon"
+      ],
+      "stock_quantity": 53,
+      "sku": "LF-049-395",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-049.jpg",
+      "image_search_query": "Skirts Solid Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-050",
+      "name": "Forest Green Solid Jacket 050",
+      "category": "Ladies Fashion",
+      "subcategory": "Jackets",
+      "description": "Solid jackets in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2012,
+      "compare_at_price_inr": 2410,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Grey"
+      ],
+      "stock_quantity": 70,
+      "sku": "LF-050-424",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-050.jpg",
+      "image_search_query": "Jackets Solid Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-051",
+      "name": "Teal Casual Saree 051",
+      "category": "Ladies Fashion",
+      "subcategory": "Sarees",
+      "description": "Casual sarees in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2149,
+      "compare_at_price_inr": 2580,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Teal",
+        "Mustard"
+      ],
+      "stock_quantity": 87,
+      "sku": "LF-051-453",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-051.jpg",
+      "image_search_query": "Sarees Casual Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-052",
+      "name": "Black Casual Kurti 052",
+      "category": "Ladies Fashion",
+      "subcategory": "Kurtis",
+      "description": "Casual kurtis in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2286,
+      "compare_at_price_inr": 2740,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "stock_quantity": 8,
+      "sku": "LF-052-482",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-052.jpg",
+      "image_search_query": "Kurtis Casual Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-053",
+      "name": "Sky Blue Casual Dresse 053",
+      "category": "Ladies Fashion",
+      "subcategory": "Dresses",
+      "description": "Casual dresses in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2423,
+      "compare_at_price_inr": 2910,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Sky Blue",
+        "White"
+      ],
+      "stock_quantity": 25,
+      "sku": "LF-053-511",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-053.jpg",
+      "image_search_query": "Dresses Casual Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-054",
+      "name": "Olive Casual Top 054",
+      "category": "Ladies Fashion",
+      "subcategory": "Tops",
+      "description": "Casual tops in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 760,
+      "compare_at_price_inr": 910,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Olive",
+        "Red"
+      ],
+      "stock_quantity": 42,
+      "sku": "LF-054-540",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-054.jpg",
+      "image_search_query": "Tops Casual Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-055",
+      "name": "Pastel Pink Casual Jean 055",
+      "category": "Ladies Fashion",
+      "subcategory": "Jeans",
+      "description": "Casual jeans in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 897,
+      "compare_at_price_inr": 1080,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Beige"
+      ],
+      "stock_quantity": 59,
+      "sku": "LF-055-569",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-055.jpg",
+      "image_search_query": "Jeans Casual Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-056",
+      "name": "Lavender Casual Legging 056",
+      "category": "Ladies Fashion",
+      "subcategory": "Leggings",
+      "description": "Casual leggings in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1034,
+      "compare_at_price_inr": 1240,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Lavender",
+        "Forest Green"
+      ],
+      "stock_quantity": 76,
+      "sku": "LF-056-598",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-056.jpg",
+      "image_search_query": "Leggings Casual Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-057",
+      "name": "Black Casual Co-ord Set 057",
+      "category": "Ladies Fashion",
+      "subcategory": "Co-ord Sets",
+      "description": "Casual co-ord sets in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1171,
+      "compare_at_price_inr": 1410,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "Teal"
+      ],
+      "stock_quantity": 93,
+      "sku": "LF-057-627",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-057.jpg",
+      "image_search_query": "Co-ord Sets Casual Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-058",
+      "name": "Sky Blue Casual Ethnic Wear 058",
+      "category": "Ladies Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Casual ethnic wear in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1308,
+      "compare_at_price_inr": 1570,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Black"
+      ],
+      "stock_quantity": 14,
+      "sku": "LF-058-656",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-058.jpg",
+      "image_search_query": "Ethnic Wear Casual Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-059",
+      "name": "Olive Casual Skirt 059",
+      "category": "Ladies Fashion",
+      "subcategory": "Skirts",
+      "description": "Casual skirts in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1445,
+      "compare_at_price_inr": 1730,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Olive",
+        "Sky Blue"
+      ],
+      "stock_quantity": 31,
+      "sku": "LF-059-685",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-059.jpg",
+      "image_search_query": "Skirts Casual Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-060",
+      "name": "Pastel Pink Casual Jacket 060",
+      "category": "Ladies Fashion",
+      "subcategory": "Jackets",
+      "description": "Casual jackets in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1582,
+      "compare_at_price_inr": 1900,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Olive"
+      ],
+      "stock_quantity": 48,
+      "sku": "LF-060-714",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-060.jpg",
+      "image_search_query": "Jackets Casual Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-061",
+      "name": "Lavender Partywear Saree 061",
+      "category": "Ladies Fashion",
+      "subcategory": "Sarees",
+      "description": "Partywear sarees in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1719,
+      "compare_at_price_inr": 2060,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Lavender",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 65,
+      "sku": "LF-061-743",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-061.jpg",
+      "image_search_query": "Sarees Partywear Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-062",
+      "name": "Cream Partywear Kurti 062",
+      "category": "Ladies Fashion",
+      "subcategory": "Kurtis",
+      "description": "Partywear kurtis in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1856,
+      "compare_at_price_inr": 2230,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Cream",
+        "Lavender"
+      ],
+      "stock_quantity": 82,
+      "sku": "LF-062-772",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-062.jpg",
+      "image_search_query": "Kurtis Partywear Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-063",
+      "name": "Navy Blue Partywear Dresse 063",
+      "category": "Ladies Fashion",
+      "subcategory": "Dresses",
+      "description": "Partywear dresses in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1993,
+      "compare_at_price_inr": 2390,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Cream"
+      ],
+      "stock_quantity": 99,
+      "sku": "LF-063-801",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-063.jpg",
+      "image_search_query": "Dresses Partywear Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-064",
+      "name": "Olive Partywear Top 064",
+      "category": "Ladies Fashion",
+      "subcategory": "Tops",
+      "description": "Partywear tops in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2130,
+      "compare_at_price_inr": 2560,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Olive",
+        "Navy Blue"
+      ],
+      "stock_quantity": 20,
+      "sku": "LF-064-830",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-064.jpg",
+      "image_search_query": "Tops Partywear Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-065",
+      "name": "Pastel Pink Partywear Jean 065",
+      "category": "Ladies Fashion",
+      "subcategory": "Jeans",
+      "description": "Partywear jeans in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2267,
+      "compare_at_price_inr": 2720,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Maroon"
+      ],
+      "stock_quantity": 37,
+      "sku": "LF-065-859",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-065.jpg",
+      "image_search_query": "Jeans Partywear Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-066",
+      "name": "Lavender Partywear Legging 066",
+      "category": "Ladies Fashion",
+      "subcategory": "Leggings",
+      "description": "Partywear leggings in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2404,
+      "compare_at_price_inr": 2880,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Lavender",
+        "Grey"
+      ],
+      "stock_quantity": 54,
+      "sku": "LF-066-888",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-066.jpg",
+      "image_search_query": "Leggings Partywear Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-067",
+      "name": "Cream Partywear Co-ord Set 067",
+      "category": "Ladies Fashion",
+      "subcategory": "Co-ord Sets",
+      "description": "Partywear co-ord sets in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 741,
+      "compare_at_price_inr": 890,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Cream",
+        "Mustard"
+      ],
+      "stock_quantity": 71,
+      "sku": "LF-067-917",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-067.jpg",
+      "image_search_query": "Co-ord Sets Partywear Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-068",
+      "name": "Navy Blue Partywear Ethnic Wear 068",
+      "category": "Ladies Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Partywear ethnic wear in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 878,
+      "compare_at_price_inr": 1050,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Brown"
+      ],
+      "stock_quantity": 88,
+      "sku": "LF-068-946",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-068.jpg",
+      "image_search_query": "Ethnic Wear Partywear Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-069",
+      "name": "Maroon Partywear Skirt 069",
+      "category": "Ladies Fashion",
+      "subcategory": "Skirts",
+      "description": "Partywear skirts in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1015,
+      "compare_at_price_inr": 1220,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Maroon",
+        "White"
+      ],
+      "stock_quantity": 9,
+      "sku": "LF-069-975",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-069.jpg",
+      "image_search_query": "Skirts Partywear Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-070",
+      "name": "Grey Partywear Jacket 070",
+      "category": "Ladies Fashion",
+      "subcategory": "Jackets",
+      "description": "Partywear jackets in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1152,
+      "compare_at_price_inr": 1380,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Grey",
+        "Red"
+      ],
+      "stock_quantity": 26,
+      "sku": "LF-070-007",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-070.jpg",
+      "image_search_query": "Jackets Partywear Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-071",
+      "name": "Lavender Formal Saree 071",
+      "category": "Ladies Fashion",
+      "subcategory": "Sarees",
+      "description": "Formal sarees in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1289,
+      "compare_at_price_inr": 1550,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Lavender",
+        "Beige"
+      ],
+      "stock_quantity": 43,
+      "sku": "LF-071-036",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-071.jpg",
+      "image_search_query": "Sarees Formal Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-072",
+      "name": "Cream Formal Kurti 072",
+      "category": "Ladies Fashion",
+      "subcategory": "Kurtis",
+      "description": "Formal kurtis in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1426,
+      "compare_at_price_inr": 1710,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Cream",
+        "Forest Green"
+      ],
+      "stock_quantity": 60,
+      "sku": "LF-072-065",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-072.jpg",
+      "image_search_query": "Kurtis Formal Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-073",
+      "name": "Navy Blue Formal Dresse 073",
+      "category": "Ladies Fashion",
+      "subcategory": "Dresses",
+      "description": "Formal dresses in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1563,
+      "compare_at_price_inr": 1880,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Teal"
+      ],
+      "stock_quantity": 77,
+      "sku": "LF-073-094",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-073.jpg",
+      "image_search_query": "Dresses Formal Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-074",
+      "name": "Maroon Formal Top 074",
+      "category": "Ladies Fashion",
+      "subcategory": "Tops",
+      "description": "Formal tops in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1700,
+      "compare_at_price_inr": 2040,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Maroon",
+        "Black"
+      ],
+      "stock_quantity": 94,
+      "sku": "LF-074-123",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-074.jpg",
+      "image_search_query": "Tops Formal Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-075",
+      "name": "Grey Formal Jean 075",
+      "category": "Ladies Fashion",
+      "subcategory": "Jeans",
+      "description": "Formal jeans in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1837,
+      "compare_at_price_inr": 2200,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Grey",
+        "Sky Blue"
+      ],
+      "stock_quantity": 15,
+      "sku": "LF-075-152",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-075.jpg",
+      "image_search_query": "Jeans Formal Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-076",
+      "name": "Mustard Formal Legging 076",
+      "category": "Ladies Fashion",
+      "subcategory": "Leggings",
+      "description": "Formal leggings in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1974,
+      "compare_at_price_inr": 2370,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Mustard",
+        "Olive"
+      ],
+      "stock_quantity": 32,
+      "sku": "LF-076-181",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-076.jpg",
+      "image_search_query": "Leggings Formal Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-077",
+      "name": "Brown Formal Co-ord Set 077",
+      "category": "Ladies Fashion",
+      "subcategory": "Co-ord Sets",
+      "description": "Formal co-ord sets in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2111,
+      "compare_at_price_inr": 2530,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Brown",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 49,
+      "sku": "LF-077-210",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-077.jpg",
+      "image_search_query": "Co-ord Sets Formal Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-078",
+      "name": "Navy Blue Formal Ethnic Wear 078",
+      "category": "Ladies Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Formal ethnic wear in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2248,
+      "compare_at_price_inr": 2700,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Lavender"
+      ],
+      "stock_quantity": 66,
+      "sku": "LF-078-239",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-078.jpg",
+      "image_search_query": "Ethnic Wear Formal Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-079",
+      "name": "Maroon Formal Skirt 079",
+      "category": "Ladies Fashion",
+      "subcategory": "Skirts",
+      "description": "Formal skirts in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2385,
+      "compare_at_price_inr": 2860,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Maroon",
+        "Cream"
+      ],
+      "stock_quantity": 83,
+      "sku": "LF-079-268",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-079.jpg",
+      "image_search_query": "Skirts Formal Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-080",
+      "name": "Grey Formal Jacket 080",
+      "category": "Ladies Fashion",
+      "subcategory": "Jackets",
+      "description": "Formal jackets in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 722,
+      "compare_at_price_inr": 870,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Grey",
+        "Navy Blue"
+      ],
+      "stock_quantity": 100,
+      "sku": "LF-080-297",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-080.jpg",
+      "image_search_query": "Jackets Formal Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-081",
+      "name": "Mustard Relaxed Fit Saree 081",
+      "category": "Ladies Fashion",
+      "subcategory": "Sarees",
+      "description": "Relaxed Fit sarees in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 859,
+      "compare_at_price_inr": 1030,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Mustard",
+        "Maroon"
+      ],
+      "stock_quantity": 21,
+      "sku": "LF-081-326",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-081.jpg",
+      "image_search_query": "Sarees Relaxed Fit Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-082",
+      "name": "Brown Relaxed Fit Kurti 082",
+      "category": "Ladies Fashion",
+      "subcategory": "Kurtis",
+      "description": "Relaxed Fit kurtis in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 996,
+      "compare_at_price_inr": 1200,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Brown",
+        "Grey"
+      ],
+      "stock_quantity": 38,
+      "sku": "LF-082-355",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-082.jpg",
+      "image_search_query": "Kurtis Relaxed Fit Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-083",
+      "name": "White Relaxed Fit Dresse 083",
+      "category": "Ladies Fashion",
+      "subcategory": "Dresses",
+      "description": "Relaxed Fit dresses in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1133,
+      "compare_at_price_inr": 1360,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Mustard"
+      ],
+      "stock_quantity": 55,
+      "sku": "LF-083-384",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-083.jpg",
+      "image_search_query": "Dresses Relaxed Fit White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-084",
+      "name": "Red Relaxed Fit Top 084",
+      "category": "Ladies Fashion",
+      "subcategory": "Tops",
+      "description": "Relaxed Fit tops in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1270,
+      "compare_at_price_inr": 1520,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Red",
+        "Brown"
+      ],
+      "stock_quantity": 72,
+      "sku": "LF-084-413",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-084.jpg",
+      "image_search_query": "Tops Relaxed Fit Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-085",
+      "name": "Grey Relaxed Fit Jean 085",
+      "category": "Ladies Fashion",
+      "subcategory": "Jeans",
+      "description": "Relaxed Fit jeans in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1407,
+      "compare_at_price_inr": 1690,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Grey",
+        "White"
+      ],
+      "stock_quantity": 89,
+      "sku": "LF-085-442",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-085.jpg",
+      "image_search_query": "Jeans Relaxed Fit Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-086",
+      "name": "Mustard Relaxed Fit Legging 086",
+      "category": "Ladies Fashion",
+      "subcategory": "Leggings",
+      "description": "Relaxed Fit leggings in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1544,
+      "compare_at_price_inr": 1850,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Mustard",
+        "Red"
+      ],
+      "stock_quantity": 10,
+      "sku": "LF-086-471",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-086.jpg",
+      "image_search_query": "Leggings Relaxed Fit Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-087",
+      "name": "Brown Relaxed Fit Co-ord Set 087",
+      "category": "Ladies Fashion",
+      "subcategory": "Co-ord Sets",
+      "description": "Relaxed Fit co-ord sets in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1681,
+      "compare_at_price_inr": 2020,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Brown",
+        "Beige"
+      ],
+      "stock_quantity": 27,
+      "sku": "LF-087-500",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-087.jpg",
+      "image_search_query": "Co-ord Sets Relaxed Fit Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-088",
+      "name": "White Relaxed Fit Ethnic Wear 088",
+      "category": "Ladies Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Relaxed Fit ethnic wear in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1818,
+      "compare_at_price_inr": 2180,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "White",
+        "Forest Green"
+      ],
+      "stock_quantity": 44,
+      "sku": "LF-088-529",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-088.jpg",
+      "image_search_query": "Ethnic Wear Relaxed Fit White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-089",
+      "name": "Red Relaxed Fit Skirt 089",
+      "category": "Ladies Fashion",
+      "subcategory": "Skirts",
+      "description": "Relaxed Fit skirts in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1955,
+      "compare_at_price_inr": 2350,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Red",
+        "Teal"
+      ],
+      "stock_quantity": 61,
+      "sku": "LF-089-558",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-089.jpg",
+      "image_search_query": "Skirts Relaxed Fit Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-090",
+      "name": "Beige Relaxed Fit Jacket 090",
+      "category": "Ladies Fashion",
+      "subcategory": "Jackets",
+      "description": "Relaxed Fit jackets in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2092,
+      "compare_at_price_inr": 2510,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Beige",
+        "Black"
+      ],
+      "stock_quantity": 78,
+      "sku": "LF-090-587",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-090.jpg",
+      "image_search_query": "Jackets Relaxed Fit Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-091",
+      "name": "Forest Green Classic Saree 091",
+      "category": "Ladies Fashion",
+      "subcategory": "Sarees",
+      "description": "Classic sarees in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2229,
+      "compare_at_price_inr": 2670,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Forest Green",
+        "Sky Blue"
+      ],
+      "stock_quantity": 95,
+      "sku": "LF-091-616",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-091.jpg",
+      "image_search_query": "Sarees Classic Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-092",
+      "name": "Brown Classic Kurti 092",
+      "category": "Ladies Fashion",
+      "subcategory": "Kurtis",
+      "description": "Classic kurtis in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2366,
+      "compare_at_price_inr": 2840,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Brown",
+        "Olive"
+      ],
+      "stock_quantity": 16,
+      "sku": "LF-092-645",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-092.jpg",
+      "image_search_query": "Kurtis Classic Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-093",
+      "name": "White Classic Dresse 093",
+      "category": "Ladies Fashion",
+      "subcategory": "Dresses",
+      "description": "Classic dresses in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 703,
+      "compare_at_price_inr": 840,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "White",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 33,
+      "sku": "LF-093-674",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-093.jpg",
+      "image_search_query": "Dresses Classic White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-094",
+      "name": "Red Classic Top 094",
+      "category": "Ladies Fashion",
+      "subcategory": "Tops",
+      "description": "Classic tops in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 840,
+      "compare_at_price_inr": 1010,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Red",
+        "Lavender"
+      ],
+      "stock_quantity": 50,
+      "sku": "LF-094-703",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-094.jpg",
+      "image_search_query": "Tops Classic Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-095",
+      "name": "Beige Classic Jean 095",
+      "category": "Ladies Fashion",
+      "subcategory": "Jeans",
+      "description": "Classic jeans in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 977,
+      "compare_at_price_inr": 1170,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Beige",
+        "Cream"
+      ],
+      "stock_quantity": 67,
+      "sku": "LF-095-732",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-095.jpg",
+      "image_search_query": "Jeans Classic Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-096",
+      "name": "Forest Green Classic Legging 096",
+      "category": "Ladies Fashion",
+      "subcategory": "Leggings",
+      "description": "Classic leggings in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1114,
+      "compare_at_price_inr": 1340,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Navy Blue"
+      ],
+      "stock_quantity": 84,
+      "sku": "LF-096-761",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-096.jpg",
+      "image_search_query": "Leggings Classic Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-097",
+      "name": "Teal Classic Co-ord Set 097",
+      "category": "Ladies Fashion",
+      "subcategory": "Co-ord Sets",
+      "description": "Classic co-ord sets in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1251,
+      "compare_at_price_inr": 1500,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Teal",
+        "Maroon"
+      ],
+      "stock_quantity": 5,
+      "sku": "LF-097-790",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-097.jpg",
+      "image_search_query": "Co-ord Sets Classic Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-098",
+      "name": "Black Classic Ethnic Wear 098",
+      "category": "Ladies Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Classic ethnic wear in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1388,
+      "compare_at_price_inr": 1670,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Grey"
+      ],
+      "stock_quantity": 22,
+      "sku": "LF-098-819",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-098.jpg",
+      "image_search_query": "Ethnic Wear Classic Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-099",
+      "name": "Red Classic Skirt 099",
+      "category": "Ladies Fashion",
+      "subcategory": "Skirts",
+      "description": "Classic skirts in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1525,
+      "compare_at_price_inr": 1830,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Red",
+        "Mustard"
+      ],
+      "stock_quantity": 39,
+      "sku": "LF-099-848",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-099.jpg",
+      "image_search_query": "Skirts Classic Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "LF-100",
+      "name": "Beige Classic Jacket 100",
+      "category": "Ladies Fashion",
+      "subcategory": "Jackets",
+      "description": "Classic jackets in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1662,
+      "compare_at_price_inr": 1990,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Beige",
+        "Brown"
+      ],
+      "stock_quantity": 56,
+      "sku": "LF-100-877",
+      "status": "draft",
+      "image": "../images/ladies_fashion/lf-100.jpg",
+      "image_search_query": "Jackets Classic Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    }
+  ]
+}

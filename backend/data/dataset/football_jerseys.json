@@ -1,0 +1,2905 @@
+{
+  "category": "Football Jerseys",
+  "product_count": 100,
+  "products": [
+    {
+      "product_id": "FJ-001",
+      "name": "Black Classic Striped Club Jersey 001",
+      "category": "Football Jerseys",
+      "subcategory": "Club Jerseys",
+      "description": "Classic Striped club jerseys in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 899,
+      "compare_at_price_inr": 1080,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Maroon"
+      ],
+      "stock_quantity": 5,
+      "sku": "FJ-001-000",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-001.jpg",
+      "image_search_query": "Club Jerseys Classic Striped Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-002",
+      "name": "Sky Blue Classic Striped National Team Jersey 002",
+      "category": "Football Jerseys",
+      "subcategory": "National Team Jerseys",
+      "description": "Classic Striped national team jerseys in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1036,
+      "compare_at_price_inr": 1240,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Grey"
+      ],
+      "stock_quantity": 22,
+      "sku": "FJ-002-029",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-002.jpg",
+      "image_search_query": "National Team Jerseys Classic Striped Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-003",
+      "name": "Olive Classic Striped Retro Jersey 003",
+      "category": "Football Jerseys",
+      "subcategory": "Retro Jerseys",
+      "description": "Classic Striped retro jerseys in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1173,
+      "compare_at_price_inr": 1410,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Olive",
+        "Mustard"
+      ],
+      "stock_quantity": 39,
+      "sku": "FJ-003-058",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-003.jpg",
+      "image_search_query": "Retro Jerseys Classic Striped Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-004",
+      "name": "Pastel Pink Classic Striped Home Kit 004",
+      "category": "Football Jerseys",
+      "subcategory": "Home Kits",
+      "description": "Classic Striped home kits in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1310,
+      "compare_at_price_inr": 1570,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Brown"
+      ],
+      "stock_quantity": 56,
+      "sku": "FJ-004-087",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-004.jpg",
+      "image_search_query": "Home Kits Classic Striped Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-005",
+      "name": "Lavender Classic Striped Away Kit 005",
+      "category": "Football Jerseys",
+      "subcategory": "Away Kits",
+      "description": "Classic Striped away kits in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1447,
+      "compare_at_price_inr": 1740,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Lavender",
+        "White"
+      ],
+      "stock_quantity": 73,
+      "sku": "FJ-005-116",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-005.jpg",
+      "image_search_query": "Away Kits Classic Striped Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-006",
+      "name": "Cream Classic Striped Training Jersey 006",
+      "category": "Football Jerseys",
+      "subcategory": "Training Jerseys",
+      "description": "Classic Striped training jerseys in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1584,
+      "compare_at_price_inr": 1900,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Cream",
+        "Red"
+      ],
+      "stock_quantity": 90,
+      "sku": "FJ-006-145",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-006.jpg",
+      "image_search_query": "Training Jerseys Classic Striped Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-007",
+      "name": "Navy Blue Classic Striped Goalkeeper Jersey 007",
+      "category": "Football Jerseys",
+      "subcategory": "Goalkeeper Jerseys",
+      "description": "Classic Striped goalkeeper jerseys in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1721,
+      "compare_at_price_inr": 2070,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Beige"
+      ],
+      "stock_quantity": 11,
+      "sku": "FJ-007-174",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-007.jpg",
+      "image_search_query": "Goalkeeper Jerseys Classic Striped Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-008",
+      "name": "Olive Classic Striped Kids Jersey 008",
+      "category": "Football Jerseys",
+      "subcategory": "Kids Jerseys",
+      "description": "Classic Striped kids jerseys in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1858,
+      "compare_at_price_inr": 2230,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Olive",
+        "Forest Green"
+      ],
+      "stock_quantity": 28,
+      "sku": "FJ-008-203",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-008.jpg",
+      "image_search_query": "Kids Jerseys Classic Striped Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-009",
+      "name": "Pastel Pink Classic Striped Custom Jersey 009",
+      "category": "Football Jerseys",
+      "subcategory": "Custom Jerseys",
+      "description": "Classic Striped custom jerseys in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1995,
+      "compare_at_price_inr": 2390,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Teal"
+      ],
+      "stock_quantity": 45,
+      "sku": "FJ-009-232",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-009.jpg",
+      "image_search_query": "Custom Jerseys Classic Striped Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-010",
+      "name": "Lavender Classic Striped Fan Edition Jersey 010",
+      "category": "Football Jerseys",
+      "subcategory": "Fan Edition Jerseys",
+      "description": "Classic Striped fan edition jerseys in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2132,
+      "compare_at_price_inr": 2560,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Lavender",
+        "Black"
+      ],
+      "stock_quantity": 62,
+      "sku": "FJ-010-261",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-010.jpg",
+      "image_search_query": "Fan Edition Jerseys Classic Striped Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-011",
+      "name": "Cream Modern Graphic Club Jersey 011",
+      "category": "Football Jerseys",
+      "subcategory": "Club Jerseys",
+      "description": "Modern Graphic club jerseys in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2269,
+      "compare_at_price_inr": 2720,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Cream",
+        "Sky Blue"
+      ],
+      "stock_quantity": 79,
+      "sku": "FJ-011-290",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-011.jpg",
+      "image_search_query": "Club Jerseys Modern Graphic Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-012",
+      "name": "Navy Blue Modern Graphic National Team Jersey 012",
+      "category": "Football Jerseys",
+      "subcategory": "National Team Jerseys",
+      "description": "Modern Graphic national team jerseys in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2406,
+      "compare_at_price_inr": 2890,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Olive"
+      ],
+      "stock_quantity": 96,
+      "sku": "FJ-012-319",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-012.jpg",
+      "image_search_query": "National Team Jerseys Modern Graphic Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-013",
+      "name": "Maroon Modern Graphic Retro Jersey 013",
+      "category": "Football Jerseys",
+      "subcategory": "Retro Jerseys",
+      "description": "Modern Graphic retro jerseys in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2543,
+      "compare_at_price_inr": 3050,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Maroon",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 17,
+      "sku": "FJ-013-348",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-013.jpg",
+      "image_search_query": "Retro Jerseys Modern Graphic Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-014",
+      "name": "Grey Modern Graphic Home Kit 014",
+      "category": "Football Jerseys",
+      "subcategory": "Home Kits",
+      "description": "Modern Graphic home kits in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2680,
+      "compare_at_price_inr": 3220,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Grey",
+        "Lavender"
+      ],
+      "stock_quantity": 34,
+      "sku": "FJ-014-377",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-014.jpg",
+      "image_search_query": "Home Kits Modern Graphic Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-015",
+      "name": "Lavender Modern Graphic Away Kit 015",
+      "category": "Football Jerseys",
+      "subcategory": "Away Kits",
+      "description": "Modern Graphic away kits in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1017,
+      "compare_at_price_inr": 1220,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Lavender",
+        "Cream"
+      ],
+      "stock_quantity": 51,
+      "sku": "FJ-015-406",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-015.jpg",
+      "image_search_query": "Away Kits Modern Graphic Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-016",
+      "name": "Cream Modern Graphic Training Jersey 016",
+      "category": "Football Jerseys",
+      "subcategory": "Training Jerseys",
+      "description": "Modern Graphic training jerseys in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1154,
+      "compare_at_price_inr": 1380,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Cream",
+        "Navy Blue"
+      ],
+      "stock_quantity": 68,
+      "sku": "FJ-016-435",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-016.jpg",
+      "image_search_query": "Training Jerseys Modern Graphic Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-017",
+      "name": "Navy Blue Modern Graphic Goalkeeper Jersey 017",
+      "category": "Football Jerseys",
+      "subcategory": "Goalkeeper Jerseys",
+      "description": "Modern Graphic goalkeeper jerseys in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1291,
+      "compare_at_price_inr": 1550,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Maroon"
+      ],
+      "stock_quantity": 85,
+      "sku": "FJ-017-464",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-017.jpg",
+      "image_search_query": "Goalkeeper Jerseys Modern Graphic Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-018",
+      "name": "Maroon Modern Graphic Kids Jersey 018",
+      "category": "Football Jerseys",
+      "subcategory": "Kids Jerseys",
+      "description": "Modern Graphic kids jerseys in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1428,
+      "compare_at_price_inr": 1710,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Maroon",
+        "Grey"
+      ],
+      "stock_quantity": 6,
+      "sku": "FJ-018-493",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-018.jpg",
+      "image_search_query": "Kids Jerseys Modern Graphic Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-019",
+      "name": "Grey Modern Graphic Custom Jersey 019",
+      "category": "Football Jerseys",
+      "subcategory": "Custom Jerseys",
+      "description": "Modern Graphic custom jerseys in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1565,
+      "compare_at_price_inr": 1880,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Grey",
+        "Mustard"
+      ],
+      "stock_quantity": 23,
+      "sku": "FJ-019-522",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-019.jpg",
+      "image_search_query": "Custom Jerseys Modern Graphic Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-020",
+      "name": "Mustard Modern Graphic Fan Edition Jersey 020",
+      "category": "Football Jerseys",
+      "subcategory": "Fan Edition Jerseys",
+      "description": "Modern Graphic fan edition jerseys in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1702,
+      "compare_at_price_inr": 2040,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Mustard",
+        "Brown"
+      ],
+      "stock_quantity": 40,
+      "sku": "FJ-020-551",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-020.jpg",
+      "image_search_query": "Fan Edition Jerseys Modern Graphic Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-021",
+      "name": "Brown Performance Mesh Club Jersey 021",
+      "category": "Football Jerseys",
+      "subcategory": "Club Jerseys",
+      "description": "Performance Mesh club jerseys in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1839,
+      "compare_at_price_inr": 2210,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Brown",
+        "White"
+      ],
+      "stock_quantity": 57,
+      "sku": "FJ-021-580",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-021.jpg",
+      "image_search_query": "Club Jerseys Performance Mesh Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-022",
+      "name": "Navy Blue Performance Mesh National Team Jersey 022",
+      "category": "Football Jerseys",
+      "subcategory": "National Team Jerseys",
+      "description": "Performance Mesh national team jerseys in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1976,
+      "compare_at_price_inr": 2370,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Red"
+      ],
+      "stock_quantity": 74,
+      "sku": "FJ-022-609",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-022.jpg",
+      "image_search_query": "National Team Jerseys Performance Mesh Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-023",
+      "name": "Maroon Performance Mesh Retro Jersey 023",
+      "category": "Football Jerseys",
+      "subcategory": "Retro Jerseys",
+      "description": "Performance Mesh retro jerseys in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2113,
+      "compare_at_price_inr": 2540,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Maroon",
+        "Beige"
+      ],
+      "stock_quantity": 91,
+      "sku": "FJ-023-638",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-023.jpg",
+      "image_search_query": "Retro Jerseys Performance Mesh Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-024",
+      "name": "Grey Performance Mesh Home Kit 024",
+      "category": "Football Jerseys",
+      "subcategory": "Home Kits",
+      "description": "Performance Mesh home kits in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2250,
+      "compare_at_price_inr": 2700,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Grey",
+        "Forest Green"
+      ],
+      "stock_quantity": 12,
+      "sku": "FJ-024-667",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-024.jpg",
+      "image_search_query": "Home Kits Performance Mesh Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-025",
+      "name": "Mustard Performance Mesh Away Kit 025",
+      "category": "Football Jerseys",
+      "subcategory": "Away Kits",
+      "description": "Performance Mesh away kits in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2387,
+      "compare_at_price_inr": 2860,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Mustard",
+        "Teal"
+      ],
+      "stock_quantity": 29,
+      "sku": "FJ-025-696",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-025.jpg",
+      "image_search_query": "Away Kits Performance Mesh Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-026",
+      "name": "Brown Performance Mesh Training Jersey 026",
+      "category": "Football Jerseys",
+      "subcategory": "Training Jerseys",
+      "description": "Performance Mesh training jerseys in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2524,
+      "compare_at_price_inr": 3030,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Brown",
+        "Black"
+      ],
+      "stock_quantity": 46,
+      "sku": "FJ-026-725",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-026.jpg",
+      "image_search_query": "Training Jerseys Performance Mesh Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-027",
+      "name": "White Performance Mesh Goalkeeper Jersey 027",
+      "category": "Football Jerseys",
+      "subcategory": "Goalkeeper Jerseys",
+      "description": "Performance Mesh goalkeeper jerseys in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2661,
+      "compare_at_price_inr": 3190,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "White",
+        "Sky Blue"
+      ],
+      "stock_quantity": 63,
+      "sku": "FJ-027-754",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-027.jpg",
+      "image_search_query": "Goalkeeper Jerseys Performance Mesh White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-028",
+      "name": "Red Performance Mesh Kids Jersey 028",
+      "category": "Football Jerseys",
+      "subcategory": "Kids Jerseys",
+      "description": "Performance Mesh kids jerseys in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 998,
+      "compare_at_price_inr": 1200,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Red",
+        "Olive"
+      ],
+      "stock_quantity": 80,
+      "sku": "FJ-028-783",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-028.jpg",
+      "image_search_query": "Kids Jerseys Performance Mesh Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-029",
+      "name": "Grey Performance Mesh Custom Jersey 029",
+      "category": "Football Jerseys",
+      "subcategory": "Custom Jerseys",
+      "description": "Performance Mesh custom jerseys in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1135,
+      "compare_at_price_inr": 1360,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Grey",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 97,
+      "sku": "FJ-029-812",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-029.jpg",
+      "image_search_query": "Custom Jerseys Performance Mesh Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-030",
+      "name": "Mustard Performance Mesh Fan Edition Jersey 030",
+      "category": "Football Jerseys",
+      "subcategory": "Fan Edition Jerseys",
+      "description": "Performance Mesh fan edition jerseys in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1272,
+      "compare_at_price_inr": 1530,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Mustard",
+        "Lavender"
+      ],
+      "stock_quantity": 18,
+      "sku": "FJ-030-841",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-030.jpg",
+      "image_search_query": "Fan Edition Jerseys Performance Mesh Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-031",
+      "name": "Brown Retro Collar Club Jersey 031",
+      "category": "Football Jerseys",
+      "subcategory": "Club Jerseys",
+      "description": "Retro Collar club jerseys in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1409,
+      "compare_at_price_inr": 1690,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Brown",
+        "Cream"
+      ],
+      "stock_quantity": 35,
+      "sku": "FJ-031-870",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-031.jpg",
+      "image_search_query": "Club Jerseys Retro Collar Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-032",
+      "name": "White Retro Collar National Team Jersey 032",
+      "category": "Football Jerseys",
+      "subcategory": "National Team Jerseys",
+      "description": "Retro Collar national team jerseys in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1546,
+      "compare_at_price_inr": 1860,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "White",
+        "Navy Blue"
+      ],
+      "stock_quantity": 52,
+      "sku": "FJ-032-899",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-032.jpg",
+      "image_search_query": "National Team Jerseys Retro Collar White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-033",
+      "name": "Red Retro Collar Retro Jersey 033",
+      "category": "Football Jerseys",
+      "subcategory": "Retro Jerseys",
+      "description": "Retro Collar retro jerseys in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1683,
+      "compare_at_price_inr": 2020,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Red",
+        "Maroon"
+      ],
+      "stock_quantity": 69,
+      "sku": "FJ-033-928",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-033.jpg",
+      "image_search_query": "Retro Jerseys Retro Collar Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-034",
+      "name": "Beige Retro Collar Home Kit 034",
+      "category": "Football Jerseys",
+      "subcategory": "Home Kits",
+      "description": "Retro Collar home kits in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1820,
+      "compare_at_price_inr": 2180,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Beige",
+        "Grey"
+      ],
+      "stock_quantity": 86,
+      "sku": "FJ-034-957",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-034.jpg",
+      "image_search_query": "Home Kits Retro Collar Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-035",
+      "name": "Forest Green Retro Collar Away Kit 035",
+      "category": "Football Jerseys",
+      "subcategory": "Away Kits",
+      "description": "Retro Collar away kits in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1957,
+      "compare_at_price_inr": 2350,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Mustard"
+      ],
+      "stock_quantity": 7,
+      "sku": "FJ-035-986",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-035.jpg",
+      "image_search_query": "Away Kits Retro Collar Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-036",
+      "name": "Brown Retro Collar Training Jersey 036",
+      "category": "Football Jerseys",
+      "subcategory": "Training Jerseys",
+      "description": "Retro Collar training jerseys in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2094,
+      "compare_at_price_inr": 2510,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Brown",
+        "Brown"
+      ],
+      "stock_quantity": 24,
+      "sku": "FJ-036-018",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-036.jpg",
+      "image_search_query": "Training Jerseys Retro Collar Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-037",
+      "name": "White Retro Collar Goalkeeper Jersey 037",
+      "category": "Football Jerseys",
+      "subcategory": "Goalkeeper Jerseys",
+      "description": "Retro Collar goalkeeper jerseys in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2231,
+      "compare_at_price_inr": 2680,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "White"
+      ],
+      "stock_quantity": 41,
+      "sku": "FJ-037-047",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-037.jpg",
+      "image_search_query": "Goalkeeper Jerseys Retro Collar White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-038",
+      "name": "Red Retro Collar Kids Jersey 038",
+      "category": "Football Jerseys",
+      "subcategory": "Kids Jerseys",
+      "description": "Retro Collar kids jerseys in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2368,
+      "compare_at_price_inr": 2840,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Red",
+        "Red"
+      ],
+      "stock_quantity": 58,
+      "sku": "FJ-038-076",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-038.jpg",
+      "image_search_query": "Kids Jerseys Retro Collar Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-039",
+      "name": "Beige Retro Collar Custom Jersey 039",
+      "category": "Football Jerseys",
+      "subcategory": "Custom Jerseys",
+      "description": "Retro Collar custom jerseys in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2505,
+      "compare_at_price_inr": 3010,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Beige",
+        "Beige"
+      ],
+      "stock_quantity": 75,
+      "sku": "FJ-039-105",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-039.jpg",
+      "image_search_query": "Custom Jerseys Retro Collar Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-040",
+      "name": "Forest Green Retro Collar Fan Edition Jersey 040",
+      "category": "Football Jerseys",
+      "subcategory": "Fan Edition Jerseys",
+      "description": "Retro Collar fan edition jerseys in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2642,
+      "compare_at_price_inr": 3170,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Forest Green"
+      ],
+      "stock_quantity": 92,
+      "sku": "FJ-040-134",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-040.jpg",
+      "image_search_query": "Fan Edition Jerseys Retro Collar Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-041",
+      "name": "Teal Long Sleeve Club Jersey 041",
+      "category": "Football Jerseys",
+      "subcategory": "Club Jerseys",
+      "description": "Long Sleeve club jerseys in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 979,
+      "compare_at_price_inr": 1170,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Teal",
+        "Teal"
+      ],
+      "stock_quantity": 13,
+      "sku": "FJ-041-163",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-041.jpg",
+      "image_search_query": "Club Jerseys Long Sleeve Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-042",
+      "name": "Black Long Sleeve National Team Jersey 042",
+      "category": "Football Jerseys",
+      "subcategory": "National Team Jerseys",
+      "description": "Long Sleeve national team jerseys in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1116,
+      "compare_at_price_inr": 1340,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Black",
+        "Black"
+      ],
+      "stock_quantity": 30,
+      "sku": "FJ-042-192",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-042.jpg",
+      "image_search_query": "National Team Jerseys Long Sleeve Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-043",
+      "name": "Red Long Sleeve Retro Jersey 043",
+      "category": "Football Jerseys",
+      "subcategory": "Retro Jerseys",
+      "description": "Long Sleeve retro jerseys in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1253,
+      "compare_at_price_inr": 1500,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Red",
+        "Sky Blue"
+      ],
+      "stock_quantity": 47,
+      "sku": "FJ-043-221",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-043.jpg",
+      "image_search_query": "Retro Jerseys Long Sleeve Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-044",
+      "name": "Beige Long Sleeve Home Kit 044",
+      "category": "Football Jerseys",
+      "subcategory": "Home Kits",
+      "description": "Long Sleeve home kits in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1390,
+      "compare_at_price_inr": 1670,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Beige",
+        "Olive"
+      ],
+      "stock_quantity": 64,
+      "sku": "FJ-044-250",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-044.jpg",
+      "image_search_query": "Home Kits Long Sleeve Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-045",
+      "name": "Forest Green Long Sleeve Away Kit 045",
+      "category": "Football Jerseys",
+      "subcategory": "Away Kits",
+      "description": "Long Sleeve away kits in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1527,
+      "compare_at_price_inr": 1830,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Forest Green",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 81,
+      "sku": "FJ-045-279",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-045.jpg",
+      "image_search_query": "Away Kits Long Sleeve Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-046",
+      "name": "Teal Long Sleeve Training Jersey 046",
+      "category": "Football Jerseys",
+      "subcategory": "Training Jerseys",
+      "description": "Long Sleeve training jerseys in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1664,
+      "compare_at_price_inr": 2000,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Teal",
+        "Lavender"
+      ],
+      "stock_quantity": 98,
+      "sku": "FJ-046-308",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-046.jpg",
+      "image_search_query": "Training Jerseys Long Sleeve Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-047",
+      "name": "Black Long Sleeve Goalkeeper Jersey 047",
+      "category": "Football Jerseys",
+      "subcategory": "Goalkeeper Jerseys",
+      "description": "Long Sleeve goalkeeper jerseys in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1801,
+      "compare_at_price_inr": 2160,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "Cream"
+      ],
+      "stock_quantity": 19,
+      "sku": "FJ-047-337",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-047.jpg",
+      "image_search_query": "Goalkeeper Jerseys Long Sleeve Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-048",
+      "name": "Sky Blue Long Sleeve Kids Jersey 048",
+      "category": "Football Jerseys",
+      "subcategory": "Kids Jerseys",
+      "description": "Long Sleeve kids jerseys in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1938,
+      "compare_at_price_inr": 2330,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Navy Blue"
+      ],
+      "stock_quantity": 36,
+      "sku": "FJ-048-366",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-048.jpg",
+      "image_search_query": "Kids Jerseys Long Sleeve Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-049",
+      "name": "Olive Long Sleeve Custom Jersey 049",
+      "category": "Football Jerseys",
+      "subcategory": "Custom Jerseys",
+      "description": "Long Sleeve custom jerseys in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2075,
+      "compare_at_price_inr": 2490,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Olive",
+        "Maroon"
+      ],
+      "stock_quantity": 53,
+      "sku": "FJ-049-395",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-049.jpg",
+      "image_search_query": "Custom Jerseys Long Sleeve Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-050",
+      "name": "Forest Green Long Sleeve Fan Edition Jersey 050",
+      "category": "Football Jerseys",
+      "subcategory": "Fan Edition Jerseys",
+      "description": "Long Sleeve fan edition jerseys in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2212,
+      "compare_at_price_inr": 2650,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Grey"
+      ],
+      "stock_quantity": 70,
+      "sku": "FJ-050-424",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-050.jpg",
+      "image_search_query": "Fan Edition Jerseys Long Sleeve Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-051",
+      "name": "Teal Short Sleeve Club Jersey 051",
+      "category": "Football Jerseys",
+      "subcategory": "Club Jerseys",
+      "description": "Short Sleeve club jerseys in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2349,
+      "compare_at_price_inr": 2820,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Teal",
+        "Mustard"
+      ],
+      "stock_quantity": 87,
+      "sku": "FJ-051-453",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-051.jpg",
+      "image_search_query": "Club Jerseys Short Sleeve Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-052",
+      "name": "Black Short Sleeve National Team Jersey 052",
+      "category": "Football Jerseys",
+      "subcategory": "National Team Jerseys",
+      "description": "Short Sleeve national team jerseys in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2486,
+      "compare_at_price_inr": 2980,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "stock_quantity": 8,
+      "sku": "FJ-052-482",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-052.jpg",
+      "image_search_query": "National Team Jerseys Short Sleeve Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-053",
+      "name": "Sky Blue Short Sleeve Retro Jersey 053",
+      "category": "Football Jerseys",
+      "subcategory": "Retro Jerseys",
+      "description": "Short Sleeve retro jerseys in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2623,
+      "compare_at_price_inr": 3150,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Sky Blue",
+        "White"
+      ],
+      "stock_quantity": 25,
+      "sku": "FJ-053-511",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-053.jpg",
+      "image_search_query": "Retro Jerseys Short Sleeve Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-054",
+      "name": "Olive Short Sleeve Home Kit 054",
+      "category": "Football Jerseys",
+      "subcategory": "Home Kits",
+      "description": "Short Sleeve home kits in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 960,
+      "compare_at_price_inr": 1150,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Olive",
+        "Red"
+      ],
+      "stock_quantity": 42,
+      "sku": "FJ-054-540",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-054.jpg",
+      "image_search_query": "Home Kits Short Sleeve Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-055",
+      "name": "Pastel Pink Short Sleeve Away Kit 055",
+      "category": "Football Jerseys",
+      "subcategory": "Away Kits",
+      "description": "Short Sleeve away kits in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1097,
+      "compare_at_price_inr": 1320,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Beige"
+      ],
+      "stock_quantity": 59,
+      "sku": "FJ-055-569",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-055.jpg",
+      "image_search_query": "Away Kits Short Sleeve Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-056",
+      "name": "Lavender Short Sleeve Training Jersey 056",
+      "category": "Football Jerseys",
+      "subcategory": "Training Jerseys",
+      "description": "Short Sleeve training jerseys in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1234,
+      "compare_at_price_inr": 1480,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Lavender",
+        "Forest Green"
+      ],
+      "stock_quantity": 76,
+      "sku": "FJ-056-598",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-056.jpg",
+      "image_search_query": "Training Jerseys Short Sleeve Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-057",
+      "name": "Black Short Sleeve Goalkeeper Jersey 057",
+      "category": "Football Jerseys",
+      "subcategory": "Goalkeeper Jerseys",
+      "description": "Short Sleeve goalkeeper jerseys in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1371,
+      "compare_at_price_inr": 1650,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Black",
+        "Teal"
+      ],
+      "stock_quantity": 93,
+      "sku": "FJ-057-627",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-057.jpg",
+      "image_search_query": "Goalkeeper Jerseys Short Sleeve Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-058",
+      "name": "Sky Blue Short Sleeve Kids Jersey 058",
+      "category": "Football Jerseys",
+      "subcategory": "Kids Jerseys",
+      "description": "Short Sleeve kids jerseys in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1508,
+      "compare_at_price_inr": 1810,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Black"
+      ],
+      "stock_quantity": 14,
+      "sku": "FJ-058-656",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-058.jpg",
+      "image_search_query": "Kids Jerseys Short Sleeve Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-059",
+      "name": "Olive Short Sleeve Custom Jersey 059",
+      "category": "Football Jerseys",
+      "subcategory": "Custom Jerseys",
+      "description": "Short Sleeve custom jerseys in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1645,
+      "compare_at_price_inr": 1970,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Olive",
+        "Sky Blue"
+      ],
+      "stock_quantity": 31,
+      "sku": "FJ-059-685",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-059.jpg",
+      "image_search_query": "Custom Jerseys Short Sleeve Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-060",
+      "name": "Pastel Pink Short Sleeve Fan Edition Jersey 060",
+      "category": "Football Jerseys",
+      "subcategory": "Fan Edition Jerseys",
+      "description": "Short Sleeve fan edition jerseys in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1782,
+      "compare_at_price_inr": 2140,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Olive"
+      ],
+      "stock_quantity": 48,
+      "sku": "FJ-060-714",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-060.jpg",
+      "image_search_query": "Fan Edition Jerseys Short Sleeve Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-061",
+      "name": "Lavender Training Club Jersey 061",
+      "category": "Football Jerseys",
+      "subcategory": "Club Jerseys",
+      "description": "Training club jerseys in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1919,
+      "compare_at_price_inr": 2300,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Lavender",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 65,
+      "sku": "FJ-061-743",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-061.jpg",
+      "image_search_query": "Club Jerseys Training Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-062",
+      "name": "Cream Training National Team Jersey 062",
+      "category": "Football Jerseys",
+      "subcategory": "National Team Jerseys",
+      "description": "Training national team jerseys in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2056,
+      "compare_at_price_inr": 2470,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Cream",
+        "Lavender"
+      ],
+      "stock_quantity": 82,
+      "sku": "FJ-062-772",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-062.jpg",
+      "image_search_query": "National Team Jerseys Training Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-063",
+      "name": "Navy Blue Training Retro Jersey 063",
+      "category": "Football Jerseys",
+      "subcategory": "Retro Jerseys",
+      "description": "Training retro jerseys in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2193,
+      "compare_at_price_inr": 2630,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Cream"
+      ],
+      "stock_quantity": 99,
+      "sku": "FJ-063-801",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-063.jpg",
+      "image_search_query": "Retro Jerseys Training Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-064",
+      "name": "Olive Training Home Kit 064",
+      "category": "Football Jerseys",
+      "subcategory": "Home Kits",
+      "description": "Training home kits in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2330,
+      "compare_at_price_inr": 2800,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Olive",
+        "Navy Blue"
+      ],
+      "stock_quantity": 20,
+      "sku": "FJ-064-830",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-064.jpg",
+      "image_search_query": "Home Kits Training Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-065",
+      "name": "Pastel Pink Training Away Kit 065",
+      "category": "Football Jerseys",
+      "subcategory": "Away Kits",
+      "description": "Training away kits in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2467,
+      "compare_at_price_inr": 2960,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Maroon"
+      ],
+      "stock_quantity": 37,
+      "sku": "FJ-065-859",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-065.jpg",
+      "image_search_query": "Away Kits Training Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-066",
+      "name": "Lavender Training Training Jersey 066",
+      "category": "Football Jerseys",
+      "subcategory": "Training Jerseys",
+      "description": "Training training jerseys in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2604,
+      "compare_at_price_inr": 3120,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Lavender",
+        "Grey"
+      ],
+      "stock_quantity": 54,
+      "sku": "FJ-066-888",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-066.jpg",
+      "image_search_query": "Training Jerseys Training Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-067",
+      "name": "Cream Training Goalkeeper Jersey 067",
+      "category": "Football Jerseys",
+      "subcategory": "Goalkeeper Jerseys",
+      "description": "Training goalkeeper jerseys in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 941,
+      "compare_at_price_inr": 1130,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Cream",
+        "Mustard"
+      ],
+      "stock_quantity": 71,
+      "sku": "FJ-067-917",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-067.jpg",
+      "image_search_query": "Goalkeeper Jerseys Training Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-068",
+      "name": "Navy Blue Training Kids Jersey 068",
+      "category": "Football Jerseys",
+      "subcategory": "Kids Jerseys",
+      "description": "Training kids jerseys in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1078,
+      "compare_at_price_inr": 1290,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Brown"
+      ],
+      "stock_quantity": 88,
+      "sku": "FJ-068-946",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-068.jpg",
+      "image_search_query": "Kids Jerseys Training Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-069",
+      "name": "Maroon Training Custom Jersey 069",
+      "category": "Football Jerseys",
+      "subcategory": "Custom Jerseys",
+      "description": "Training custom jerseys in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1215,
+      "compare_at_price_inr": 1460,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Maroon",
+        "White"
+      ],
+      "stock_quantity": 9,
+      "sku": "FJ-069-975",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-069.jpg",
+      "image_search_query": "Custom Jerseys Training Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-070",
+      "name": "Grey Training Fan Edition Jersey 070",
+      "category": "Football Jerseys",
+      "subcategory": "Fan Edition Jerseys",
+      "description": "Training fan edition jerseys in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1352,
+      "compare_at_price_inr": 1620,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Grey",
+        "Red"
+      ],
+      "stock_quantity": 26,
+      "sku": "FJ-070-007",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-070.jpg",
+      "image_search_query": "Fan Edition Jerseys Training Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-071",
+      "name": "Lavender Goalkeeper Club Jersey 071",
+      "category": "Football Jerseys",
+      "subcategory": "Club Jerseys",
+      "description": "Goalkeeper club jerseys in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1489,
+      "compare_at_price_inr": 1790,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Lavender",
+        "Beige"
+      ],
+      "stock_quantity": 43,
+      "sku": "FJ-071-036",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-071.jpg",
+      "image_search_query": "Club Jerseys Goalkeeper Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-072",
+      "name": "Cream Goalkeeper National Team Jersey 072",
+      "category": "Football Jerseys",
+      "subcategory": "National Team Jerseys",
+      "description": "Goalkeeper national team jerseys in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1626,
+      "compare_at_price_inr": 1950,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Cream",
+        "Forest Green"
+      ],
+      "stock_quantity": 60,
+      "sku": "FJ-072-065",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-072.jpg",
+      "image_search_query": "National Team Jerseys Goalkeeper Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-073",
+      "name": "Navy Blue Goalkeeper Retro Jersey 073",
+      "category": "Football Jerseys",
+      "subcategory": "Retro Jerseys",
+      "description": "Goalkeeper retro jerseys in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1763,
+      "compare_at_price_inr": 2120,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Teal"
+      ],
+      "stock_quantity": 77,
+      "sku": "FJ-073-094",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-073.jpg",
+      "image_search_query": "Retro Jerseys Goalkeeper Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-074",
+      "name": "Maroon Goalkeeper Home Kit 074",
+      "category": "Football Jerseys",
+      "subcategory": "Home Kits",
+      "description": "Goalkeeper home kits in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1900,
+      "compare_at_price_inr": 2280,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Maroon",
+        "Black"
+      ],
+      "stock_quantity": 94,
+      "sku": "FJ-074-123",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-074.jpg",
+      "image_search_query": "Home Kits Goalkeeper Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-075",
+      "name": "Grey Goalkeeper Away Kit 075",
+      "category": "Football Jerseys",
+      "subcategory": "Away Kits",
+      "description": "Goalkeeper away kits in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2037,
+      "compare_at_price_inr": 2440,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Grey",
+        "Sky Blue"
+      ],
+      "stock_quantity": 15,
+      "sku": "FJ-075-152",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-075.jpg",
+      "image_search_query": "Away Kits Goalkeeper Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-076",
+      "name": "Mustard Goalkeeper Training Jersey 076",
+      "category": "Football Jerseys",
+      "subcategory": "Training Jerseys",
+      "description": "Goalkeeper training jerseys in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2174,
+      "compare_at_price_inr": 2610,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Mustard",
+        "Olive"
+      ],
+      "stock_quantity": 32,
+      "sku": "FJ-076-181",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-076.jpg",
+      "image_search_query": "Training Jerseys Goalkeeper Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-077",
+      "name": "Brown Goalkeeper Goalkeeper Jersey 077",
+      "category": "Football Jerseys",
+      "subcategory": "Goalkeeper Jerseys",
+      "description": "Goalkeeper goalkeeper jerseys in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2311,
+      "compare_at_price_inr": 2770,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Brown",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 49,
+      "sku": "FJ-077-210",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-077.jpg",
+      "image_search_query": "Goalkeeper Jerseys Goalkeeper Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-078",
+      "name": "Navy Blue Goalkeeper Kids Jersey 078",
+      "category": "Football Jerseys",
+      "subcategory": "Kids Jerseys",
+      "description": "Goalkeeper kids jerseys in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2448,
+      "compare_at_price_inr": 2940,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Lavender"
+      ],
+      "stock_quantity": 66,
+      "sku": "FJ-078-239",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-078.jpg",
+      "image_search_query": "Kids Jerseys Goalkeeper Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-079",
+      "name": "Maroon Goalkeeper Custom Jersey 079",
+      "category": "Football Jerseys",
+      "subcategory": "Custom Jerseys",
+      "description": "Goalkeeper custom jerseys in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2585,
+      "compare_at_price_inr": 3100,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Maroon",
+        "Cream"
+      ],
+      "stock_quantity": 83,
+      "sku": "FJ-079-268",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-079.jpg",
+      "image_search_query": "Custom Jerseys Goalkeeper Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-080",
+      "name": "Grey Goalkeeper Fan Edition Jersey 080",
+      "category": "Football Jerseys",
+      "subcategory": "Fan Edition Jerseys",
+      "description": "Goalkeeper fan edition jerseys in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 922,
+      "compare_at_price_inr": 1110,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Grey",
+        "Navy Blue"
+      ],
+      "stock_quantity": 100,
+      "sku": "FJ-080-297",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-080.jpg",
+      "image_search_query": "Fan Edition Jerseys Goalkeeper Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-081",
+      "name": "Mustard Away Match Club Jersey 081",
+      "category": "Football Jerseys",
+      "subcategory": "Club Jerseys",
+      "description": "Away Match club jerseys in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1059,
+      "compare_at_price_inr": 1270,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Mustard",
+        "Maroon"
+      ],
+      "stock_quantity": 21,
+      "sku": "FJ-081-326",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-081.jpg",
+      "image_search_query": "Club Jerseys Away Match Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-082",
+      "name": "Brown Away Match National Team Jersey 082",
+      "category": "Football Jerseys",
+      "subcategory": "National Team Jerseys",
+      "description": "Away Match national team jerseys in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1196,
+      "compare_at_price_inr": 1440,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Brown",
+        "Grey"
+      ],
+      "stock_quantity": 38,
+      "sku": "FJ-082-355",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-082.jpg",
+      "image_search_query": "National Team Jerseys Away Match Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-083",
+      "name": "White Away Match Retro Jersey 083",
+      "category": "Football Jerseys",
+      "subcategory": "Retro Jerseys",
+      "description": "Away Match retro jerseys in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1333,
+      "compare_at_price_inr": 1600,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "White",
+        "Mustard"
+      ],
+      "stock_quantity": 55,
+      "sku": "FJ-083-384",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-083.jpg",
+      "image_search_query": "Retro Jerseys Away Match White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-084",
+      "name": "Red Away Match Home Kit 084",
+      "category": "Football Jerseys",
+      "subcategory": "Home Kits",
+      "description": "Away Match home kits in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1470,
+      "compare_at_price_inr": 1760,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Red",
+        "Brown"
+      ],
+      "stock_quantity": 72,
+      "sku": "FJ-084-413",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-084.jpg",
+      "image_search_query": "Home Kits Away Match Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-085",
+      "name": "Grey Away Match Away Kit 085",
+      "category": "Football Jerseys",
+      "subcategory": "Away Kits",
+      "description": "Away Match away kits in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1607,
+      "compare_at_price_inr": 1930,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Grey",
+        "White"
+      ],
+      "stock_quantity": 89,
+      "sku": "FJ-085-442",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-085.jpg",
+      "image_search_query": "Away Kits Away Match Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-086",
+      "name": "Mustard Away Match Training Jersey 086",
+      "category": "Football Jerseys",
+      "subcategory": "Training Jerseys",
+      "description": "Away Match training jerseys in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1744,
+      "compare_at_price_inr": 2090,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Mustard",
+        "Red"
+      ],
+      "stock_quantity": 10,
+      "sku": "FJ-086-471",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-086.jpg",
+      "image_search_query": "Training Jerseys Away Match Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-087",
+      "name": "Brown Away Match Goalkeeper Jersey 087",
+      "category": "Football Jerseys",
+      "subcategory": "Goalkeeper Jerseys",
+      "description": "Away Match goalkeeper jerseys in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1881,
+      "compare_at_price_inr": 2260,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Brown",
+        "Beige"
+      ],
+      "stock_quantity": 27,
+      "sku": "FJ-087-500",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-087.jpg",
+      "image_search_query": "Goalkeeper Jerseys Away Match Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-088",
+      "name": "White Away Match Kids Jersey 088",
+      "category": "Football Jerseys",
+      "subcategory": "Kids Jerseys",
+      "description": "Away Match kids jerseys in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2018,
+      "compare_at_price_inr": 2420,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Forest Green"
+      ],
+      "stock_quantity": 44,
+      "sku": "FJ-088-529",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-088.jpg",
+      "image_search_query": "Kids Jerseys Away Match White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-089",
+      "name": "Red Away Match Custom Jersey 089",
+      "category": "Football Jerseys",
+      "subcategory": "Custom Jerseys",
+      "description": "Away Match custom jerseys in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2155,
+      "compare_at_price_inr": 2590,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Red",
+        "Teal"
+      ],
+      "stock_quantity": 61,
+      "sku": "FJ-089-558",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-089.jpg",
+      "image_search_query": "Custom Jerseys Away Match Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-090",
+      "name": "Beige Away Match Fan Edition Jersey 090",
+      "category": "Football Jerseys",
+      "subcategory": "Fan Edition Jerseys",
+      "description": "Away Match fan edition jerseys in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2292,
+      "compare_at_price_inr": 2750,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Beige",
+        "Black"
+      ],
+      "stock_quantity": 78,
+      "sku": "FJ-090-587",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-090.jpg",
+      "image_search_query": "Fan Edition Jerseys Away Match Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-091",
+      "name": "Forest Green Home Match Club Jersey 091",
+      "category": "Football Jerseys",
+      "subcategory": "Club Jerseys",
+      "description": "Home Match club jerseys in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2429,
+      "compare_at_price_inr": 2910,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Sky Blue"
+      ],
+      "stock_quantity": 95,
+      "sku": "FJ-091-616",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-091.jpg",
+      "image_search_query": "Club Jerseys Home Match Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-092",
+      "name": "Brown Home Match National Team Jersey 092",
+      "category": "Football Jerseys",
+      "subcategory": "National Team Jerseys",
+      "description": "Home Match national team jerseys in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2566,
+      "compare_at_price_inr": 3080,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Brown",
+        "Olive"
+      ],
+      "stock_quantity": 16,
+      "sku": "FJ-092-645",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-092.jpg",
+      "image_search_query": "National Team Jerseys Home Match Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-093",
+      "name": "White Home Match Retro Jersey 093",
+      "category": "Football Jerseys",
+      "subcategory": "Retro Jerseys",
+      "description": "Home Match retro jerseys in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 903,
+      "compare_at_price_inr": 1080,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "White",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 33,
+      "sku": "FJ-093-674",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-093.jpg",
+      "image_search_query": "Retro Jerseys Home Match White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-094",
+      "name": "Red Home Match Home Kit 094",
+      "category": "Football Jerseys",
+      "subcategory": "Home Kits",
+      "description": "Home Match home kits in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1040,
+      "compare_at_price_inr": 1250,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Red",
+        "Lavender"
+      ],
+      "stock_quantity": 50,
+      "sku": "FJ-094-703",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-094.jpg",
+      "image_search_query": "Home Kits Home Match Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-095",
+      "name": "Beige Home Match Away Kit 095",
+      "category": "Football Jerseys",
+      "subcategory": "Away Kits",
+      "description": "Home Match away kits in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1177,
+      "compare_at_price_inr": 1410,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Beige",
+        "Cream"
+      ],
+      "stock_quantity": 67,
+      "sku": "FJ-095-732",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-095.jpg",
+      "image_search_query": "Away Kits Home Match Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-096",
+      "name": "Forest Green Home Match Training Jersey 096",
+      "category": "Football Jerseys",
+      "subcategory": "Training Jerseys",
+      "description": "Home Match training jerseys in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1314,
+      "compare_at_price_inr": 1580,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Forest Green",
+        "Navy Blue"
+      ],
+      "stock_quantity": 84,
+      "sku": "FJ-096-761",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-096.jpg",
+      "image_search_query": "Training Jerseys Home Match Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-097",
+      "name": "Teal Home Match Goalkeeper Jersey 097",
+      "category": "Football Jerseys",
+      "subcategory": "Goalkeeper Jerseys",
+      "description": "Home Match goalkeeper jerseys in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1451,
+      "compare_at_price_inr": 1740,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Teal",
+        "Maroon"
+      ],
+      "stock_quantity": 5,
+      "sku": "FJ-097-790",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-097.jpg",
+      "image_search_query": "Goalkeeper Jerseys Home Match Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-098",
+      "name": "Black Home Match Kids Jersey 098",
+      "category": "Football Jerseys",
+      "subcategory": "Kids Jerseys",
+      "description": "Home Match kids jerseys in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1588,
+      "compare_at_price_inr": 1910,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "Grey"
+      ],
+      "stock_quantity": 22,
+      "sku": "FJ-098-819",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-098.jpg",
+      "image_search_query": "Kids Jerseys Home Match Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-099",
+      "name": "Red Home Match Custom Jersey 099",
+      "category": "Football Jerseys",
+      "subcategory": "Custom Jerseys",
+      "description": "Home Match custom jerseys in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1725,
+      "compare_at_price_inr": 2070,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "Kids 6-8Y"
+      ],
+      "colors": [
+        "Red",
+        "Mustard"
+      ],
+      "stock_quantity": 39,
+      "sku": "FJ-099-848",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-099.jpg",
+      "image_search_query": "Custom Jerseys Home Match Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FJ-100",
+      "name": "Beige Home Match Fan Edition Jersey 100",
+      "category": "Football Jerseys",
+      "subcategory": "Fan Edition Jerseys",
+      "description": "Home Match fan edition jerseys in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1862,
+      "compare_at_price_inr": 2230,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Beige",
+        "Brown"
+      ],
+      "stock_quantity": 56,
+      "sku": "FJ-100-877",
+      "status": "draft",
+      "image": "../images/football_jerseys/fj-100.jpg",
+      "image_search_query": "Fan Edition Jerseys Home Match Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    }
+  ]
+}

@@ -1,0 +1,2905 @@
+{
+  "category": "Family Store",
+  "product_count": 100,
+  "products": [
+    {
+      "product_id": "FS-001",
+      "name": "Black Matching Cotton Men's Collection 001",
+      "category": "Family Store",
+      "subcategory": "Men's Collection",
+      "description": "Matching Cotton men's collection in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1299,
+      "compare_at_price_inr": 1560,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Black",
+        "Maroon"
+      ],
+      "stock_quantity": 5,
+      "sku": "FS-001-000",
+      "status": "draft",
+      "image": "../images/family_store/fs-001.jpg",
+      "image_search_query": "Men's Collection Matching Cotton Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-002",
+      "name": "Sky Blue Matching Cotton Women's Collection 002",
+      "category": "Family Store",
+      "subcategory": "Women's Collection",
+      "description": "Matching Cotton women's collection in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1436,
+      "compare_at_price_inr": 1720,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Grey"
+      ],
+      "stock_quantity": 22,
+      "sku": "FS-002-029",
+      "status": "draft",
+      "image": "../images/family_store/fs-002.jpg",
+      "image_search_query": "Women's Collection Matching Cotton Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-003",
+      "name": "Olive Matching Cotton Boys Collection 003",
+      "category": "Family Store",
+      "subcategory": "Boys Collection",
+      "description": "Matching Cotton boys collection in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1573,
+      "compare_at_price_inr": 1890,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Olive",
+        "Mustard"
+      ],
+      "stock_quantity": 39,
+      "sku": "FS-003-058",
+      "status": "draft",
+      "image": "../images/family_store/fs-003.jpg",
+      "image_search_query": "Boys Collection Matching Cotton Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-004",
+      "name": "Pastel Pink Matching Cotton Girls Collection 004",
+      "category": "Family Store",
+      "subcategory": "Girls Collection",
+      "description": "Matching Cotton girls collection in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1710,
+      "compare_at_price_inr": 2050,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Brown"
+      ],
+      "stock_quantity": 56,
+      "sku": "FS-004-087",
+      "status": "draft",
+      "image": "../images/family_store/fs-004.jpg",
+      "image_search_query": "Girls Collection Matching Cotton Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-005",
+      "name": "Lavender Matching Cotton Family Matching Set 005",
+      "category": "Family Store",
+      "subcategory": "Family Matching Sets",
+      "description": "Matching Cotton family matching sets in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1847,
+      "compare_at_price_inr": 2220,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Lavender",
+        "White"
+      ],
+      "stock_quantity": 73,
+      "sku": "FS-005-116",
+      "status": "draft",
+      "image": "../images/family_store/fs-005.jpg",
+      "image_search_query": "Family Matching Sets Matching Cotton Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-006",
+      "name": "Cream Matching Cotton Couple Wear 006",
+      "category": "Family Store",
+      "subcategory": "Couple Wear",
+      "description": "Matching Cotton couple wear in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1984,
+      "compare_at_price_inr": 2380,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Cream",
+        "Red"
+      ],
+      "stock_quantity": 90,
+      "sku": "FS-006-145",
+      "status": "draft",
+      "image": "../images/family_store/fs-006.jpg",
+      "image_search_query": "Couple Wear Matching Cotton Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-007",
+      "name": "Navy Blue Matching Cotton Family Occasion Wear 007",
+      "category": "Family Store",
+      "subcategory": "Family Occasion Wear",
+      "description": "Matching Cotton family occasion wear in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2121,
+      "compare_at_price_inr": 2550,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Beige"
+      ],
+      "stock_quantity": 11,
+      "sku": "FS-007-174",
+      "status": "draft",
+      "image": "../images/family_store/fs-007.jpg",
+      "image_search_query": "Family Occasion Wear Matching Cotton Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-008",
+      "name": "Olive Matching Cotton Festive Set 008",
+      "category": "Family Store",
+      "subcategory": "Festive Sets",
+      "description": "Matching Cotton festive sets in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2258,
+      "compare_at_price_inr": 2710,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Olive",
+        "Forest Green"
+      ],
+      "stock_quantity": 28,
+      "sku": "FS-008-203",
+      "status": "draft",
+      "image": "../images/family_store/fs-008.jpg",
+      "image_search_query": "Festive Sets Matching Cotton Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-009",
+      "name": "Pastel Pink Matching Cotton Casual Set 009",
+      "category": "Family Store",
+      "subcategory": "Casual Sets",
+      "description": "Matching Cotton casual sets in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2395,
+      "compare_at_price_inr": 2870,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Teal"
+      ],
+      "stock_quantity": 45,
+      "sku": "FS-009-232",
+      "status": "draft",
+      "image": "../images/family_store/fs-009.jpg",
+      "image_search_query": "Casual Sets Matching Cotton Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-010",
+      "name": "Lavender Matching Cotton Travel Set 010",
+      "category": "Family Store",
+      "subcategory": "Travel Sets",
+      "description": "Matching Cotton travel sets in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2532,
+      "compare_at_price_inr": 3040,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Lavender",
+        "Black"
+      ],
+      "stock_quantity": 62,
+      "sku": "FS-010-261",
+      "status": "draft",
+      "image": "../images/family_store/fs-010.jpg",
+      "image_search_query": "Travel Sets Matching Cotton Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-011",
+      "name": "Cream Festive Print Men's Collection 011",
+      "category": "Family Store",
+      "subcategory": "Men's Collection",
+      "description": "Festive Print men's collection in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2669,
+      "compare_at_price_inr": 3200,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Cream",
+        "Sky Blue"
+      ],
+      "stock_quantity": 79,
+      "sku": "FS-011-290",
+      "status": "draft",
+      "image": "../images/family_store/fs-011.jpg",
+      "image_search_query": "Men's Collection Festive Print Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-012",
+      "name": "Navy Blue Festive Print Women's Collection 012",
+      "category": "Family Store",
+      "subcategory": "Women's Collection",
+      "description": "Festive Print women's collection in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2806,
+      "compare_at_price_inr": 3370,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Olive"
+      ],
+      "stock_quantity": 96,
+      "sku": "FS-012-319",
+      "status": "draft",
+      "image": "../images/family_store/fs-012.jpg",
+      "image_search_query": "Women's Collection Festive Print Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-013",
+      "name": "Maroon Festive Print Boys Collection 013",
+      "category": "Family Store",
+      "subcategory": "Boys Collection",
+      "description": "Festive Print boys collection in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2943,
+      "compare_at_price_inr": 3530,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Maroon",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 17,
+      "sku": "FS-013-348",
+      "status": "draft",
+      "image": "../images/family_store/fs-013.jpg",
+      "image_search_query": "Boys Collection Festive Print Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-014",
+      "name": "Grey Festive Print Girls Collection 014",
+      "category": "Family Store",
+      "subcategory": "Girls Collection",
+      "description": "Festive Print girls collection in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 3080,
+      "compare_at_price_inr": 3700,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Grey",
+        "Lavender"
+      ],
+      "stock_quantity": 34,
+      "sku": "FS-014-377",
+      "status": "draft",
+      "image": "../images/family_store/fs-014.jpg",
+      "image_search_query": "Girls Collection Festive Print Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-015",
+      "name": "Lavender Festive Print Family Matching Set 015",
+      "category": "Family Store",
+      "subcategory": "Family Matching Sets",
+      "description": "Festive Print family matching sets in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1417,
+      "compare_at_price_inr": 1700,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Lavender",
+        "Cream"
+      ],
+      "stock_quantity": 51,
+      "sku": "FS-015-406",
+      "status": "draft",
+      "image": "../images/family_store/fs-015.jpg",
+      "image_search_query": "Family Matching Sets Festive Print Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-016",
+      "name": "Cream Festive Print Couple Wear 016",
+      "category": "Family Store",
+      "subcategory": "Couple Wear",
+      "description": "Festive Print couple wear in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1554,
+      "compare_at_price_inr": 1860,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Cream",
+        "Navy Blue"
+      ],
+      "stock_quantity": 68,
+      "sku": "FS-016-435",
+      "status": "draft",
+      "image": "../images/family_store/fs-016.jpg",
+      "image_search_query": "Couple Wear Festive Print Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-017",
+      "name": "Navy Blue Festive Print Family Occasion Wear 017",
+      "category": "Family Store",
+      "subcategory": "Family Occasion Wear",
+      "description": "Festive Print family occasion wear in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1691,
+      "compare_at_price_inr": 2030,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Maroon"
+      ],
+      "stock_quantity": 85,
+      "sku": "FS-017-464",
+      "status": "draft",
+      "image": "../images/family_store/fs-017.jpg",
+      "image_search_query": "Family Occasion Wear Festive Print Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-018",
+      "name": "Maroon Festive Print Festive Set 018",
+      "category": "Family Store",
+      "subcategory": "Festive Sets",
+      "description": "Festive Print festive sets in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1828,
+      "compare_at_price_inr": 2190,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Maroon",
+        "Grey"
+      ],
+      "stock_quantity": 6,
+      "sku": "FS-018-493",
+      "status": "draft",
+      "image": "../images/family_store/fs-018.jpg",
+      "image_search_query": "Festive Sets Festive Print Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-019",
+      "name": "Grey Festive Print Casual Set 019",
+      "category": "Family Store",
+      "subcategory": "Casual Sets",
+      "description": "Festive Print casual sets in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1965,
+      "compare_at_price_inr": 2360,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Grey",
+        "Mustard"
+      ],
+      "stock_quantity": 23,
+      "sku": "FS-019-522",
+      "status": "draft",
+      "image": "../images/family_store/fs-019.jpg",
+      "image_search_query": "Casual Sets Festive Print Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-020",
+      "name": "Mustard Festive Print Travel Set 020",
+      "category": "Family Store",
+      "subcategory": "Travel Sets",
+      "description": "Festive Print travel sets in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2102,
+      "compare_at_price_inr": 2520,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Mustard",
+        "Brown"
+      ],
+      "stock_quantity": 40,
+      "sku": "FS-020-551",
+      "status": "draft",
+      "image": "../images/family_store/fs-020.jpg",
+      "image_search_query": "Travel Sets Festive Print Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-021",
+      "name": "Brown Classic Solid Men's Collection 021",
+      "category": "Family Store",
+      "subcategory": "Men's Collection",
+      "description": "Classic Solid men's collection in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2239,
+      "compare_at_price_inr": 2690,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Brown",
+        "White"
+      ],
+      "stock_quantity": 57,
+      "sku": "FS-021-580",
+      "status": "draft",
+      "image": "../images/family_store/fs-021.jpg",
+      "image_search_query": "Men's Collection Classic Solid Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-022",
+      "name": "Navy Blue Classic Solid Women's Collection 022",
+      "category": "Family Store",
+      "subcategory": "Women's Collection",
+      "description": "Classic Solid women's collection in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2376,
+      "compare_at_price_inr": 2850,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Red"
+      ],
+      "stock_quantity": 74,
+      "sku": "FS-022-609",
+      "status": "draft",
+      "image": "../images/family_store/fs-022.jpg",
+      "image_search_query": "Women's Collection Classic Solid Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-023",
+      "name": "Maroon Classic Solid Boys Collection 023",
+      "category": "Family Store",
+      "subcategory": "Boys Collection",
+      "description": "Classic Solid boys collection in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2513,
+      "compare_at_price_inr": 3020,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Maroon",
+        "Beige"
+      ],
+      "stock_quantity": 91,
+      "sku": "FS-023-638",
+      "status": "draft",
+      "image": "../images/family_store/fs-023.jpg",
+      "image_search_query": "Boys Collection Classic Solid Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-024",
+      "name": "Grey Classic Solid Girls Collection 024",
+      "category": "Family Store",
+      "subcategory": "Girls Collection",
+      "description": "Classic Solid girls collection in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2650,
+      "compare_at_price_inr": 3180,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Grey",
+        "Forest Green"
+      ],
+      "stock_quantity": 12,
+      "sku": "FS-024-667",
+      "status": "draft",
+      "image": "../images/family_store/fs-024.jpg",
+      "image_search_query": "Girls Collection Classic Solid Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-025",
+      "name": "Mustard Classic Solid Family Matching Set 025",
+      "category": "Family Store",
+      "subcategory": "Family Matching Sets",
+      "description": "Classic Solid family matching sets in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2787,
+      "compare_at_price_inr": 3340,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Mustard",
+        "Teal"
+      ],
+      "stock_quantity": 29,
+      "sku": "FS-025-696",
+      "status": "draft",
+      "image": "../images/family_store/fs-025.jpg",
+      "image_search_query": "Family Matching Sets Classic Solid Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-026",
+      "name": "Brown Classic Solid Couple Wear 026",
+      "category": "Family Store",
+      "subcategory": "Couple Wear",
+      "description": "Classic Solid couple wear in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2924,
+      "compare_at_price_inr": 3510,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Brown",
+        "Black"
+      ],
+      "stock_quantity": 46,
+      "sku": "FS-026-725",
+      "status": "draft",
+      "image": "../images/family_store/fs-026.jpg",
+      "image_search_query": "Couple Wear Classic Solid Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-027",
+      "name": "White Classic Solid Family Occasion Wear 027",
+      "category": "Family Store",
+      "subcategory": "Family Occasion Wear",
+      "description": "Classic Solid family occasion wear in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 3061,
+      "compare_at_price_inr": 3670,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "White",
+        "Sky Blue"
+      ],
+      "stock_quantity": 63,
+      "sku": "FS-027-754",
+      "status": "draft",
+      "image": "../images/family_store/fs-027.jpg",
+      "image_search_query": "Family Occasion Wear Classic Solid White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-028",
+      "name": "Red Classic Solid Festive Set 028",
+      "category": "Family Store",
+      "subcategory": "Festive Sets",
+      "description": "Classic Solid festive sets in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1398,
+      "compare_at_price_inr": 1680,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Red",
+        "Olive"
+      ],
+      "stock_quantity": 80,
+      "sku": "FS-028-783",
+      "status": "draft",
+      "image": "../images/family_store/fs-028.jpg",
+      "image_search_query": "Festive Sets Classic Solid Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-029",
+      "name": "Grey Classic Solid Casual Set 029",
+      "category": "Family Store",
+      "subcategory": "Casual Sets",
+      "description": "Classic Solid casual sets in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1535,
+      "compare_at_price_inr": 1840,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Grey",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 97,
+      "sku": "FS-029-812",
+      "status": "draft",
+      "image": "../images/family_store/fs-029.jpg",
+      "image_search_query": "Casual Sets Classic Solid Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-030",
+      "name": "Mustard Classic Solid Travel Set 030",
+      "category": "Family Store",
+      "subcategory": "Travel Sets",
+      "description": "Classic Solid travel sets in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1672,
+      "compare_at_price_inr": 2010,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Mustard",
+        "Lavender"
+      ],
+      "stock_quantity": 18,
+      "sku": "FS-030-841",
+      "status": "draft",
+      "image": "../images/family_store/fs-030.jpg",
+      "image_search_query": "Travel Sets Classic Solid Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-031",
+      "name": "Brown Coordinated Floral Men's Collection 031",
+      "category": "Family Store",
+      "subcategory": "Men's Collection",
+      "description": "Coordinated Floral men's collection in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1809,
+      "compare_at_price_inr": 2170,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Brown",
+        "Cream"
+      ],
+      "stock_quantity": 35,
+      "sku": "FS-031-870",
+      "status": "draft",
+      "image": "../images/family_store/fs-031.jpg",
+      "image_search_query": "Men's Collection Coordinated Floral Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-032",
+      "name": "White Coordinated Floral Women's Collection 032",
+      "category": "Family Store",
+      "subcategory": "Women's Collection",
+      "description": "Coordinated Floral women's collection in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1946,
+      "compare_at_price_inr": 2340,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Navy Blue"
+      ],
+      "stock_quantity": 52,
+      "sku": "FS-032-899",
+      "status": "draft",
+      "image": "../images/family_store/fs-032.jpg",
+      "image_search_query": "Women's Collection Coordinated Floral White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-033",
+      "name": "Red Coordinated Floral Boys Collection 033",
+      "category": "Family Store",
+      "subcategory": "Boys Collection",
+      "description": "Coordinated Floral boys collection in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2083,
+      "compare_at_price_inr": 2500,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Red",
+        "Maroon"
+      ],
+      "stock_quantity": 69,
+      "sku": "FS-033-928",
+      "status": "draft",
+      "image": "../images/family_store/fs-033.jpg",
+      "image_search_query": "Boys Collection Coordinated Floral Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-034",
+      "name": "Beige Coordinated Floral Girls Collection 034",
+      "category": "Family Store",
+      "subcategory": "Girls Collection",
+      "description": "Coordinated Floral girls collection in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2220,
+      "compare_at_price_inr": 2660,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Beige",
+        "Grey"
+      ],
+      "stock_quantity": 86,
+      "sku": "FS-034-957",
+      "status": "draft",
+      "image": "../images/family_store/fs-034.jpg",
+      "image_search_query": "Girls Collection Coordinated Floral Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-035",
+      "name": "Forest Green Coordinated Floral Family Matching Set 035",
+      "category": "Family Store",
+      "subcategory": "Family Matching Sets",
+      "description": "Coordinated Floral family matching sets in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2357,
+      "compare_at_price_inr": 2830,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Mustard"
+      ],
+      "stock_quantity": 7,
+      "sku": "FS-035-986",
+      "status": "draft",
+      "image": "../images/family_store/fs-035.jpg",
+      "image_search_query": "Family Matching Sets Coordinated Floral Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-036",
+      "name": "Brown Coordinated Floral Couple Wear 036",
+      "category": "Family Store",
+      "subcategory": "Couple Wear",
+      "description": "Coordinated Floral couple wear in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2494,
+      "compare_at_price_inr": 2990,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Brown",
+        "Brown"
+      ],
+      "stock_quantity": 24,
+      "sku": "FS-036-018",
+      "status": "draft",
+      "image": "../images/family_store/fs-036.jpg",
+      "image_search_query": "Couple Wear Coordinated Floral Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-037",
+      "name": "White Coordinated Floral Family Occasion Wear 037",
+      "category": "Family Store",
+      "subcategory": "Family Occasion Wear",
+      "description": "Coordinated Floral family occasion wear in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2631,
+      "compare_at_price_inr": 3160,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "White",
+        "White"
+      ],
+      "stock_quantity": 41,
+      "sku": "FS-037-047",
+      "status": "draft",
+      "image": "../images/family_store/fs-037.jpg",
+      "image_search_query": "Family Occasion Wear Coordinated Floral White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-038",
+      "name": "Red Coordinated Floral Festive Set 038",
+      "category": "Family Store",
+      "subcategory": "Festive Sets",
+      "description": "Coordinated Floral festive sets in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2768,
+      "compare_at_price_inr": 3320,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Red",
+        "Red"
+      ],
+      "stock_quantity": 58,
+      "sku": "FS-038-076",
+      "status": "draft",
+      "image": "../images/family_store/fs-038.jpg",
+      "image_search_query": "Festive Sets Coordinated Floral Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-039",
+      "name": "Beige Coordinated Floral Casual Set 039",
+      "category": "Family Store",
+      "subcategory": "Casual Sets",
+      "description": "Coordinated Floral casual sets in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2905,
+      "compare_at_price_inr": 3490,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Beige",
+        "Beige"
+      ],
+      "stock_quantity": 75,
+      "sku": "FS-039-105",
+      "status": "draft",
+      "image": "../images/family_store/fs-039.jpg",
+      "image_search_query": "Casual Sets Coordinated Floral Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-040",
+      "name": "Forest Green Coordinated Floral Travel Set 040",
+      "category": "Family Store",
+      "subcategory": "Travel Sets",
+      "description": "Coordinated Floral travel sets in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 3042,
+      "compare_at_price_inr": 3650,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Forest Green",
+        "Forest Green"
+      ],
+      "stock_quantity": 92,
+      "sku": "FS-040-134",
+      "status": "draft",
+      "image": "../images/family_store/fs-040.jpg",
+      "image_search_query": "Travel Sets Coordinated Floral Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-041",
+      "name": "Teal Weekend Casual Men's Collection 041",
+      "category": "Family Store",
+      "subcategory": "Men's Collection",
+      "description": "Weekend Casual men's collection in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1379,
+      "compare_at_price_inr": 1650,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Teal",
+        "Teal"
+      ],
+      "stock_quantity": 13,
+      "sku": "FS-041-163",
+      "status": "draft",
+      "image": "../images/family_store/fs-041.jpg",
+      "image_search_query": "Men's Collection Weekend Casual Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-042",
+      "name": "Black Weekend Casual Women's Collection 042",
+      "category": "Family Store",
+      "subcategory": "Women's Collection",
+      "description": "Weekend Casual women's collection in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1516,
+      "compare_at_price_inr": 1820,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "Black"
+      ],
+      "stock_quantity": 30,
+      "sku": "FS-042-192",
+      "status": "draft",
+      "image": "../images/family_store/fs-042.jpg",
+      "image_search_query": "Women's Collection Weekend Casual Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-043",
+      "name": "Red Weekend Casual Boys Collection 043",
+      "category": "Family Store",
+      "subcategory": "Boys Collection",
+      "description": "Weekend Casual boys collection in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1653,
+      "compare_at_price_inr": 1980,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Red",
+        "Sky Blue"
+      ],
+      "stock_quantity": 47,
+      "sku": "FS-043-221",
+      "status": "draft",
+      "image": "../images/family_store/fs-043.jpg",
+      "image_search_query": "Boys Collection Weekend Casual Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-044",
+      "name": "Beige Weekend Casual Girls Collection 044",
+      "category": "Family Store",
+      "subcategory": "Girls Collection",
+      "description": "Weekend Casual girls collection in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1790,
+      "compare_at_price_inr": 2150,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Beige",
+        "Olive"
+      ],
+      "stock_quantity": 64,
+      "sku": "FS-044-250",
+      "status": "draft",
+      "image": "../images/family_store/fs-044.jpg",
+      "image_search_query": "Girls Collection Weekend Casual Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-045",
+      "name": "Forest Green Weekend Casual Family Matching Set 045",
+      "category": "Family Store",
+      "subcategory": "Family Matching Sets",
+      "description": "Weekend Casual family matching sets in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1927,
+      "compare_at_price_inr": 2310,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 81,
+      "sku": "FS-045-279",
+      "status": "draft",
+      "image": "../images/family_store/fs-045.jpg",
+      "image_search_query": "Family Matching Sets Weekend Casual Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-046",
+      "name": "Teal Weekend Casual Couple Wear 046",
+      "category": "Family Store",
+      "subcategory": "Couple Wear",
+      "description": "Weekend Casual couple wear in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2064,
+      "compare_at_price_inr": 2480,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Teal",
+        "Lavender"
+      ],
+      "stock_quantity": 98,
+      "sku": "FS-046-308",
+      "status": "draft",
+      "image": "../images/family_store/fs-046.jpg",
+      "image_search_query": "Couple Wear Weekend Casual Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-047",
+      "name": "Black Weekend Casual Family Occasion Wear 047",
+      "category": "Family Store",
+      "subcategory": "Family Occasion Wear",
+      "description": "Weekend Casual family occasion wear in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2201,
+      "compare_at_price_inr": 2640,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Cream"
+      ],
+      "stock_quantity": 19,
+      "sku": "FS-047-337",
+      "status": "draft",
+      "image": "../images/family_store/fs-047.jpg",
+      "image_search_query": "Family Occasion Wear Weekend Casual Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-048",
+      "name": "Sky Blue Weekend Casual Festive Set 048",
+      "category": "Family Store",
+      "subcategory": "Festive Sets",
+      "description": "Weekend Casual festive sets in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2338,
+      "compare_at_price_inr": 2810,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Navy Blue"
+      ],
+      "stock_quantity": 36,
+      "sku": "FS-048-366",
+      "status": "draft",
+      "image": "../images/family_store/fs-048.jpg",
+      "image_search_query": "Festive Sets Weekend Casual Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-049",
+      "name": "Olive Weekend Casual Casual Set 049",
+      "category": "Family Store",
+      "subcategory": "Casual Sets",
+      "description": "Weekend Casual casual sets in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2475,
+      "compare_at_price_inr": 2970,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Olive",
+        "Maroon"
+      ],
+      "stock_quantity": 53,
+      "sku": "FS-049-395",
+      "status": "draft",
+      "image": "../images/family_store/fs-049.jpg",
+      "image_search_query": "Casual Sets Weekend Casual Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-050",
+      "name": "Forest Green Weekend Casual Travel Set 050",
+      "category": "Family Store",
+      "subcategory": "Travel Sets",
+      "description": "Weekend Casual travel sets in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2612,
+      "compare_at_price_inr": 3130,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Grey"
+      ],
+      "stock_quantity": 70,
+      "sku": "FS-050-424",
+      "status": "draft",
+      "image": "../images/family_store/fs-050.jpg",
+      "image_search_query": "Travel Sets Weekend Casual Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-051",
+      "name": "Teal Celebration Men's Collection 051",
+      "category": "Family Store",
+      "subcategory": "Men's Collection",
+      "description": "Celebration men's collection in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2749,
+      "compare_at_price_inr": 3300,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Teal",
+        "Mustard"
+      ],
+      "stock_quantity": 87,
+      "sku": "FS-051-453",
+      "status": "draft",
+      "image": "../images/family_store/fs-051.jpg",
+      "image_search_query": "Men's Collection Celebration Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-052",
+      "name": "Black Celebration Women's Collection 052",
+      "category": "Family Store",
+      "subcategory": "Women's Collection",
+      "description": "Celebration women's collection in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2886,
+      "compare_at_price_inr": 3460,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "stock_quantity": 8,
+      "sku": "FS-052-482",
+      "status": "draft",
+      "image": "../images/family_store/fs-052.jpg",
+      "image_search_query": "Women's Collection Celebration Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-053",
+      "name": "Sky Blue Celebration Boys Collection 053",
+      "category": "Family Store",
+      "subcategory": "Boys Collection",
+      "description": "Celebration boys collection in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 3023,
+      "compare_at_price_inr": 3630,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Sky Blue",
+        "White"
+      ],
+      "stock_quantity": 25,
+      "sku": "FS-053-511",
+      "status": "draft",
+      "image": "../images/family_store/fs-053.jpg",
+      "image_search_query": "Boys Collection Celebration Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-054",
+      "name": "Olive Celebration Girls Collection 054",
+      "category": "Family Store",
+      "subcategory": "Girls Collection",
+      "description": "Celebration girls collection in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1360,
+      "compare_at_price_inr": 1630,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Olive",
+        "Red"
+      ],
+      "stock_quantity": 42,
+      "sku": "FS-054-540",
+      "status": "draft",
+      "image": "../images/family_store/fs-054.jpg",
+      "image_search_query": "Girls Collection Celebration Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-055",
+      "name": "Pastel Pink Celebration Family Matching Set 055",
+      "category": "Family Store",
+      "subcategory": "Family Matching Sets",
+      "description": "Celebration family matching sets in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1497,
+      "compare_at_price_inr": 1800,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Beige"
+      ],
+      "stock_quantity": 59,
+      "sku": "FS-055-569",
+      "status": "draft",
+      "image": "../images/family_store/fs-055.jpg",
+      "image_search_query": "Family Matching Sets Celebration Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-056",
+      "name": "Lavender Celebration Couple Wear 056",
+      "category": "Family Store",
+      "subcategory": "Couple Wear",
+      "description": "Celebration couple wear in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1634,
+      "compare_at_price_inr": 1960,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Lavender",
+        "Forest Green"
+      ],
+      "stock_quantity": 76,
+      "sku": "FS-056-598",
+      "status": "draft",
+      "image": "../images/family_store/fs-056.jpg",
+      "image_search_query": "Couple Wear Celebration Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-057",
+      "name": "Black Celebration Family Occasion Wear 057",
+      "category": "Family Store",
+      "subcategory": "Family Occasion Wear",
+      "description": "Celebration family occasion wear in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1771,
+      "compare_at_price_inr": 2130,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "Teal"
+      ],
+      "stock_quantity": 93,
+      "sku": "FS-057-627",
+      "status": "draft",
+      "image": "../images/family_store/fs-057.jpg",
+      "image_search_query": "Family Occasion Wear Celebration Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-058",
+      "name": "Sky Blue Celebration Festive Set 058",
+      "category": "Family Store",
+      "subcategory": "Festive Sets",
+      "description": "Celebration festive sets in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1908,
+      "compare_at_price_inr": 2290,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Black"
+      ],
+      "stock_quantity": 14,
+      "sku": "FS-058-656",
+      "status": "draft",
+      "image": "../images/family_store/fs-058.jpg",
+      "image_search_query": "Festive Sets Celebration Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-059",
+      "name": "Olive Celebration Casual Set 059",
+      "category": "Family Store",
+      "subcategory": "Casual Sets",
+      "description": "Celebration casual sets in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2045,
+      "compare_at_price_inr": 2450,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Olive",
+        "Sky Blue"
+      ],
+      "stock_quantity": 31,
+      "sku": "FS-059-685",
+      "status": "draft",
+      "image": "../images/family_store/fs-059.jpg",
+      "image_search_query": "Casual Sets Celebration Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-060",
+      "name": "Pastel Pink Celebration Travel Set 060",
+      "category": "Family Store",
+      "subcategory": "Travel Sets",
+      "description": "Celebration travel sets in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2182,
+      "compare_at_price_inr": 2620,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Olive"
+      ],
+      "stock_quantity": 48,
+      "sku": "FS-060-714",
+      "status": "draft",
+      "image": "../images/family_store/fs-060.jpg",
+      "image_search_query": "Travel Sets Celebration Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-061",
+      "name": "Lavender Traditional Men's Collection 061",
+      "category": "Family Store",
+      "subcategory": "Men's Collection",
+      "description": "Traditional men's collection in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2319,
+      "compare_at_price_inr": 2780,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Lavender",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 65,
+      "sku": "FS-061-743",
+      "status": "draft",
+      "image": "../images/family_store/fs-061.jpg",
+      "image_search_query": "Men's Collection Traditional Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-062",
+      "name": "Cream Traditional Women's Collection 062",
+      "category": "Family Store",
+      "subcategory": "Women's Collection",
+      "description": "Traditional women's collection in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2456,
+      "compare_at_price_inr": 2950,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Cream",
+        "Lavender"
+      ],
+      "stock_quantity": 82,
+      "sku": "FS-062-772",
+      "status": "draft",
+      "image": "../images/family_store/fs-062.jpg",
+      "image_search_query": "Women's Collection Traditional Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-063",
+      "name": "Navy Blue Traditional Boys Collection 063",
+      "category": "Family Store",
+      "subcategory": "Boys Collection",
+      "description": "Traditional boys collection in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2593,
+      "compare_at_price_inr": 3110,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Cream"
+      ],
+      "stock_quantity": 99,
+      "sku": "FS-063-801",
+      "status": "draft",
+      "image": "../images/family_store/fs-063.jpg",
+      "image_search_query": "Boys Collection Traditional Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-064",
+      "name": "Olive Traditional Girls Collection 064",
+      "category": "Family Store",
+      "subcategory": "Girls Collection",
+      "description": "Traditional girls collection in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2730,
+      "compare_at_price_inr": 3280,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Olive",
+        "Navy Blue"
+      ],
+      "stock_quantity": 20,
+      "sku": "FS-064-830",
+      "status": "draft",
+      "image": "../images/family_store/fs-064.jpg",
+      "image_search_query": "Girls Collection Traditional Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-065",
+      "name": "Pastel Pink Traditional Family Matching Set 065",
+      "category": "Family Store",
+      "subcategory": "Family Matching Sets",
+      "description": "Traditional family matching sets in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2867,
+      "compare_at_price_inr": 3440,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Maroon"
+      ],
+      "stock_quantity": 37,
+      "sku": "FS-065-859",
+      "status": "draft",
+      "image": "../images/family_store/fs-065.jpg",
+      "image_search_query": "Family Matching Sets Traditional Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-066",
+      "name": "Lavender Traditional Couple Wear 066",
+      "category": "Family Store",
+      "subcategory": "Couple Wear",
+      "description": "Traditional couple wear in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 3004,
+      "compare_at_price_inr": 3600,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Lavender",
+        "Grey"
+      ],
+      "stock_quantity": 54,
+      "sku": "FS-066-888",
+      "status": "draft",
+      "image": "../images/family_store/fs-066.jpg",
+      "image_search_query": "Couple Wear Traditional Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-067",
+      "name": "Cream Traditional Family Occasion Wear 067",
+      "category": "Family Store",
+      "subcategory": "Family Occasion Wear",
+      "description": "Traditional family occasion wear in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1341,
+      "compare_at_price_inr": 1610,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Cream",
+        "Mustard"
+      ],
+      "stock_quantity": 71,
+      "sku": "FS-067-917",
+      "status": "draft",
+      "image": "../images/family_store/fs-067.jpg",
+      "image_search_query": "Family Occasion Wear Traditional Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-068",
+      "name": "Navy Blue Traditional Festive Set 068",
+      "category": "Family Store",
+      "subcategory": "Festive Sets",
+      "description": "Traditional festive sets in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1478,
+      "compare_at_price_inr": 1770,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Brown"
+      ],
+      "stock_quantity": 88,
+      "sku": "FS-068-946",
+      "status": "draft",
+      "image": "../images/family_store/fs-068.jpg",
+      "image_search_query": "Festive Sets Traditional Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-069",
+      "name": "Maroon Traditional Casual Set 069",
+      "category": "Family Store",
+      "subcategory": "Casual Sets",
+      "description": "Traditional casual sets in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1615,
+      "compare_at_price_inr": 1940,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Maroon",
+        "White"
+      ],
+      "stock_quantity": 9,
+      "sku": "FS-069-975",
+      "status": "draft",
+      "image": "../images/family_store/fs-069.jpg",
+      "image_search_query": "Casual Sets Traditional Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-070",
+      "name": "Grey Traditional Travel Set 070",
+      "category": "Family Store",
+      "subcategory": "Travel Sets",
+      "description": "Traditional travel sets in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1752,
+      "compare_at_price_inr": 2100,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Grey",
+        "Red"
+      ],
+      "stock_quantity": 26,
+      "sku": "FS-070-007",
+      "status": "draft",
+      "image": "../images/family_store/fs-070.jpg",
+      "image_search_query": "Travel Sets Traditional Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-071",
+      "name": "Lavender Minimal Men's Collection 071",
+      "category": "Family Store",
+      "subcategory": "Men's Collection",
+      "description": "Minimal men's collection in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1889,
+      "compare_at_price_inr": 2270,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Lavender",
+        "Beige"
+      ],
+      "stock_quantity": 43,
+      "sku": "FS-071-036",
+      "status": "draft",
+      "image": "../images/family_store/fs-071.jpg",
+      "image_search_query": "Men's Collection Minimal Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-072",
+      "name": "Cream Minimal Women's Collection 072",
+      "category": "Family Store",
+      "subcategory": "Women's Collection",
+      "description": "Minimal women's collection in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2026,
+      "compare_at_price_inr": 2430,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Cream",
+        "Forest Green"
+      ],
+      "stock_quantity": 60,
+      "sku": "FS-072-065",
+      "status": "draft",
+      "image": "../images/family_store/fs-072.jpg",
+      "image_search_query": "Women's Collection Minimal Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-073",
+      "name": "Navy Blue Minimal Boys Collection 073",
+      "category": "Family Store",
+      "subcategory": "Boys Collection",
+      "description": "Minimal boys collection in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2163,
+      "compare_at_price_inr": 2600,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Teal"
+      ],
+      "stock_quantity": 77,
+      "sku": "FS-073-094",
+      "status": "draft",
+      "image": "../images/family_store/fs-073.jpg",
+      "image_search_query": "Boys Collection Minimal Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-074",
+      "name": "Maroon Minimal Girls Collection 074",
+      "category": "Family Store",
+      "subcategory": "Girls Collection",
+      "description": "Minimal girls collection in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2300,
+      "compare_at_price_inr": 2760,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Maroon",
+        "Black"
+      ],
+      "stock_quantity": 94,
+      "sku": "FS-074-123",
+      "status": "draft",
+      "image": "../images/family_store/fs-074.jpg",
+      "image_search_query": "Girls Collection Minimal Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-075",
+      "name": "Grey Minimal Family Matching Set 075",
+      "category": "Family Store",
+      "subcategory": "Family Matching Sets",
+      "description": "Minimal family matching sets in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2437,
+      "compare_at_price_inr": 2920,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Grey",
+        "Sky Blue"
+      ],
+      "stock_quantity": 15,
+      "sku": "FS-075-152",
+      "status": "draft",
+      "image": "../images/family_store/fs-075.jpg",
+      "image_search_query": "Family Matching Sets Minimal Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-076",
+      "name": "Mustard Minimal Couple Wear 076",
+      "category": "Family Store",
+      "subcategory": "Couple Wear",
+      "description": "Minimal couple wear in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2574,
+      "compare_at_price_inr": 3090,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Mustard",
+        "Olive"
+      ],
+      "stock_quantity": 32,
+      "sku": "FS-076-181",
+      "status": "draft",
+      "image": "../images/family_store/fs-076.jpg",
+      "image_search_query": "Couple Wear Minimal Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-077",
+      "name": "Brown Minimal Family Occasion Wear 077",
+      "category": "Family Store",
+      "subcategory": "Family Occasion Wear",
+      "description": "Minimal family occasion wear in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2711,
+      "compare_at_price_inr": 3250,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Brown",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 49,
+      "sku": "FS-077-210",
+      "status": "draft",
+      "image": "../images/family_store/fs-077.jpg",
+      "image_search_query": "Family Occasion Wear Minimal Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-078",
+      "name": "Navy Blue Minimal Festive Set 078",
+      "category": "Family Store",
+      "subcategory": "Festive Sets",
+      "description": "Minimal festive sets in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2848,
+      "compare_at_price_inr": 3420,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Lavender"
+      ],
+      "stock_quantity": 66,
+      "sku": "FS-078-239",
+      "status": "draft",
+      "image": "../images/family_store/fs-078.jpg",
+      "image_search_query": "Festive Sets Minimal Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-079",
+      "name": "Maroon Minimal Casual Set 079",
+      "category": "Family Store",
+      "subcategory": "Casual Sets",
+      "description": "Minimal casual sets in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2985,
+      "compare_at_price_inr": 3580,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Maroon",
+        "Cream"
+      ],
+      "stock_quantity": 83,
+      "sku": "FS-079-268",
+      "status": "draft",
+      "image": "../images/family_store/fs-079.jpg",
+      "image_search_query": "Casual Sets Minimal Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-080",
+      "name": "Grey Minimal Travel Set 080",
+      "category": "Family Store",
+      "subcategory": "Travel Sets",
+      "description": "Minimal travel sets in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1322,
+      "compare_at_price_inr": 1590,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Grey",
+        "Navy Blue"
+      ],
+      "stock_quantity": 100,
+      "sku": "FS-080-297",
+      "status": "draft",
+      "image": "../images/family_store/fs-080.jpg",
+      "image_search_query": "Travel Sets Minimal Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-081",
+      "name": "Mustard Striped Men's Collection 081",
+      "category": "Family Store",
+      "subcategory": "Men's Collection",
+      "description": "Striped men's collection in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1459,
+      "compare_at_price_inr": 1750,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Mustard",
+        "Maroon"
+      ],
+      "stock_quantity": 21,
+      "sku": "FS-081-326",
+      "status": "draft",
+      "image": "../images/family_store/fs-081.jpg",
+      "image_search_query": "Men's Collection Striped Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-082",
+      "name": "Brown Striped Women's Collection 082",
+      "category": "Family Store",
+      "subcategory": "Women's Collection",
+      "description": "Striped women's collection in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1596,
+      "compare_at_price_inr": 1920,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Brown",
+        "Grey"
+      ],
+      "stock_quantity": 38,
+      "sku": "FS-082-355",
+      "status": "draft",
+      "image": "../images/family_store/fs-082.jpg",
+      "image_search_query": "Women's Collection Striped Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-083",
+      "name": "White Striped Boys Collection 083",
+      "category": "Family Store",
+      "subcategory": "Boys Collection",
+      "description": "Striped boys collection in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1733,
+      "compare_at_price_inr": 2080,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Mustard"
+      ],
+      "stock_quantity": 55,
+      "sku": "FS-083-384",
+      "status": "draft",
+      "image": "../images/family_store/fs-083.jpg",
+      "image_search_query": "Boys Collection Striped White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-084",
+      "name": "Red Striped Girls Collection 084",
+      "category": "Family Store",
+      "subcategory": "Girls Collection",
+      "description": "Striped girls collection in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1870,
+      "compare_at_price_inr": 2240,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Red",
+        "Brown"
+      ],
+      "stock_quantity": 72,
+      "sku": "FS-084-413",
+      "status": "draft",
+      "image": "../images/family_store/fs-084.jpg",
+      "image_search_query": "Girls Collection Striped Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-085",
+      "name": "Grey Striped Family Matching Set 085",
+      "category": "Family Store",
+      "subcategory": "Family Matching Sets",
+      "description": "Striped family matching sets in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2007,
+      "compare_at_price_inr": 2410,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Grey",
+        "White"
+      ],
+      "stock_quantity": 89,
+      "sku": "FS-085-442",
+      "status": "draft",
+      "image": "../images/family_store/fs-085.jpg",
+      "image_search_query": "Family Matching Sets Striped Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-086",
+      "name": "Mustard Striped Couple Wear 086",
+      "category": "Family Store",
+      "subcategory": "Couple Wear",
+      "description": "Striped couple wear in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2144,
+      "compare_at_price_inr": 2570,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Mustard",
+        "Red"
+      ],
+      "stock_quantity": 10,
+      "sku": "FS-086-471",
+      "status": "draft",
+      "image": "../images/family_store/fs-086.jpg",
+      "image_search_query": "Couple Wear Striped Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-087",
+      "name": "Brown Striped Family Occasion Wear 087",
+      "category": "Family Store",
+      "subcategory": "Family Occasion Wear",
+      "description": "Striped family occasion wear in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2281,
+      "compare_at_price_inr": 2740,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Brown",
+        "Beige"
+      ],
+      "stock_quantity": 27,
+      "sku": "FS-087-500",
+      "status": "draft",
+      "image": "../images/family_store/fs-087.jpg",
+      "image_search_query": "Family Occasion Wear Striped Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-088",
+      "name": "White Striped Festive Set 088",
+      "category": "Family Store",
+      "subcategory": "Festive Sets",
+      "description": "Striped festive sets in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2418,
+      "compare_at_price_inr": 2900,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "White",
+        "Forest Green"
+      ],
+      "stock_quantity": 44,
+      "sku": "FS-088-529",
+      "status": "draft",
+      "image": "../images/family_store/fs-088.jpg",
+      "image_search_query": "Festive Sets Striped White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-089",
+      "name": "Red Striped Casual Set 089",
+      "category": "Family Store",
+      "subcategory": "Casual Sets",
+      "description": "Striped casual sets in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2555,
+      "compare_at_price_inr": 3070,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Red",
+        "Teal"
+      ],
+      "stock_quantity": 61,
+      "sku": "FS-089-558",
+      "status": "draft",
+      "image": "../images/family_store/fs-089.jpg",
+      "image_search_query": "Casual Sets Striped Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-090",
+      "name": "Beige Striped Travel Set 090",
+      "category": "Family Store",
+      "subcategory": "Travel Sets",
+      "description": "Striped travel sets in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2692,
+      "compare_at_price_inr": 3230,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Beige",
+        "Black"
+      ],
+      "stock_quantity": 78,
+      "sku": "FS-090-587",
+      "status": "draft",
+      "image": "../images/family_store/fs-090.jpg",
+      "image_search_query": "Travel Sets Striped Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-091",
+      "name": "Forest Green Comfort Men's Collection 091",
+      "category": "Family Store",
+      "subcategory": "Men's Collection",
+      "description": "Comfort men's collection in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2829,
+      "compare_at_price_inr": 3390,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Forest Green",
+        "Sky Blue"
+      ],
+      "stock_quantity": 95,
+      "sku": "FS-091-616",
+      "status": "draft",
+      "image": "../images/family_store/fs-091.jpg",
+      "image_search_query": "Men's Collection Comfort Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-092",
+      "name": "Brown Comfort Women's Collection 092",
+      "category": "Family Store",
+      "subcategory": "Women's Collection",
+      "description": "Comfort women's collection in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2966,
+      "compare_at_price_inr": 3560,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Brown",
+        "Olive"
+      ],
+      "stock_quantity": 16,
+      "sku": "FS-092-645",
+      "status": "draft",
+      "image": "../images/family_store/fs-092.jpg",
+      "image_search_query": "Women's Collection Comfort Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-093",
+      "name": "White Comfort Boys Collection 093",
+      "category": "Family Store",
+      "subcategory": "Boys Collection",
+      "description": "Comfort boys collection in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1303,
+      "compare_at_price_inr": 1560,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "White",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 33,
+      "sku": "FS-093-674",
+      "status": "draft",
+      "image": "../images/family_store/fs-093.jpg",
+      "image_search_query": "Boys Collection Comfort White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-094",
+      "name": "Red Comfort Girls Collection 094",
+      "category": "Family Store",
+      "subcategory": "Girls Collection",
+      "description": "Comfort girls collection in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1440,
+      "compare_at_price_inr": 1730,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Red",
+        "Lavender"
+      ],
+      "stock_quantity": 50,
+      "sku": "FS-094-703",
+      "status": "draft",
+      "image": "../images/family_store/fs-094.jpg",
+      "image_search_query": "Girls Collection Comfort Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-095",
+      "name": "Beige Comfort Family Matching Set 095",
+      "category": "Family Store",
+      "subcategory": "Family Matching Sets",
+      "description": "Comfort family matching sets in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1577,
+      "compare_at_price_inr": 1890,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Beige",
+        "Cream"
+      ],
+      "stock_quantity": 67,
+      "sku": "FS-095-732",
+      "status": "draft",
+      "image": "../images/family_store/fs-095.jpg",
+      "image_search_query": "Family Matching Sets Comfort Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-096",
+      "name": "Forest Green Comfort Couple Wear 096",
+      "category": "Family Store",
+      "subcategory": "Couple Wear",
+      "description": "Comfort couple wear in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1714,
+      "compare_at_price_inr": 2060,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Navy Blue"
+      ],
+      "stock_quantity": 84,
+      "sku": "FS-096-761",
+      "status": "draft",
+      "image": "../images/family_store/fs-096.jpg",
+      "image_search_query": "Couple Wear Comfort Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-097",
+      "name": "Teal Comfort Family Occasion Wear 097",
+      "category": "Family Store",
+      "subcategory": "Family Occasion Wear",
+      "description": "Comfort family occasion wear in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1851,
+      "compare_at_price_inr": 2220,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Teal",
+        "Maroon"
+      ],
+      "stock_quantity": 5,
+      "sku": "FS-097-790",
+      "status": "draft",
+      "image": "../images/family_store/fs-097.jpg",
+      "image_search_query": "Family Occasion Wear Comfort Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-098",
+      "name": "Black Comfort Festive Set 098",
+      "category": "Family Store",
+      "subcategory": "Festive Sets",
+      "description": "Comfort festive sets in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1988,
+      "compare_at_price_inr": 2390,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Grey"
+      ],
+      "stock_quantity": 22,
+      "sku": "FS-098-819",
+      "status": "draft",
+      "image": "../images/family_store/fs-098.jpg",
+      "image_search_query": "Festive Sets Comfort Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-099",
+      "name": "Red Comfort Casual Set 099",
+      "category": "Family Store",
+      "subcategory": "Casual Sets",
+      "description": "Comfort casual sets in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2125,
+      "compare_at_price_inr": 2550,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Red",
+        "Mustard"
+      ],
+      "stock_quantity": 39,
+      "sku": "FS-099-848",
+      "status": "draft",
+      "image": "../images/family_store/fs-099.jpg",
+      "image_search_query": "Casual Sets Comfort Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "FS-100",
+      "name": "Beige Comfort Travel Set 100",
+      "category": "Family Store",
+      "subcategory": "Travel Sets",
+      "description": "Comfort travel sets in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2262,
+      "compare_at_price_inr": 2710,
+      "currency": "INR",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Beige",
+        "Brown"
+      ],
+      "stock_quantity": 56,
+      "sku": "FS-100-877",
+      "status": "draft",
+      "image": "../images/family_store/fs-100.jpg",
+      "image_search_query": "Travel Sets Comfort Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    }
+  ]
+}

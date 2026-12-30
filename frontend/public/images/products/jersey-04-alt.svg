@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <rect width="800" height="1000" fill="#F3F4F2"/>
+  <circle cx="400" cy="430" r="245" fill="#FFFFFF" opacity="0.72"/>
+  <g transform="translate(150, 155)">
+    <path d="M130,30 L195,10 Q250,45 305,10 L370,30 L470,115 L420,210 L370,175 L370,560 L130,560 L130,175 L80,210 L30,115 Z" fill="#D7EFE0" stroke="#111111" stroke-opacity="0.16" stroke-width="2.5"/>
+    <path d="M195,10 Q250,65 305,10" fill="none" stroke="#1B4332" stroke-width="7"/>
+    <line x1="210" y1="42" x2="210" y2="558" stroke="#2D6A4F" stroke-width="2.5" opacity="0.45"/>
+    <line x1="250" y1="52" x2="250" y2="558" stroke="#2D6A4F" stroke-width="2.5" opacity="0.45"/>
+    <line x1="290" y1="42" x2="290" y2="558" stroke="#2D6A4F" stroke-width="2.5" opacity="0.45"/>
+    <rect x="305" y="125" width="36" height="44" rx="4" fill="#FFFFFF" opacity="0.92"/>
+    <text x="250" y="315" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="88" fill="#FFFFFF" opacity="0.92">04</text>
+  </g>
+  <text x="56" y="882" font-family="sans-serif" font-size="15" letter-spacing="4" fill="#666666">WHITE HOUSE // STUDIO</text>
+  <text x="56" y="922" font-family="sans-serif" font-weight="700" font-size="30" fill="#111111">HERITAGE EMERALD (DETAIL)</text>
+  <text x="56" y="954" font-family="sans-serif" font-size="14" letter-spacing="2" fill="#1B4332">SAMPLE EDITION 04</text>
+</svg>

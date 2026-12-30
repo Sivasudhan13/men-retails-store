@@ -1,0 +1,2905 @@
+{
+  "category": "Kids Wear",
+  "product_count": 100,
+  "products": [
+    {
+      "product_id": "KW-001",
+      "name": "Black Cotton Boys Clothing 001",
+      "category": "Kids Wear",
+      "subcategory": "Boys Clothing",
+      "description": "Cotton boys clothing in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 399,
+      "compare_at_price_inr": 480,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Black",
+        "Maroon"
+      ],
+      "stock_quantity": 5,
+      "sku": "KW-001-000",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-001.jpg",
+      "image_search_query": "Boys Clothing Cotton Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-002",
+      "name": "Sky Blue Cotton Girls Clothing 002",
+      "category": "Kids Wear",
+      "subcategory": "Girls Clothing",
+      "description": "Cotton girls clothing in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 536,
+      "compare_at_price_inr": 640,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Grey"
+      ],
+      "stock_quantity": 22,
+      "sku": "KW-002-029",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-002.jpg",
+      "image_search_query": "Girls Clothing Cotton Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-003",
+      "name": "Olive Cotton Baby Wear 003",
+      "category": "Kids Wear",
+      "subcategory": "Baby Wear",
+      "description": "Cotton baby wear in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 673,
+      "compare_at_price_inr": 810,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Olive",
+        "Mustard"
+      ],
+      "stock_quantity": 39,
+      "sku": "KW-003-058",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-003.jpg",
+      "image_search_query": "Baby Wear Cotton Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-004",
+      "name": "Pastel Pink Cotton Kids Ethnic Wear 004",
+      "category": "Kids Wear",
+      "subcategory": "Kids Ethnic Wear",
+      "description": "Cotton kids ethnic wear in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 810,
+      "compare_at_price_inr": 970,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Brown"
+      ],
+      "stock_quantity": 56,
+      "sku": "KW-004-087",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-004.jpg",
+      "image_search_query": "Kids Ethnic Wear Cotton Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-005",
+      "name": "Lavender Cotton Co-ord Set 005",
+      "category": "Kids Wear",
+      "subcategory": "Co-ord Sets",
+      "description": "Cotton co-ord sets in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 947,
+      "compare_at_price_inr": 1140,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Lavender",
+        "White"
+      ],
+      "stock_quantity": 73,
+      "sku": "KW-005-116",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-005.jpg",
+      "image_search_query": "Co-ord Sets Cotton Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-006",
+      "name": "Cream Cotton Party Wear 006",
+      "category": "Kids Wear",
+      "subcategory": "Party Wear",
+      "description": "Cotton party wear in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1084,
+      "compare_at_price_inr": 1300,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Cream",
+        "Red"
+      ],
+      "stock_quantity": 90,
+      "sku": "KW-006-145",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-006.jpg",
+      "image_search_query": "Party Wear Cotton Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-007",
+      "name": "Navy Blue Cotton T-Shirt 007",
+      "category": "Kids Wear",
+      "subcategory": "T-Shirts",
+      "description": "Cotton t-shirts in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1221,
+      "compare_at_price_inr": 1470,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Beige"
+      ],
+      "stock_quantity": 11,
+      "sku": "KW-007-174",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-007.jpg",
+      "image_search_query": "T-Shirts Cotton Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-008",
+      "name": "Olive Cotton Bottom 008",
+      "category": "Kids Wear",
+      "subcategory": "Bottoms",
+      "description": "Cotton bottoms in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1358,
+      "compare_at_price_inr": 1630,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Olive",
+        "Forest Green"
+      ],
+      "stock_quantity": 28,
+      "sku": "KW-008-203",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-008.jpg",
+      "image_search_query": "Bottoms Cotton Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-009",
+      "name": "Pastel Pink Cotton Dresse 009",
+      "category": "Kids Wear",
+      "subcategory": "Dresses",
+      "description": "Cotton dresses in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1495,
+      "compare_at_price_inr": 1790,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Teal"
+      ],
+      "stock_quantity": 45,
+      "sku": "KW-009-232",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-009.jpg",
+      "image_search_query": "Dresses Cotton Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-010",
+      "name": "Lavender Cotton Sleepwear 010",
+      "category": "Kids Wear",
+      "subcategory": "Sleepwear",
+      "description": "Cotton sleepwear in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1632,
+      "compare_at_price_inr": 1960,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Lavender",
+        "Black"
+      ],
+      "stock_quantity": 62,
+      "sku": "KW-010-261",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-010.jpg",
+      "image_search_query": "Sleepwear Cotton Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-011",
+      "name": "Cream Printed Boys Clothing 011",
+      "category": "Kids Wear",
+      "subcategory": "Boys Clothing",
+      "description": "Printed boys clothing in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1769,
+      "compare_at_price_inr": 2120,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Cream",
+        "Sky Blue"
+      ],
+      "stock_quantity": 79,
+      "sku": "KW-011-290",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-011.jpg",
+      "image_search_query": "Boys Clothing Printed Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-012",
+      "name": "Navy Blue Printed Girls Clothing 012",
+      "category": "Kids Wear",
+      "subcategory": "Girls Clothing",
+      "description": "Printed girls clothing in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1906,
+      "compare_at_price_inr": 2290,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Olive"
+      ],
+      "stock_quantity": 96,
+      "sku": "KW-012-319",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-012.jpg",
+      "image_search_query": "Girls Clothing Printed Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-013",
+      "name": "Maroon Printed Baby Wear 013",
+      "category": "Kids Wear",
+      "subcategory": "Baby Wear",
+      "description": "Printed baby wear in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2043,
+      "compare_at_price_inr": 2450,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Maroon",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 17,
+      "sku": "KW-013-348",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-013.jpg",
+      "image_search_query": "Baby Wear Printed Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-014",
+      "name": "Grey Printed Kids Ethnic Wear 014",
+      "category": "Kids Wear",
+      "subcategory": "Kids Ethnic Wear",
+      "description": "Printed kids ethnic wear in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2180,
+      "compare_at_price_inr": 2620,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Grey",
+        "Lavender"
+      ],
+      "stock_quantity": 34,
+      "sku": "KW-014-377",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-014.jpg",
+      "image_search_query": "Kids Ethnic Wear Printed Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-015",
+      "name": "Lavender Printed Co-ord Set 015",
+      "category": "Kids Wear",
+      "subcategory": "Co-ord Sets",
+      "description": "Printed co-ord sets in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 517,
+      "compare_at_price_inr": 620,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Lavender",
+        "Cream"
+      ],
+      "stock_quantity": 51,
+      "sku": "KW-015-406",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-015.jpg",
+      "image_search_query": "Co-ord Sets Printed Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-016",
+      "name": "Cream Printed Party Wear 016",
+      "category": "Kids Wear",
+      "subcategory": "Party Wear",
+      "description": "Printed party wear in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 654,
+      "compare_at_price_inr": 780,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Cream",
+        "Navy Blue"
+      ],
+      "stock_quantity": 68,
+      "sku": "KW-016-435",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-016.jpg",
+      "image_search_query": "Party Wear Printed Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-017",
+      "name": "Navy Blue Printed T-Shirt 017",
+      "category": "Kids Wear",
+      "subcategory": "T-Shirts",
+      "description": "Printed t-shirts in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 791,
+      "compare_at_price_inr": 950,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Maroon"
+      ],
+      "stock_quantity": 85,
+      "sku": "KW-017-464",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-017.jpg",
+      "image_search_query": "T-Shirts Printed Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-018",
+      "name": "Maroon Printed Bottom 018",
+      "category": "Kids Wear",
+      "subcategory": "Bottoms",
+      "description": "Printed bottoms in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 928,
+      "compare_at_price_inr": 1110,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Maroon",
+        "Grey"
+      ],
+      "stock_quantity": 6,
+      "sku": "KW-018-493",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-018.jpg",
+      "image_search_query": "Bottoms Printed Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-019",
+      "name": "Grey Printed Dresse 019",
+      "category": "Kids Wear",
+      "subcategory": "Dresses",
+      "description": "Printed dresses in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1065,
+      "compare_at_price_inr": 1280,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Grey",
+        "Mustard"
+      ],
+      "stock_quantity": 23,
+      "sku": "KW-019-522",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-019.jpg",
+      "image_search_query": "Dresses Printed Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-020",
+      "name": "Mustard Printed Sleepwear 020",
+      "category": "Kids Wear",
+      "subcategory": "Sleepwear",
+      "description": "Printed sleepwear in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1202,
+      "compare_at_price_inr": 1440,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Mustard",
+        "Brown"
+      ],
+      "stock_quantity": 40,
+      "sku": "KW-020-551",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-020.jpg",
+      "image_search_query": "Sleepwear Printed Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-021",
+      "name": "Brown Playwear Boys Clothing 021",
+      "category": "Kids Wear",
+      "subcategory": "Boys Clothing",
+      "description": "Playwear boys clothing in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1339,
+      "compare_at_price_inr": 1610,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Brown",
+        "White"
+      ],
+      "stock_quantity": 57,
+      "sku": "KW-021-580",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-021.jpg",
+      "image_search_query": "Boys Clothing Playwear Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-022",
+      "name": "Navy Blue Playwear Girls Clothing 022",
+      "category": "Kids Wear",
+      "subcategory": "Girls Clothing",
+      "description": "Playwear girls clothing in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1476,
+      "compare_at_price_inr": 1770,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Red"
+      ],
+      "stock_quantity": 74,
+      "sku": "KW-022-609",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-022.jpg",
+      "image_search_query": "Girls Clothing Playwear Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-023",
+      "name": "Maroon Playwear Baby Wear 023",
+      "category": "Kids Wear",
+      "subcategory": "Baby Wear",
+      "description": "Playwear baby wear in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1613,
+      "compare_at_price_inr": 1940,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Maroon",
+        "Beige"
+      ],
+      "stock_quantity": 91,
+      "sku": "KW-023-638",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-023.jpg",
+      "image_search_query": "Baby Wear Playwear Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-024",
+      "name": "Grey Playwear Kids Ethnic Wear 024",
+      "category": "Kids Wear",
+      "subcategory": "Kids Ethnic Wear",
+      "description": "Playwear kids ethnic wear in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1750,
+      "compare_at_price_inr": 2100,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Grey",
+        "Forest Green"
+      ],
+      "stock_quantity": 12,
+      "sku": "KW-024-667",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-024.jpg",
+      "image_search_query": "Kids Ethnic Wear Playwear Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-025",
+      "name": "Mustard Playwear Co-ord Set 025",
+      "category": "Kids Wear",
+      "subcategory": "Co-ord Sets",
+      "description": "Playwear co-ord sets in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1887,
+      "compare_at_price_inr": 2260,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Mustard",
+        "Teal"
+      ],
+      "stock_quantity": 29,
+      "sku": "KW-025-696",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-025.jpg",
+      "image_search_query": "Co-ord Sets Playwear Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-026",
+      "name": "Brown Playwear Party Wear 026",
+      "category": "Kids Wear",
+      "subcategory": "Party Wear",
+      "description": "Playwear party wear in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2024,
+      "compare_at_price_inr": 2430,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Brown",
+        "Black"
+      ],
+      "stock_quantity": 46,
+      "sku": "KW-026-725",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-026.jpg",
+      "image_search_query": "Party Wear Playwear Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-027",
+      "name": "White Playwear T-Shirt 027",
+      "category": "Kids Wear",
+      "subcategory": "T-Shirts",
+      "description": "Playwear t-shirts in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2161,
+      "compare_at_price_inr": 2590,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "White",
+        "Sky Blue"
+      ],
+      "stock_quantity": 63,
+      "sku": "KW-027-754",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-027.jpg",
+      "image_search_query": "T-Shirts Playwear White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-028",
+      "name": "Red Playwear Bottom 028",
+      "category": "Kids Wear",
+      "subcategory": "Bottoms",
+      "description": "Playwear bottoms in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 498,
+      "compare_at_price_inr": 600,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Red",
+        "Olive"
+      ],
+      "stock_quantity": 80,
+      "sku": "KW-028-783",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-028.jpg",
+      "image_search_query": "Bottoms Playwear Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-029",
+      "name": "Grey Playwear Dresse 029",
+      "category": "Kids Wear",
+      "subcategory": "Dresses",
+      "description": "Playwear dresses in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 635,
+      "compare_at_price_inr": 760,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Grey",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 97,
+      "sku": "KW-029-812",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-029.jpg",
+      "image_search_query": "Dresses Playwear Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-030",
+      "name": "Mustard Playwear Sleepwear 030",
+      "category": "Kids Wear",
+      "subcategory": "Sleepwear",
+      "description": "Playwear sleepwear in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 772,
+      "compare_at_price_inr": 930,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Mustard",
+        "Lavender"
+      ],
+      "stock_quantity": 18,
+      "sku": "KW-030-841",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-030.jpg",
+      "image_search_query": "Sleepwear Playwear Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-031",
+      "name": "Brown Festive Boys Clothing 031",
+      "category": "Kids Wear",
+      "subcategory": "Boys Clothing",
+      "description": "Festive boys clothing in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 909,
+      "compare_at_price_inr": 1090,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Brown",
+        "Cream"
+      ],
+      "stock_quantity": 35,
+      "sku": "KW-031-870",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-031.jpg",
+      "image_search_query": "Boys Clothing Festive Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-032",
+      "name": "White Festive Girls Clothing 032",
+      "category": "Kids Wear",
+      "subcategory": "Girls Clothing",
+      "description": "Festive girls clothing in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1046,
+      "compare_at_price_inr": 1260,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "White",
+        "Navy Blue"
+      ],
+      "stock_quantity": 52,
+      "sku": "KW-032-899",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-032.jpg",
+      "image_search_query": "Girls Clothing Festive White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-033",
+      "name": "Red Festive Baby Wear 033",
+      "category": "Kids Wear",
+      "subcategory": "Baby Wear",
+      "description": "Festive baby wear in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1183,
+      "compare_at_price_inr": 1420,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Red",
+        "Maroon"
+      ],
+      "stock_quantity": 69,
+      "sku": "KW-033-928",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-033.jpg",
+      "image_search_query": "Baby Wear Festive Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-034",
+      "name": "Beige Festive Kids Ethnic Wear 034",
+      "category": "Kids Wear",
+      "subcategory": "Kids Ethnic Wear",
+      "description": "Festive kids ethnic wear in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1320,
+      "compare_at_price_inr": 1580,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Beige",
+        "Grey"
+      ],
+      "stock_quantity": 86,
+      "sku": "KW-034-957",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-034.jpg",
+      "image_search_query": "Kids Ethnic Wear Festive Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-035",
+      "name": "Forest Green Festive Co-ord Set 035",
+      "category": "Kids Wear",
+      "subcategory": "Co-ord Sets",
+      "description": "Festive co-ord sets in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1457,
+      "compare_at_price_inr": 1750,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Forest Green",
+        "Mustard"
+      ],
+      "stock_quantity": 7,
+      "sku": "KW-035-986",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-035.jpg",
+      "image_search_query": "Co-ord Sets Festive Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-036",
+      "name": "Brown Festive Party Wear 036",
+      "category": "Kids Wear",
+      "subcategory": "Party Wear",
+      "description": "Festive party wear in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1594,
+      "compare_at_price_inr": 1910,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Brown",
+        "Brown"
+      ],
+      "stock_quantity": 24,
+      "sku": "KW-036-018",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-036.jpg",
+      "image_search_query": "Party Wear Festive Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-037",
+      "name": "White Festive T-Shirt 037",
+      "category": "Kids Wear",
+      "subcategory": "T-Shirts",
+      "description": "Festive t-shirts in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1731,
+      "compare_at_price_inr": 2080,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "White",
+        "White"
+      ],
+      "stock_quantity": 41,
+      "sku": "KW-037-047",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-037.jpg",
+      "image_search_query": "T-Shirts Festive White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-038",
+      "name": "Red Festive Bottom 038",
+      "category": "Kids Wear",
+      "subcategory": "Bottoms",
+      "description": "Festive bottoms in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1868,
+      "compare_at_price_inr": 2240,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Red",
+        "Red"
+      ],
+      "stock_quantity": 58,
+      "sku": "KW-038-076",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-038.jpg",
+      "image_search_query": "Bottoms Festive Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-039",
+      "name": "Beige Festive Dresse 039",
+      "category": "Kids Wear",
+      "subcategory": "Dresses",
+      "description": "Festive dresses in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2005,
+      "compare_at_price_inr": 2410,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Beige",
+        "Beige"
+      ],
+      "stock_quantity": 75,
+      "sku": "KW-039-105",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-039.jpg",
+      "image_search_query": "Dresses Festive Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-040",
+      "name": "Forest Green Festive Sleepwear 040",
+      "category": "Kids Wear",
+      "subcategory": "Sleepwear",
+      "description": "Festive sleepwear in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2142,
+      "compare_at_price_inr": 2570,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Forest Green",
+        "Forest Green"
+      ],
+      "stock_quantity": 92,
+      "sku": "KW-040-134",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-040.jpg",
+      "image_search_query": "Sleepwear Festive Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-041",
+      "name": "Teal Soft Knit Boys Clothing 041",
+      "category": "Kids Wear",
+      "subcategory": "Boys Clothing",
+      "description": "Soft Knit boys clothing in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 479,
+      "compare_at_price_inr": 570,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Teal",
+        "Teal"
+      ],
+      "stock_quantity": 13,
+      "sku": "KW-041-163",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-041.jpg",
+      "image_search_query": "Boys Clothing Soft Knit Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-042",
+      "name": "Black Soft Knit Girls Clothing 042",
+      "category": "Kids Wear",
+      "subcategory": "Girls Clothing",
+      "description": "Soft Knit girls clothing in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 616,
+      "compare_at_price_inr": 740,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Black",
+        "Black"
+      ],
+      "stock_quantity": 30,
+      "sku": "KW-042-192",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-042.jpg",
+      "image_search_query": "Girls Clothing Soft Knit Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-043",
+      "name": "Red Soft Knit Baby Wear 043",
+      "category": "Kids Wear",
+      "subcategory": "Baby Wear",
+      "description": "Soft Knit baby wear in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 753,
+      "compare_at_price_inr": 900,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Red",
+        "Sky Blue"
+      ],
+      "stock_quantity": 47,
+      "sku": "KW-043-221",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-043.jpg",
+      "image_search_query": "Baby Wear Soft Knit Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-044",
+      "name": "Beige Soft Knit Kids Ethnic Wear 044",
+      "category": "Kids Wear",
+      "subcategory": "Kids Ethnic Wear",
+      "description": "Soft Knit kids ethnic wear in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 890,
+      "compare_at_price_inr": 1070,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Beige",
+        "Olive"
+      ],
+      "stock_quantity": 64,
+      "sku": "KW-044-250",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-044.jpg",
+      "image_search_query": "Kids Ethnic Wear Soft Knit Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-045",
+      "name": "Forest Green Soft Knit Co-ord Set 045",
+      "category": "Kids Wear",
+      "subcategory": "Co-ord Sets",
+      "description": "Soft Knit co-ord sets in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1027,
+      "compare_at_price_inr": 1230,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Forest Green",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 81,
+      "sku": "KW-045-279",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-045.jpg",
+      "image_search_query": "Co-ord Sets Soft Knit Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-046",
+      "name": "Teal Soft Knit Party Wear 046",
+      "category": "Kids Wear",
+      "subcategory": "Party Wear",
+      "description": "Soft Knit party wear in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1164,
+      "compare_at_price_inr": 1400,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Teal",
+        "Lavender"
+      ],
+      "stock_quantity": 98,
+      "sku": "KW-046-308",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-046.jpg",
+      "image_search_query": "Party Wear Soft Knit Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-047",
+      "name": "Black Soft Knit T-Shirt 047",
+      "category": "Kids Wear",
+      "subcategory": "T-Shirts",
+      "description": "Soft Knit t-shirts in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1301,
+      "compare_at_price_inr": 1560,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Black",
+        "Cream"
+      ],
+      "stock_quantity": 19,
+      "sku": "KW-047-337",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-047.jpg",
+      "image_search_query": "T-Shirts Soft Knit Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-048",
+      "name": "Sky Blue Soft Knit Bottom 048",
+      "category": "Kids Wear",
+      "subcategory": "Bottoms",
+      "description": "Soft Knit bottoms in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1438,
+      "compare_at_price_inr": 1730,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Navy Blue"
+      ],
+      "stock_quantity": 36,
+      "sku": "KW-048-366",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-048.jpg",
+      "image_search_query": "Bottoms Soft Knit Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-049",
+      "name": "Olive Soft Knit Dresse 049",
+      "category": "Kids Wear",
+      "subcategory": "Dresses",
+      "description": "Soft Knit dresses in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1575,
+      "compare_at_price_inr": 1890,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Olive",
+        "Maroon"
+      ],
+      "stock_quantity": 53,
+      "sku": "KW-049-395",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-049.jpg",
+      "image_search_query": "Dresses Soft Knit Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-050",
+      "name": "Forest Green Soft Knit Sleepwear 050",
+      "category": "Kids Wear",
+      "subcategory": "Sleepwear",
+      "description": "Soft Knit sleepwear in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1712,
+      "compare_at_price_inr": 2050,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Forest Green",
+        "Grey"
+      ],
+      "stock_quantity": 70,
+      "sku": "KW-050-424",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-050.jpg",
+      "image_search_query": "Sleepwear Soft Knit Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-051",
+      "name": "Teal Graphic Boys Clothing 051",
+      "category": "Kids Wear",
+      "subcategory": "Boys Clothing",
+      "description": "Graphic boys clothing in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1849,
+      "compare_at_price_inr": 2220,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Teal",
+        "Mustard"
+      ],
+      "stock_quantity": 87,
+      "sku": "KW-051-453",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-051.jpg",
+      "image_search_query": "Boys Clothing Graphic Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-052",
+      "name": "Black Graphic Girls Clothing 052",
+      "category": "Kids Wear",
+      "subcategory": "Girls Clothing",
+      "description": "Graphic girls clothing in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1986,
+      "compare_at_price_inr": 2380,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "stock_quantity": 8,
+      "sku": "KW-052-482",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-052.jpg",
+      "image_search_query": "Girls Clothing Graphic Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-053",
+      "name": "Sky Blue Graphic Baby Wear 053",
+      "category": "Kids Wear",
+      "subcategory": "Baby Wear",
+      "description": "Graphic baby wear in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2123,
+      "compare_at_price_inr": 2550,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Sky Blue",
+        "White"
+      ],
+      "stock_quantity": 25,
+      "sku": "KW-053-511",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-053.jpg",
+      "image_search_query": "Baby Wear Graphic Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-054",
+      "name": "Olive Graphic Kids Ethnic Wear 054",
+      "category": "Kids Wear",
+      "subcategory": "Kids Ethnic Wear",
+      "description": "Graphic kids ethnic wear in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 460,
+      "compare_at_price_inr": 550,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Olive",
+        "Red"
+      ],
+      "stock_quantity": 42,
+      "sku": "KW-054-540",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-054.jpg",
+      "image_search_query": "Kids Ethnic Wear Graphic Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-055",
+      "name": "Pastel Pink Graphic Co-ord Set 055",
+      "category": "Kids Wear",
+      "subcategory": "Co-ord Sets",
+      "description": "Graphic co-ord sets in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 597,
+      "compare_at_price_inr": 720,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Beige"
+      ],
+      "stock_quantity": 59,
+      "sku": "KW-055-569",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-055.jpg",
+      "image_search_query": "Co-ord Sets Graphic Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-056",
+      "name": "Lavender Graphic Party Wear 056",
+      "category": "Kids Wear",
+      "subcategory": "Party Wear",
+      "description": "Graphic party wear in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 734,
+      "compare_at_price_inr": 880,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Lavender",
+        "Forest Green"
+      ],
+      "stock_quantity": 76,
+      "sku": "KW-056-598",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-056.jpg",
+      "image_search_query": "Party Wear Graphic Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-057",
+      "name": "Black Graphic T-Shirt 057",
+      "category": "Kids Wear",
+      "subcategory": "T-Shirts",
+      "description": "Graphic t-shirts in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 871,
+      "compare_at_price_inr": 1050,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Black",
+        "Teal"
+      ],
+      "stock_quantity": 93,
+      "sku": "KW-057-627",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-057.jpg",
+      "image_search_query": "T-Shirts Graphic Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-058",
+      "name": "Sky Blue Graphic Bottom 058",
+      "category": "Kids Wear",
+      "subcategory": "Bottoms",
+      "description": "Graphic bottoms in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1008,
+      "compare_at_price_inr": 1210,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Black"
+      ],
+      "stock_quantity": 14,
+      "sku": "KW-058-656",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-058.jpg",
+      "image_search_query": "Bottoms Graphic Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-059",
+      "name": "Olive Graphic Dresse 059",
+      "category": "Kids Wear",
+      "subcategory": "Dresses",
+      "description": "Graphic dresses in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1145,
+      "compare_at_price_inr": 1370,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Olive",
+        "Sky Blue"
+      ],
+      "stock_quantity": 31,
+      "sku": "KW-059-685",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-059.jpg",
+      "image_search_query": "Dresses Graphic Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-060",
+      "name": "Pastel Pink Graphic Sleepwear 060",
+      "category": "Kids Wear",
+      "subcategory": "Sleepwear",
+      "description": "Graphic sleepwear in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1282,
+      "compare_at_price_inr": 1540,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Olive"
+      ],
+      "stock_quantity": 48,
+      "sku": "KW-060-714",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-060.jpg",
+      "image_search_query": "Sleepwear Graphic Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-061",
+      "name": "Lavender Casual Boys Clothing 061",
+      "category": "Kids Wear",
+      "subcategory": "Boys Clothing",
+      "description": "Casual boys clothing in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1419,
+      "compare_at_price_inr": 1700,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Lavender",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 65,
+      "sku": "KW-061-743",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-061.jpg",
+      "image_search_query": "Boys Clothing Casual Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-062",
+      "name": "Cream Casual Girls Clothing 062",
+      "category": "Kids Wear",
+      "subcategory": "Girls Clothing",
+      "description": "Casual girls clothing in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1556,
+      "compare_at_price_inr": 1870,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Cream",
+        "Lavender"
+      ],
+      "stock_quantity": 82,
+      "sku": "KW-062-772",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-062.jpg",
+      "image_search_query": "Girls Clothing Casual Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-063",
+      "name": "Navy Blue Casual Baby Wear 063",
+      "category": "Kids Wear",
+      "subcategory": "Baby Wear",
+      "description": "Casual baby wear in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1693,
+      "compare_at_price_inr": 2030,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Cream"
+      ],
+      "stock_quantity": 99,
+      "sku": "KW-063-801",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-063.jpg",
+      "image_search_query": "Baby Wear Casual Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-064",
+      "name": "Olive Casual Kids Ethnic Wear 064",
+      "category": "Kids Wear",
+      "subcategory": "Kids Ethnic Wear",
+      "description": "Casual kids ethnic wear in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1830,
+      "compare_at_price_inr": 2200,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Olive",
+        "Navy Blue"
+      ],
+      "stock_quantity": 20,
+      "sku": "KW-064-830",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-064.jpg",
+      "image_search_query": "Kids Ethnic Wear Casual Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-065",
+      "name": "Pastel Pink Casual Co-ord Set 065",
+      "category": "Kids Wear",
+      "subcategory": "Co-ord Sets",
+      "description": "Casual co-ord sets in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1967,
+      "compare_at_price_inr": 2360,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Maroon"
+      ],
+      "stock_quantity": 37,
+      "sku": "KW-065-859",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-065.jpg",
+      "image_search_query": "Co-ord Sets Casual Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-066",
+      "name": "Lavender Casual Party Wear 066",
+      "category": "Kids Wear",
+      "subcategory": "Party Wear",
+      "description": "Casual party wear in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2104,
+      "compare_at_price_inr": 2520,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Lavender",
+        "Grey"
+      ],
+      "stock_quantity": 54,
+      "sku": "KW-066-888",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-066.jpg",
+      "image_search_query": "Party Wear Casual Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-067",
+      "name": "Cream Casual T-Shirt 067",
+      "category": "Kids Wear",
+      "subcategory": "T-Shirts",
+      "description": "Casual t-shirts in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 441,
+      "compare_at_price_inr": 530,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Cream",
+        "Mustard"
+      ],
+      "stock_quantity": 71,
+      "sku": "KW-067-917",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-067.jpg",
+      "image_search_query": "T-Shirts Casual Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-068",
+      "name": "Navy Blue Casual Bottom 068",
+      "category": "Kids Wear",
+      "subcategory": "Bottoms",
+      "description": "Casual bottoms in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 578,
+      "compare_at_price_inr": 690,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Brown"
+      ],
+      "stock_quantity": 88,
+      "sku": "KW-068-946",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-068.jpg",
+      "image_search_query": "Bottoms Casual Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-069",
+      "name": "Maroon Casual Dresse 069",
+      "category": "Kids Wear",
+      "subcategory": "Dresses",
+      "description": "Casual dresses in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 715,
+      "compare_at_price_inr": 860,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Maroon",
+        "White"
+      ],
+      "stock_quantity": 9,
+      "sku": "KW-069-975",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-069.jpg",
+      "image_search_query": "Dresses Casual Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-070",
+      "name": "Grey Casual Sleepwear 070",
+      "category": "Kids Wear",
+      "subcategory": "Sleepwear",
+      "description": "Casual sleepwear in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 852,
+      "compare_at_price_inr": 1020,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Grey",
+        "Red"
+      ],
+      "stock_quantity": 26,
+      "sku": "KW-070-007",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-070.jpg",
+      "image_search_query": "Sleepwear Casual Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-071",
+      "name": "Lavender Comfort Fit Boys Clothing 071",
+      "category": "Kids Wear",
+      "subcategory": "Boys Clothing",
+      "description": "Comfort Fit boys clothing in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 989,
+      "compare_at_price_inr": 1190,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Lavender",
+        "Beige"
+      ],
+      "stock_quantity": 43,
+      "sku": "KW-071-036",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-071.jpg",
+      "image_search_query": "Boys Clothing Comfort Fit Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-072",
+      "name": "Cream Comfort Fit Girls Clothing 072",
+      "category": "Kids Wear",
+      "subcategory": "Girls Clothing",
+      "description": "Comfort Fit girls clothing in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1126,
+      "compare_at_price_inr": 1350,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Cream",
+        "Forest Green"
+      ],
+      "stock_quantity": 60,
+      "sku": "KW-072-065",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-072.jpg",
+      "image_search_query": "Girls Clothing Comfort Fit Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-073",
+      "name": "Navy Blue Comfort Fit Baby Wear 073",
+      "category": "Kids Wear",
+      "subcategory": "Baby Wear",
+      "description": "Comfort Fit baby wear in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1263,
+      "compare_at_price_inr": 1520,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Teal"
+      ],
+      "stock_quantity": 77,
+      "sku": "KW-073-094",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-073.jpg",
+      "image_search_query": "Baby Wear Comfort Fit Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-074",
+      "name": "Maroon Comfort Fit Kids Ethnic Wear 074",
+      "category": "Kids Wear",
+      "subcategory": "Kids Ethnic Wear",
+      "description": "Comfort Fit kids ethnic wear in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1400,
+      "compare_at_price_inr": 1680,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Maroon",
+        "Black"
+      ],
+      "stock_quantity": 94,
+      "sku": "KW-074-123",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-074.jpg",
+      "image_search_query": "Kids Ethnic Wear Comfort Fit Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-075",
+      "name": "Grey Comfort Fit Co-ord Set 075",
+      "category": "Kids Wear",
+      "subcategory": "Co-ord Sets",
+      "description": "Comfort Fit co-ord sets in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1537,
+      "compare_at_price_inr": 1840,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Grey",
+        "Sky Blue"
+      ],
+      "stock_quantity": 15,
+      "sku": "KW-075-152",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-075.jpg",
+      "image_search_query": "Co-ord Sets Comfort Fit Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-076",
+      "name": "Mustard Comfort Fit Party Wear 076",
+      "category": "Kids Wear",
+      "subcategory": "Party Wear",
+      "description": "Comfort Fit party wear in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1674,
+      "compare_at_price_inr": 2010,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Mustard",
+        "Olive"
+      ],
+      "stock_quantity": 32,
+      "sku": "KW-076-181",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-076.jpg",
+      "image_search_query": "Party Wear Comfort Fit Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-077",
+      "name": "Brown Comfort Fit T-Shirt 077",
+      "category": "Kids Wear",
+      "subcategory": "T-Shirts",
+      "description": "Comfort Fit t-shirts in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1811,
+      "compare_at_price_inr": 2170,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Brown",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 49,
+      "sku": "KW-077-210",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-077.jpg",
+      "image_search_query": "T-Shirts Comfort Fit Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-078",
+      "name": "Navy Blue Comfort Fit Bottom 078",
+      "category": "Kids Wear",
+      "subcategory": "Bottoms",
+      "description": "Comfort Fit bottoms in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1948,
+      "compare_at_price_inr": 2340,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Lavender"
+      ],
+      "stock_quantity": 66,
+      "sku": "KW-078-239",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-078.jpg",
+      "image_search_query": "Bottoms Comfort Fit Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-079",
+      "name": "Maroon Comfort Fit Dresse 079",
+      "category": "Kids Wear",
+      "subcategory": "Dresses",
+      "description": "Comfort Fit dresses in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2085,
+      "compare_at_price_inr": 2500,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Maroon",
+        "Cream"
+      ],
+      "stock_quantity": 83,
+      "sku": "KW-079-268",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-079.jpg",
+      "image_search_query": "Dresses Comfort Fit Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-080",
+      "name": "Grey Comfort Fit Sleepwear 080",
+      "category": "Kids Wear",
+      "subcategory": "Sleepwear",
+      "description": "Comfort Fit sleepwear in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 422,
+      "compare_at_price_inr": 510,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Grey",
+        "Navy Blue"
+      ],
+      "stock_quantity": 100,
+      "sku": "KW-080-297",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-080.jpg",
+      "image_search_query": "Sleepwear Comfort Fit Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-081",
+      "name": "Mustard Floral Boys Clothing 081",
+      "category": "Kids Wear",
+      "subcategory": "Boys Clothing",
+      "description": "Floral boys clothing in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 559,
+      "compare_at_price_inr": 670,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Mustard",
+        "Maroon"
+      ],
+      "stock_quantity": 21,
+      "sku": "KW-081-326",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-081.jpg",
+      "image_search_query": "Boys Clothing Floral Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-082",
+      "name": "Brown Floral Girls Clothing 082",
+      "category": "Kids Wear",
+      "subcategory": "Girls Clothing",
+      "description": "Floral girls clothing in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 696,
+      "compare_at_price_inr": 840,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Brown",
+        "Grey"
+      ],
+      "stock_quantity": 38,
+      "sku": "KW-082-355",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-082.jpg",
+      "image_search_query": "Girls Clothing Floral Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-083",
+      "name": "White Floral Baby Wear 083",
+      "category": "Kids Wear",
+      "subcategory": "Baby Wear",
+      "description": "Floral baby wear in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 833,
+      "compare_at_price_inr": 1000,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "White",
+        "Mustard"
+      ],
+      "stock_quantity": 55,
+      "sku": "KW-083-384",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-083.jpg",
+      "image_search_query": "Baby Wear Floral White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-084",
+      "name": "Red Floral Kids Ethnic Wear 084",
+      "category": "Kids Wear",
+      "subcategory": "Kids Ethnic Wear",
+      "description": "Floral kids ethnic wear in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 970,
+      "compare_at_price_inr": 1160,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Red",
+        "Brown"
+      ],
+      "stock_quantity": 72,
+      "sku": "KW-084-413",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-084.jpg",
+      "image_search_query": "Kids Ethnic Wear Floral Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-085",
+      "name": "Grey Floral Co-ord Set 085",
+      "category": "Kids Wear",
+      "subcategory": "Co-ord Sets",
+      "description": "Floral co-ord sets in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1107,
+      "compare_at_price_inr": 1330,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Grey",
+        "White"
+      ],
+      "stock_quantity": 89,
+      "sku": "KW-085-442",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-085.jpg",
+      "image_search_query": "Co-ord Sets Floral Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-086",
+      "name": "Mustard Floral Party Wear 086",
+      "category": "Kids Wear",
+      "subcategory": "Party Wear",
+      "description": "Floral party wear in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1244,
+      "compare_at_price_inr": 1490,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Mustard",
+        "Red"
+      ],
+      "stock_quantity": 10,
+      "sku": "KW-086-471",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-086.jpg",
+      "image_search_query": "Party Wear Floral Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-087",
+      "name": "Brown Floral T-Shirt 087",
+      "category": "Kids Wear",
+      "subcategory": "T-Shirts",
+      "description": "Floral t-shirts in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1381,
+      "compare_at_price_inr": 1660,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Brown",
+        "Beige"
+      ],
+      "stock_quantity": 27,
+      "sku": "KW-087-500",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-087.jpg",
+      "image_search_query": "T-Shirts Floral Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-088",
+      "name": "White Floral Bottom 088",
+      "category": "Kids Wear",
+      "subcategory": "Bottoms",
+      "description": "Floral bottoms in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1518,
+      "compare_at_price_inr": 1820,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "White",
+        "Forest Green"
+      ],
+      "stock_quantity": 44,
+      "sku": "KW-088-529",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-088.jpg",
+      "image_search_query": "Bottoms Floral White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-089",
+      "name": "Red Floral Dresse 089",
+      "category": "Kids Wear",
+      "subcategory": "Dresses",
+      "description": "Floral dresses in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1655,
+      "compare_at_price_inr": 1990,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Red",
+        "Teal"
+      ],
+      "stock_quantity": 61,
+      "sku": "KW-089-558",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-089.jpg",
+      "image_search_query": "Dresses Floral Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-090",
+      "name": "Beige Floral Sleepwear 090",
+      "category": "Kids Wear",
+      "subcategory": "Sleepwear",
+      "description": "Floral sleepwear in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1792,
+      "compare_at_price_inr": 2150,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Beige",
+        "Black"
+      ],
+      "stock_quantity": 78,
+      "sku": "KW-090-587",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-090.jpg",
+      "image_search_query": "Sleepwear Floral Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-091",
+      "name": "Forest Green Striped Boys Clothing 091",
+      "category": "Kids Wear",
+      "subcategory": "Boys Clothing",
+      "description": "Striped boys clothing in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1929,
+      "compare_at_price_inr": 2310,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Forest Green",
+        "Sky Blue"
+      ],
+      "stock_quantity": 95,
+      "sku": "KW-091-616",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-091.jpg",
+      "image_search_query": "Boys Clothing Striped Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-092",
+      "name": "Brown Striped Girls Clothing 092",
+      "category": "Kids Wear",
+      "subcategory": "Girls Clothing",
+      "description": "Striped girls clothing in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2066,
+      "compare_at_price_inr": 2480,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Brown",
+        "Olive"
+      ],
+      "stock_quantity": 16,
+      "sku": "KW-092-645",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-092.jpg",
+      "image_search_query": "Girls Clothing Striped Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-093",
+      "name": "White Striped Baby Wear 093",
+      "category": "Kids Wear",
+      "subcategory": "Baby Wear",
+      "description": "Striped baby wear in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 403,
+      "compare_at_price_inr": 480,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "White",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 33,
+      "sku": "KW-093-674",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-093.jpg",
+      "image_search_query": "Baby Wear Striped White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-094",
+      "name": "Red Striped Kids Ethnic Wear 094",
+      "category": "Kids Wear",
+      "subcategory": "Kids Ethnic Wear",
+      "description": "Striped kids ethnic wear in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 540,
+      "compare_at_price_inr": 650,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Red",
+        "Lavender"
+      ],
+      "stock_quantity": 50,
+      "sku": "KW-094-703",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-094.jpg",
+      "image_search_query": "Kids Ethnic Wear Striped Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-095",
+      "name": "Beige Striped Co-ord Set 095",
+      "category": "Kids Wear",
+      "subcategory": "Co-ord Sets",
+      "description": "Striped co-ord sets in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 677,
+      "compare_at_price_inr": 810,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Beige",
+        "Cream"
+      ],
+      "stock_quantity": 67,
+      "sku": "KW-095-732",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-095.jpg",
+      "image_search_query": "Co-ord Sets Striped Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-096",
+      "name": "Forest Green Striped Party Wear 096",
+      "category": "Kids Wear",
+      "subcategory": "Party Wear",
+      "description": "Striped party wear in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 814,
+      "compare_at_price_inr": 980,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Forest Green",
+        "Navy Blue"
+      ],
+      "stock_quantity": 84,
+      "sku": "KW-096-761",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-096.jpg",
+      "image_search_query": "Party Wear Striped Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-097",
+      "name": "Teal Striped T-Shirt 097",
+      "category": "Kids Wear",
+      "subcategory": "T-Shirts",
+      "description": "Striped t-shirts in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 951,
+      "compare_at_price_inr": 1140,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Teal",
+        "Maroon"
+      ],
+      "stock_quantity": 5,
+      "sku": "KW-097-790",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-097.jpg",
+      "image_search_query": "T-Shirts Striped Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-098",
+      "name": "Black Striped Bottom 098",
+      "category": "Kids Wear",
+      "subcategory": "Bottoms",
+      "description": "Striped bottoms in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1088,
+      "compare_at_price_inr": 1310,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Black",
+        "Grey"
+      ],
+      "stock_quantity": 22,
+      "sku": "KW-098-819",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-098.jpg",
+      "image_search_query": "Bottoms Striped Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-099",
+      "name": "Red Striped Dresse 099",
+      "category": "Kids Wear",
+      "subcategory": "Dresses",
+      "description": "Striped dresses in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1225,
+      "compare_at_price_inr": 1470,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Red",
+        "Mustard"
+      ],
+      "stock_quantity": 39,
+      "sku": "KW-099-848",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-099.jpg",
+      "image_search_query": "Dresses Striped Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "KW-100",
+      "name": "Beige Striped Sleepwear 100",
+      "category": "Kids Wear",
+      "subcategory": "Sleepwear",
+      "description": "Striped sleepwear in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1362,
+      "compare_at_price_inr": 1630,
+      "currency": "INR",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Beige",
+        "Brown"
+      ],
+      "stock_quantity": 56,
+      "sku": "KW-100-877",
+      "status": "draft",
+      "image": "../images/kids_wear/kw-100.jpg",
+      "image_search_query": "Sleepwear Striped Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    }
+  ]
+}

@@ -1,0 +1,2905 @@
+{
+  "category": "Men's Fashion",
+  "product_count": 100,
+  "products": [
+    {
+      "product_id": "MF-001",
+      "name": "Black Classic Fit Shirt 001",
+      "category": "Men's Fashion",
+      "subcategory": "Shirts",
+      "description": "Classic Fit shirts in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 599,
+      "compare_at_price_inr": 720,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Maroon"
+      ],
+      "stock_quantity": 5,
+      "sku": "MF-001-000",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-001.jpg",
+      "image_search_query": "Shirts Classic Fit Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-002",
+      "name": "Sky Blue Classic Fit T-Shirt 002",
+      "category": "Men's Fashion",
+      "subcategory": "T-Shirts",
+      "description": "Classic Fit t-shirts in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 736,
+      "compare_at_price_inr": 880,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Grey"
+      ],
+      "stock_quantity": 22,
+      "sku": "MF-002-029",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-002.jpg",
+      "image_search_query": "T-Shirts Classic Fit Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-003",
+      "name": "Olive Classic Fit Jean 003",
+      "category": "Men's Fashion",
+      "subcategory": "Jeans",
+      "description": "Classic Fit jeans in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 873,
+      "compare_at_price_inr": 1050,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Olive",
+        "Mustard"
+      ],
+      "stock_quantity": 39,
+      "sku": "MF-003-058",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-003.jpg",
+      "image_search_query": "Jeans Classic Fit Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-004",
+      "name": "Pastel Pink Classic Fit Trouser 004",
+      "category": "Men's Fashion",
+      "subcategory": "Trousers",
+      "description": "Classic Fit trousers in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1010,
+      "compare_at_price_inr": 1210,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Brown"
+      ],
+      "stock_quantity": 56,
+      "sku": "MF-004-087",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-004.jpg",
+      "image_search_query": "Trousers Classic Fit Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-005",
+      "name": "Lavender Classic Fit Polo 005",
+      "category": "Men's Fashion",
+      "subcategory": "Polos",
+      "description": "Classic Fit polos in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1147,
+      "compare_at_price_inr": 1380,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Lavender",
+        "White"
+      ],
+      "stock_quantity": 73,
+      "sku": "MF-005-116",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-005.jpg",
+      "image_search_query": "Polos Classic Fit Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-006",
+      "name": "Cream Classic Fit Hoodie 006",
+      "category": "Men's Fashion",
+      "subcategory": "Hoodies",
+      "description": "Classic Fit hoodies in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1284,
+      "compare_at_price_inr": 1540,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Cream",
+        "Red"
+      ],
+      "stock_quantity": 90,
+      "sku": "MF-006-145",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-006.jpg",
+      "image_search_query": "Hoodies Classic Fit Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-007",
+      "name": "Navy Blue Classic Fit Jacket 007",
+      "category": "Men's Fashion",
+      "subcategory": "Jackets",
+      "description": "Classic Fit jackets in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1421,
+      "compare_at_price_inr": 1710,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Beige"
+      ],
+      "stock_quantity": 11,
+      "sku": "MF-007-174",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-007.jpg",
+      "image_search_query": "Jackets Classic Fit Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-008",
+      "name": "Olive Classic Fit Short 008",
+      "category": "Men's Fashion",
+      "subcategory": "Shorts",
+      "description": "Classic Fit shorts in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1558,
+      "compare_at_price_inr": 1870,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Olive",
+        "Forest Green"
+      ],
+      "stock_quantity": 28,
+      "sku": "MF-008-203",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-008.jpg",
+      "image_search_query": "Shorts Classic Fit Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-009",
+      "name": "Pastel Pink Classic Fit Ethnic Wear 009",
+      "category": "Men's Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Classic Fit ethnic wear in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1695,
+      "compare_at_price_inr": 2030,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Teal"
+      ],
+      "stock_quantity": 45,
+      "sku": "MF-009-232",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-009.jpg",
+      "image_search_query": "Ethnic Wear Classic Fit Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-010",
+      "name": "Lavender Classic Fit Activewear 010",
+      "category": "Men's Fashion",
+      "subcategory": "Activewear",
+      "description": "Classic Fit activewear in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1832,
+      "compare_at_price_inr": 2200,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Lavender",
+        "Black"
+      ],
+      "stock_quantity": 62,
+      "sku": "MF-010-261",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-010.jpg",
+      "image_search_query": "Activewear Classic Fit Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-011",
+      "name": "Cream Slim Fit Shirt 011",
+      "category": "Men's Fashion",
+      "subcategory": "Shirts",
+      "description": "Slim Fit shirts in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1969,
+      "compare_at_price_inr": 2360,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Cream",
+        "Sky Blue"
+      ],
+      "stock_quantity": 79,
+      "sku": "MF-011-290",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-011.jpg",
+      "image_search_query": "Shirts Slim Fit Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-012",
+      "name": "Navy Blue Slim Fit T-Shirt 012",
+      "category": "Men's Fashion",
+      "subcategory": "T-Shirts",
+      "description": "Slim Fit t-shirts in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2106,
+      "compare_at_price_inr": 2530,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Olive"
+      ],
+      "stock_quantity": 96,
+      "sku": "MF-012-319",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-012.jpg",
+      "image_search_query": "T-Shirts Slim Fit Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-013",
+      "name": "Maroon Slim Fit Jean 013",
+      "category": "Men's Fashion",
+      "subcategory": "Jeans",
+      "description": "Slim Fit jeans in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2243,
+      "compare_at_price_inr": 2690,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Maroon",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 17,
+      "sku": "MF-013-348",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-013.jpg",
+      "image_search_query": "Jeans Slim Fit Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-014",
+      "name": "Grey Slim Fit Trouser 014",
+      "category": "Men's Fashion",
+      "subcategory": "Trousers",
+      "description": "Slim Fit trousers in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2380,
+      "compare_at_price_inr": 2860,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Grey",
+        "Lavender"
+      ],
+      "stock_quantity": 34,
+      "sku": "MF-014-377",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-014.jpg",
+      "image_search_query": "Trousers Slim Fit Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-015",
+      "name": "Lavender Slim Fit Polo 015",
+      "category": "Men's Fashion",
+      "subcategory": "Polos",
+      "description": "Slim Fit polos in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 717,
+      "compare_at_price_inr": 860,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Lavender",
+        "Cream"
+      ],
+      "stock_quantity": 51,
+      "sku": "MF-015-406",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-015.jpg",
+      "image_search_query": "Polos Slim Fit Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-016",
+      "name": "Cream Slim Fit Hoodie 016",
+      "category": "Men's Fashion",
+      "subcategory": "Hoodies",
+      "description": "Slim Fit hoodies in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 854,
+      "compare_at_price_inr": 1020,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Cream",
+        "Navy Blue"
+      ],
+      "stock_quantity": 68,
+      "sku": "MF-016-435",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-016.jpg",
+      "image_search_query": "Hoodies Slim Fit Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-017",
+      "name": "Navy Blue Slim Fit Jacket 017",
+      "category": "Men's Fashion",
+      "subcategory": "Jackets",
+      "description": "Slim Fit jackets in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 991,
+      "compare_at_price_inr": 1190,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Maroon"
+      ],
+      "stock_quantity": 85,
+      "sku": "MF-017-464",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-017.jpg",
+      "image_search_query": "Jackets Slim Fit Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-018",
+      "name": "Maroon Slim Fit Short 018",
+      "category": "Men's Fashion",
+      "subcategory": "Shorts",
+      "description": "Slim Fit shorts in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1128,
+      "compare_at_price_inr": 1350,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Maroon",
+        "Grey"
+      ],
+      "stock_quantity": 6,
+      "sku": "MF-018-493",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-018.jpg",
+      "image_search_query": "Shorts Slim Fit Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-019",
+      "name": "Grey Slim Fit Ethnic Wear 019",
+      "category": "Men's Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Slim Fit ethnic wear in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1265,
+      "compare_at_price_inr": 1520,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Grey",
+        "Mustard"
+      ],
+      "stock_quantity": 23,
+      "sku": "MF-019-522",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-019.jpg",
+      "image_search_query": "Ethnic Wear Slim Fit Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-020",
+      "name": "Mustard Slim Fit Activewear 020",
+      "category": "Men's Fashion",
+      "subcategory": "Activewear",
+      "description": "Slim Fit activewear in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1402,
+      "compare_at_price_inr": 1680,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Mustard",
+        "Brown"
+      ],
+      "stock_quantity": 40,
+      "sku": "MF-020-551",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-020.jpg",
+      "image_search_query": "Activewear Slim Fit Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-021",
+      "name": "Brown Regular Fit Shirt 021",
+      "category": "Men's Fashion",
+      "subcategory": "Shirts",
+      "description": "Regular Fit shirts in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1539,
+      "compare_at_price_inr": 1850,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Brown",
+        "White"
+      ],
+      "stock_quantity": 57,
+      "sku": "MF-021-580",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-021.jpg",
+      "image_search_query": "Shirts Regular Fit Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-022",
+      "name": "Navy Blue Regular Fit T-Shirt 022",
+      "category": "Men's Fashion",
+      "subcategory": "T-Shirts",
+      "description": "Regular Fit t-shirts in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1676,
+      "compare_at_price_inr": 2010,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Red"
+      ],
+      "stock_quantity": 74,
+      "sku": "MF-022-609",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-022.jpg",
+      "image_search_query": "T-Shirts Regular Fit Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-023",
+      "name": "Maroon Regular Fit Jean 023",
+      "category": "Men's Fashion",
+      "subcategory": "Jeans",
+      "description": "Regular Fit jeans in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1813,
+      "compare_at_price_inr": 2180,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Maroon",
+        "Beige"
+      ],
+      "stock_quantity": 91,
+      "sku": "MF-023-638",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-023.jpg",
+      "image_search_query": "Jeans Regular Fit Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-024",
+      "name": "Grey Regular Fit Trouser 024",
+      "category": "Men's Fashion",
+      "subcategory": "Trousers",
+      "description": "Regular Fit trousers in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1950,
+      "compare_at_price_inr": 2340,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Grey",
+        "Forest Green"
+      ],
+      "stock_quantity": 12,
+      "sku": "MF-024-667",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-024.jpg",
+      "image_search_query": "Trousers Regular Fit Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-025",
+      "name": "Mustard Regular Fit Polo 025",
+      "category": "Men's Fashion",
+      "subcategory": "Polos",
+      "description": "Regular Fit polos in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2087,
+      "compare_at_price_inr": 2500,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Mustard",
+        "Teal"
+      ],
+      "stock_quantity": 29,
+      "sku": "MF-025-696",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-025.jpg",
+      "image_search_query": "Polos Regular Fit Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-026",
+      "name": "Brown Regular Fit Hoodie 026",
+      "category": "Men's Fashion",
+      "subcategory": "Hoodies",
+      "description": "Regular Fit hoodies in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2224,
+      "compare_at_price_inr": 2670,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Brown",
+        "Black"
+      ],
+      "stock_quantity": 46,
+      "sku": "MF-026-725",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-026.jpg",
+      "image_search_query": "Hoodies Regular Fit Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-027",
+      "name": "White Regular Fit Jacket 027",
+      "category": "Men's Fashion",
+      "subcategory": "Jackets",
+      "description": "Regular Fit jackets in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2361,
+      "compare_at_price_inr": 2830,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "White",
+        "Sky Blue"
+      ],
+      "stock_quantity": 63,
+      "sku": "MF-027-754",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-027.jpg",
+      "image_search_query": "Jackets Regular Fit White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-028",
+      "name": "Red Regular Fit Short 028",
+      "category": "Men's Fashion",
+      "subcategory": "Shorts",
+      "description": "Regular Fit shorts in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 698,
+      "compare_at_price_inr": 840,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Red",
+        "Olive"
+      ],
+      "stock_quantity": 80,
+      "sku": "MF-028-783",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-028.jpg",
+      "image_search_query": "Shorts Regular Fit Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-029",
+      "name": "Grey Regular Fit Ethnic Wear 029",
+      "category": "Men's Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Regular Fit ethnic wear in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 835,
+      "compare_at_price_inr": 1000,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Grey",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 97,
+      "sku": "MF-029-812",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-029.jpg",
+      "image_search_query": "Ethnic Wear Regular Fit Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-030",
+      "name": "Mustard Regular Fit Activewear 030",
+      "category": "Men's Fashion",
+      "subcategory": "Activewear",
+      "description": "Regular Fit activewear in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 972,
+      "compare_at_price_inr": 1170,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Mustard",
+        "Lavender"
+      ],
+      "stock_quantity": 18,
+      "sku": "MF-030-841",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-030.jpg",
+      "image_search_query": "Activewear Regular Fit Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-031",
+      "name": "Brown Oversized Shirt 031",
+      "category": "Men's Fashion",
+      "subcategory": "Shirts",
+      "description": "Oversized shirts in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1109,
+      "compare_at_price_inr": 1330,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Brown",
+        "Cream"
+      ],
+      "stock_quantity": 35,
+      "sku": "MF-031-870",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-031.jpg",
+      "image_search_query": "Shirts Oversized Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-032",
+      "name": "White Oversized T-Shirt 032",
+      "category": "Men's Fashion",
+      "subcategory": "T-Shirts",
+      "description": "Oversized t-shirts in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1246,
+      "compare_at_price_inr": 1500,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "White",
+        "Navy Blue"
+      ],
+      "stock_quantity": 52,
+      "sku": "MF-032-899",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-032.jpg",
+      "image_search_query": "T-Shirts Oversized White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-033",
+      "name": "Red Oversized Jean 033",
+      "category": "Men's Fashion",
+      "subcategory": "Jeans",
+      "description": "Oversized jeans in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1383,
+      "compare_at_price_inr": 1660,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Red",
+        "Maroon"
+      ],
+      "stock_quantity": 69,
+      "sku": "MF-033-928",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-033.jpg",
+      "image_search_query": "Jeans Oversized Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-034",
+      "name": "Beige Oversized Trouser 034",
+      "category": "Men's Fashion",
+      "subcategory": "Trousers",
+      "description": "Oversized trousers in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1520,
+      "compare_at_price_inr": 1820,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Beige",
+        "Grey"
+      ],
+      "stock_quantity": 86,
+      "sku": "MF-034-957",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-034.jpg",
+      "image_search_query": "Trousers Oversized Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-035",
+      "name": "Forest Green Oversized Polo 035",
+      "category": "Men's Fashion",
+      "subcategory": "Polos",
+      "description": "Oversized polos in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1657,
+      "compare_at_price_inr": 1990,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Mustard"
+      ],
+      "stock_quantity": 7,
+      "sku": "MF-035-986",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-035.jpg",
+      "image_search_query": "Polos Oversized Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-036",
+      "name": "Brown Oversized Hoodie 036",
+      "category": "Men's Fashion",
+      "subcategory": "Hoodies",
+      "description": "Oversized hoodies in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1794,
+      "compare_at_price_inr": 2150,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Brown",
+        "Brown"
+      ],
+      "stock_quantity": 24,
+      "sku": "MF-036-018",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-036.jpg",
+      "image_search_query": "Hoodies Oversized Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-037",
+      "name": "White Oversized Jacket 037",
+      "category": "Men's Fashion",
+      "subcategory": "Jackets",
+      "description": "Oversized jackets in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1931,
+      "compare_at_price_inr": 2320,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "White"
+      ],
+      "stock_quantity": 41,
+      "sku": "MF-037-047",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-037.jpg",
+      "image_search_query": "Jackets Oversized White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-038",
+      "name": "Red Oversized Short 038",
+      "category": "Men's Fashion",
+      "subcategory": "Shorts",
+      "description": "Oversized shorts in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2068,
+      "compare_at_price_inr": 2480,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Red",
+        "Red"
+      ],
+      "stock_quantity": 58,
+      "sku": "MF-038-076",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-038.jpg",
+      "image_search_query": "Shorts Oversized Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-039",
+      "name": "Beige Oversized Ethnic Wear 039",
+      "category": "Men's Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Oversized ethnic wear in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2205,
+      "compare_at_price_inr": 2650,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Beige",
+        "Beige"
+      ],
+      "stock_quantity": 75,
+      "sku": "MF-039-105",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-039.jpg",
+      "image_search_query": "Ethnic Wear Oversized Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-040",
+      "name": "Forest Green Oversized Activewear 040",
+      "category": "Men's Fashion",
+      "subcategory": "Activewear",
+      "description": "Oversized activewear in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2342,
+      "compare_at_price_inr": 2810,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Forest Green"
+      ],
+      "stock_quantity": 92,
+      "sku": "MF-040-134",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-040.jpg",
+      "image_search_query": "Activewear Oversized Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-041",
+      "name": "Teal Printed Shirt 041",
+      "category": "Men's Fashion",
+      "subcategory": "Shirts",
+      "description": "Printed shirts in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 679,
+      "compare_at_price_inr": 810,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Teal",
+        "Teal"
+      ],
+      "stock_quantity": 13,
+      "sku": "MF-041-163",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-041.jpg",
+      "image_search_query": "Shirts Printed Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-042",
+      "name": "Black Printed T-Shirt 042",
+      "category": "Men's Fashion",
+      "subcategory": "T-Shirts",
+      "description": "Printed t-shirts in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 816,
+      "compare_at_price_inr": 980,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Black",
+        "Black"
+      ],
+      "stock_quantity": 30,
+      "sku": "MF-042-192",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-042.jpg",
+      "image_search_query": "T-Shirts Printed Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-043",
+      "name": "Red Printed Jean 043",
+      "category": "Men's Fashion",
+      "subcategory": "Jeans",
+      "description": "Printed jeans in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 953,
+      "compare_at_price_inr": 1140,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Red",
+        "Sky Blue"
+      ],
+      "stock_quantity": 47,
+      "sku": "MF-043-221",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-043.jpg",
+      "image_search_query": "Jeans Printed Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-044",
+      "name": "Beige Printed Trouser 044",
+      "category": "Men's Fashion",
+      "subcategory": "Trousers",
+      "description": "Printed trousers in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1090,
+      "compare_at_price_inr": 1310,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Beige",
+        "Olive"
+      ],
+      "stock_quantity": 64,
+      "sku": "MF-044-250",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-044.jpg",
+      "image_search_query": "Trousers Printed Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-045",
+      "name": "Forest Green Printed Polo 045",
+      "category": "Men's Fashion",
+      "subcategory": "Polos",
+      "description": "Printed polos in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1227,
+      "compare_at_price_inr": 1470,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 81,
+      "sku": "MF-045-279",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-045.jpg",
+      "image_search_query": "Polos Printed Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-046",
+      "name": "Teal Printed Hoodie 046",
+      "category": "Men's Fashion",
+      "subcategory": "Hoodies",
+      "description": "Printed hoodies in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1364,
+      "compare_at_price_inr": 1640,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Teal",
+        "Lavender"
+      ],
+      "stock_quantity": 98,
+      "sku": "MF-046-308",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-046.jpg",
+      "image_search_query": "Hoodies Printed Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-047",
+      "name": "Black Printed Jacket 047",
+      "category": "Men's Fashion",
+      "subcategory": "Jackets",
+      "description": "Printed jackets in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1501,
+      "compare_at_price_inr": 1800,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "Cream"
+      ],
+      "stock_quantity": 19,
+      "sku": "MF-047-337",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-047.jpg",
+      "image_search_query": "Jackets Printed Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-048",
+      "name": "Sky Blue Printed Short 048",
+      "category": "Men's Fashion",
+      "subcategory": "Shorts",
+      "description": "Printed shorts in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1638,
+      "compare_at_price_inr": 1970,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Navy Blue"
+      ],
+      "stock_quantity": 36,
+      "sku": "MF-048-366",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-048.jpg",
+      "image_search_query": "Shorts Printed Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-049",
+      "name": "Olive Printed Ethnic Wear 049",
+      "category": "Men's Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Printed ethnic wear in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1775,
+      "compare_at_price_inr": 2130,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Olive",
+        "Maroon"
+      ],
+      "stock_quantity": 53,
+      "sku": "MF-049-395",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-049.jpg",
+      "image_search_query": "Ethnic Wear Printed Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-050",
+      "name": "Forest Green Printed Activewear 050",
+      "category": "Men's Fashion",
+      "subcategory": "Activewear",
+      "description": "Printed activewear in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1912,
+      "compare_at_price_inr": 2290,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Grey"
+      ],
+      "stock_quantity": 70,
+      "sku": "MF-050-424",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-050.jpg",
+      "image_search_query": "Activewear Printed Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-051",
+      "name": "Teal Striped Shirt 051",
+      "category": "Men's Fashion",
+      "subcategory": "Shirts",
+      "description": "Striped shirts in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2049,
+      "compare_at_price_inr": 2460,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Teal",
+        "Mustard"
+      ],
+      "stock_quantity": 87,
+      "sku": "MF-051-453",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-051.jpg",
+      "image_search_query": "Shirts Striped Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-052",
+      "name": "Black Striped T-Shirt 052",
+      "category": "Men's Fashion",
+      "subcategory": "T-Shirts",
+      "description": "Striped t-shirts in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2186,
+      "compare_at_price_inr": 2620,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "stock_quantity": 8,
+      "sku": "MF-052-482",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-052.jpg",
+      "image_search_query": "T-Shirts Striped Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-053",
+      "name": "Sky Blue Striped Jean 053",
+      "category": "Men's Fashion",
+      "subcategory": "Jeans",
+      "description": "Striped jeans in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2323,
+      "compare_at_price_inr": 2790,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Sky Blue",
+        "White"
+      ],
+      "stock_quantity": 25,
+      "sku": "MF-053-511",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-053.jpg",
+      "image_search_query": "Jeans Striped Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-054",
+      "name": "Olive Striped Trouser 054",
+      "category": "Men's Fashion",
+      "subcategory": "Trousers",
+      "description": "Striped trousers in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 660,
+      "compare_at_price_inr": 790,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Olive",
+        "Red"
+      ],
+      "stock_quantity": 42,
+      "sku": "MF-054-540",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-054.jpg",
+      "image_search_query": "Trousers Striped Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-055",
+      "name": "Pastel Pink Striped Polo 055",
+      "category": "Men's Fashion",
+      "subcategory": "Polos",
+      "description": "Striped polos in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 797,
+      "compare_at_price_inr": 960,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Beige"
+      ],
+      "stock_quantity": 59,
+      "sku": "MF-055-569",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-055.jpg",
+      "image_search_query": "Polos Striped Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-056",
+      "name": "Lavender Striped Hoodie 056",
+      "category": "Men's Fashion",
+      "subcategory": "Hoodies",
+      "description": "Striped hoodies in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 934,
+      "compare_at_price_inr": 1120,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Lavender",
+        "Forest Green"
+      ],
+      "stock_quantity": 76,
+      "sku": "MF-056-598",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-056.jpg",
+      "image_search_query": "Hoodies Striped Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-057",
+      "name": "Black Striped Jacket 057",
+      "category": "Men's Fashion",
+      "subcategory": "Jackets",
+      "description": "Striped jackets in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1071,
+      "compare_at_price_inr": 1290,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Black",
+        "Teal"
+      ],
+      "stock_quantity": 93,
+      "sku": "MF-057-627",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-057.jpg",
+      "image_search_query": "Jackets Striped Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-058",
+      "name": "Sky Blue Striped Short 058",
+      "category": "Men's Fashion",
+      "subcategory": "Shorts",
+      "description": "Striped shorts in sky blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1208,
+      "compare_at_price_inr": 1450,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Black"
+      ],
+      "stock_quantity": 14,
+      "sku": "MF-058-656",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-058.jpg",
+      "image_search_query": "Shorts Striped Sky Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-059",
+      "name": "Olive Striped Ethnic Wear 059",
+      "category": "Men's Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Striped ethnic wear in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1345,
+      "compare_at_price_inr": 1610,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Olive",
+        "Sky Blue"
+      ],
+      "stock_quantity": 31,
+      "sku": "MF-059-685",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-059.jpg",
+      "image_search_query": "Ethnic Wear Striped Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-060",
+      "name": "Pastel Pink Striped Activewear 060",
+      "category": "Men's Fashion",
+      "subcategory": "Activewear",
+      "description": "Striped activewear in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1482,
+      "compare_at_price_inr": 1780,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Olive"
+      ],
+      "stock_quantity": 48,
+      "sku": "MF-060-714",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-060.jpg",
+      "image_search_query": "Activewear Striped Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-061",
+      "name": "Lavender Solid Shirt 061",
+      "category": "Men's Fashion",
+      "subcategory": "Shirts",
+      "description": "Solid shirts in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1619,
+      "compare_at_price_inr": 1940,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Lavender",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 65,
+      "sku": "MF-061-743",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-061.jpg",
+      "image_search_query": "Shirts Solid Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-062",
+      "name": "Cream Solid T-Shirt 062",
+      "category": "Men's Fashion",
+      "subcategory": "T-Shirts",
+      "description": "Solid t-shirts in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1756,
+      "compare_at_price_inr": 2110,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Cream",
+        "Lavender"
+      ],
+      "stock_quantity": 82,
+      "sku": "MF-062-772",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-062.jpg",
+      "image_search_query": "T-Shirts Solid Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-063",
+      "name": "Navy Blue Solid Jean 063",
+      "category": "Men's Fashion",
+      "subcategory": "Jeans",
+      "description": "Solid jeans in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1893,
+      "compare_at_price_inr": 2270,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Cream"
+      ],
+      "stock_quantity": 99,
+      "sku": "MF-063-801",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-063.jpg",
+      "image_search_query": "Jeans Solid Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-064",
+      "name": "Olive Solid Trouser 064",
+      "category": "Men's Fashion",
+      "subcategory": "Trousers",
+      "description": "Solid trousers in olive; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2030,
+      "compare_at_price_inr": 2440,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Olive",
+        "Navy Blue"
+      ],
+      "stock_quantity": 20,
+      "sku": "MF-064-830",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-064.jpg",
+      "image_search_query": "Trousers Solid Olive clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-065",
+      "name": "Pastel Pink Solid Polo 065",
+      "category": "Men's Fashion",
+      "subcategory": "Polos",
+      "description": "Solid polos in pastel pink; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2167,
+      "compare_at_price_inr": 2600,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Pastel Pink",
+        "Maroon"
+      ],
+      "stock_quantity": 37,
+      "sku": "MF-065-859",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-065.jpg",
+      "image_search_query": "Polos Solid Pastel Pink clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-066",
+      "name": "Lavender Solid Hoodie 066",
+      "category": "Men's Fashion",
+      "subcategory": "Hoodies",
+      "description": "Solid hoodies in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2304,
+      "compare_at_price_inr": 2760,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Lavender",
+        "Grey"
+      ],
+      "stock_quantity": 54,
+      "sku": "MF-066-888",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-066.jpg",
+      "image_search_query": "Hoodies Solid Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-067",
+      "name": "Cream Solid Jacket 067",
+      "category": "Men's Fashion",
+      "subcategory": "Jackets",
+      "description": "Solid jackets in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 641,
+      "compare_at_price_inr": 770,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Cream",
+        "Mustard"
+      ],
+      "stock_quantity": 71,
+      "sku": "MF-067-917",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-067.jpg",
+      "image_search_query": "Jackets Solid Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-068",
+      "name": "Navy Blue Solid Short 068",
+      "category": "Men's Fashion",
+      "subcategory": "Shorts",
+      "description": "Solid shorts in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 778,
+      "compare_at_price_inr": 930,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Brown"
+      ],
+      "stock_quantity": 88,
+      "sku": "MF-068-946",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-068.jpg",
+      "image_search_query": "Shorts Solid Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-069",
+      "name": "Maroon Solid Ethnic Wear 069",
+      "category": "Men's Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Solid ethnic wear in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 915,
+      "compare_at_price_inr": 1100,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Maroon",
+        "White"
+      ],
+      "stock_quantity": 9,
+      "sku": "MF-069-975",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-069.jpg",
+      "image_search_query": "Ethnic Wear Solid Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-070",
+      "name": "Grey Solid Activewear 070",
+      "category": "Men's Fashion",
+      "subcategory": "Activewear",
+      "description": "Solid activewear in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1052,
+      "compare_at_price_inr": 1260,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Grey",
+        "Red"
+      ],
+      "stock_quantity": 26,
+      "sku": "MF-070-007",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-070.jpg",
+      "image_search_query": "Activewear Solid Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-071",
+      "name": "Lavender Textured Shirt 071",
+      "category": "Men's Fashion",
+      "subcategory": "Shirts",
+      "description": "Textured shirts in lavender; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1189,
+      "compare_at_price_inr": 1430,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Lavender",
+        "Beige"
+      ],
+      "stock_quantity": 43,
+      "sku": "MF-071-036",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-071.jpg",
+      "image_search_query": "Shirts Textured Lavender clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-072",
+      "name": "Cream Textured T-Shirt 072",
+      "category": "Men's Fashion",
+      "subcategory": "T-Shirts",
+      "description": "Textured t-shirts in cream; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1326,
+      "compare_at_price_inr": 1590,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Cream",
+        "Forest Green"
+      ],
+      "stock_quantity": 60,
+      "sku": "MF-072-065",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-072.jpg",
+      "image_search_query": "T-Shirts Textured Cream clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-073",
+      "name": "Navy Blue Textured Jean 073",
+      "category": "Men's Fashion",
+      "subcategory": "Jeans",
+      "description": "Textured jeans in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1463,
+      "compare_at_price_inr": 1760,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Teal"
+      ],
+      "stock_quantity": 77,
+      "sku": "MF-073-094",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-073.jpg",
+      "image_search_query": "Jeans Textured Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-074",
+      "name": "Maroon Textured Trouser 074",
+      "category": "Men's Fashion",
+      "subcategory": "Trousers",
+      "description": "Textured trousers in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1600,
+      "compare_at_price_inr": 1920,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Maroon",
+        "Black"
+      ],
+      "stock_quantity": 94,
+      "sku": "MF-074-123",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-074.jpg",
+      "image_search_query": "Trousers Textured Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-075",
+      "name": "Grey Textured Polo 075",
+      "category": "Men's Fashion",
+      "subcategory": "Polos",
+      "description": "Textured polos in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1737,
+      "compare_at_price_inr": 2080,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Grey",
+        "Sky Blue"
+      ],
+      "stock_quantity": 15,
+      "sku": "MF-075-152",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-075.jpg",
+      "image_search_query": "Polos Textured Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-076",
+      "name": "Mustard Textured Hoodie 076",
+      "category": "Men's Fashion",
+      "subcategory": "Hoodies",
+      "description": "Textured hoodies in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1874,
+      "compare_at_price_inr": 2250,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Mustard",
+        "Olive"
+      ],
+      "stock_quantity": 32,
+      "sku": "MF-076-181",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-076.jpg",
+      "image_search_query": "Hoodies Textured Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-077",
+      "name": "Brown Textured Jacket 077",
+      "category": "Men's Fashion",
+      "subcategory": "Jackets",
+      "description": "Textured jackets in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2011,
+      "compare_at_price_inr": 2410,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Brown",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 49,
+      "sku": "MF-077-210",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-077.jpg",
+      "image_search_query": "Jackets Textured Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-078",
+      "name": "Navy Blue Textured Short 078",
+      "category": "Men's Fashion",
+      "subcategory": "Shorts",
+      "description": "Textured shorts in navy blue; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2148,
+      "compare_at_price_inr": 2580,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Navy Blue",
+        "Lavender"
+      ],
+      "stock_quantity": 66,
+      "sku": "MF-078-239",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-078.jpg",
+      "image_search_query": "Shorts Textured Navy Blue clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-079",
+      "name": "Maroon Textured Ethnic Wear 079",
+      "category": "Men's Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Textured ethnic wear in maroon; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2285,
+      "compare_at_price_inr": 2740,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Maroon",
+        "Cream"
+      ],
+      "stock_quantity": 83,
+      "sku": "MF-079-268",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-079.jpg",
+      "image_search_query": "Ethnic Wear Textured Maroon clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-080",
+      "name": "Grey Textured Activewear 080",
+      "category": "Men's Fashion",
+      "subcategory": "Activewear",
+      "description": "Textured activewear in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 622,
+      "compare_at_price_inr": 750,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Grey",
+        "Navy Blue"
+      ],
+      "stock_quantity": 100,
+      "sku": "MF-080-297",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-080.jpg",
+      "image_search_query": "Activewear Textured Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-081",
+      "name": "Mustard Casual Shirt 081",
+      "category": "Men's Fashion",
+      "subcategory": "Shirts",
+      "description": "Casual shirts in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 759,
+      "compare_at_price_inr": 910,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Mustard",
+        "Maroon"
+      ],
+      "stock_quantity": 21,
+      "sku": "MF-081-326",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-081.jpg",
+      "image_search_query": "Shirts Casual Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-082",
+      "name": "Brown Casual T-Shirt 082",
+      "category": "Men's Fashion",
+      "subcategory": "T-Shirts",
+      "description": "Casual t-shirts in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 896,
+      "compare_at_price_inr": 1080,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Brown",
+        "Grey"
+      ],
+      "stock_quantity": 38,
+      "sku": "MF-082-355",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-082.jpg",
+      "image_search_query": "T-Shirts Casual Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-083",
+      "name": "White Casual Jean 083",
+      "category": "Men's Fashion",
+      "subcategory": "Jeans",
+      "description": "Casual jeans in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1033,
+      "compare_at_price_inr": 1240,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "White",
+        "Mustard"
+      ],
+      "stock_quantity": 55,
+      "sku": "MF-083-384",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-083.jpg",
+      "image_search_query": "Jeans Casual White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-084",
+      "name": "Red Casual Trouser 084",
+      "category": "Men's Fashion",
+      "subcategory": "Trousers",
+      "description": "Casual trousers in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1170,
+      "compare_at_price_inr": 1400,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Red",
+        "Brown"
+      ],
+      "stock_quantity": 72,
+      "sku": "MF-084-413",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-084.jpg",
+      "image_search_query": "Trousers Casual Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-085",
+      "name": "Grey Casual Polo 085",
+      "category": "Men's Fashion",
+      "subcategory": "Polos",
+      "description": "Casual polos in grey; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1307,
+      "compare_at_price_inr": 1570,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Grey",
+        "White"
+      ],
+      "stock_quantity": 89,
+      "sku": "MF-085-442",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-085.jpg",
+      "image_search_query": "Polos Casual Grey clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-086",
+      "name": "Mustard Casual Hoodie 086",
+      "category": "Men's Fashion",
+      "subcategory": "Hoodies",
+      "description": "Casual hoodies in mustard; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1444,
+      "compare_at_price_inr": 1730,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Mustard",
+        "Red"
+      ],
+      "stock_quantity": 10,
+      "sku": "MF-086-471",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-086.jpg",
+      "image_search_query": "Hoodies Casual Mustard clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-087",
+      "name": "Brown Casual Jacket 087",
+      "category": "Men's Fashion",
+      "subcategory": "Jackets",
+      "description": "Casual jackets in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1581,
+      "compare_at_price_inr": 1900,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Brown",
+        "Beige"
+      ],
+      "stock_quantity": 27,
+      "sku": "MF-087-500",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-087.jpg",
+      "image_search_query": "Jackets Casual Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-088",
+      "name": "White Casual Short 088",
+      "category": "Men's Fashion",
+      "subcategory": "Shorts",
+      "description": "Casual shorts in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1718,
+      "compare_at_price_inr": 2060,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Forest Green"
+      ],
+      "stock_quantity": 44,
+      "sku": "MF-088-529",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-088.jpg",
+      "image_search_query": "Shorts Casual White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-089",
+      "name": "Red Casual Ethnic Wear 089",
+      "category": "Men's Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Casual ethnic wear in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1855,
+      "compare_at_price_inr": 2230,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Red",
+        "Teal"
+      ],
+      "stock_quantity": 61,
+      "sku": "MF-089-558",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-089.jpg",
+      "image_search_query": "Ethnic Wear Casual Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-090",
+      "name": "Beige Casual Activewear 090",
+      "category": "Men's Fashion",
+      "subcategory": "Activewear",
+      "description": "Casual activewear in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1992,
+      "compare_at_price_inr": 2390,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Beige",
+        "Black"
+      ],
+      "stock_quantity": 78,
+      "sku": "MF-090-587",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-090.jpg",
+      "image_search_query": "Activewear Casual Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-091",
+      "name": "Forest Green Formal Shirt 091",
+      "category": "Men's Fashion",
+      "subcategory": "Shirts",
+      "description": "Formal shirts in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2129,
+      "compare_at_price_inr": 2550,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Sky Blue"
+      ],
+      "stock_quantity": 95,
+      "sku": "MF-091-616",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-091.jpg",
+      "image_search_query": "Shirts Formal Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-092",
+      "name": "Brown Formal T-Shirt 092",
+      "category": "Men's Fashion",
+      "subcategory": "T-Shirts",
+      "description": "Formal t-shirts in brown; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 2266,
+      "compare_at_price_inr": 2720,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Brown",
+        "Olive"
+      ],
+      "stock_quantity": 16,
+      "sku": "MF-092-645",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-092.jpg",
+      "image_search_query": "T-Shirts Formal Brown clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-093",
+      "name": "White Formal Jean 093",
+      "category": "Men's Fashion",
+      "subcategory": "Jeans",
+      "description": "Formal jeans in white; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 603,
+      "compare_at_price_inr": 720,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "White",
+        "Pastel Pink"
+      ],
+      "stock_quantity": 33,
+      "sku": "MF-093-674",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-093.jpg",
+      "image_search_query": "Jeans Formal White clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-094",
+      "name": "Red Formal Trouser 094",
+      "category": "Men's Fashion",
+      "subcategory": "Trousers",
+      "description": "Formal trousers in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 740,
+      "compare_at_price_inr": 890,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Red",
+        "Lavender"
+      ],
+      "stock_quantity": 50,
+      "sku": "MF-094-703",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-094.jpg",
+      "image_search_query": "Trousers Formal Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-095",
+      "name": "Beige Formal Polo 095",
+      "category": "Men's Fashion",
+      "subcategory": "Polos",
+      "description": "Formal polos in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 877,
+      "compare_at_price_inr": 1050,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Beige",
+        "Cream"
+      ],
+      "stock_quantity": 67,
+      "sku": "MF-095-732",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-095.jpg",
+      "image_search_query": "Polos Formal Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-096",
+      "name": "Forest Green Formal Hoodie 096",
+      "category": "Men's Fashion",
+      "subcategory": "Hoodies",
+      "description": "Formal hoodies in forest green; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1014,
+      "compare_at_price_inr": 1220,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Forest Green",
+        "Navy Blue"
+      ],
+      "stock_quantity": 84,
+      "sku": "MF-096-761",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-096.jpg",
+      "image_search_query": "Hoodies Formal Forest Green clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-097",
+      "name": "Teal Formal Jacket 097",
+      "category": "Men's Fashion",
+      "subcategory": "Jackets",
+      "description": "Formal jackets in teal; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1151,
+      "compare_at_price_inr": 1380,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Teal",
+        "Maroon"
+      ],
+      "stock_quantity": 5,
+      "sku": "MF-097-790",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-097.jpg",
+      "image_search_query": "Jackets Formal Teal clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-098",
+      "name": "Black Formal Short 098",
+      "category": "Men's Fashion",
+      "subcategory": "Shorts",
+      "description": "Formal shorts in black; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1288,
+      "compare_at_price_inr": 1550,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "Grey"
+      ],
+      "stock_quantity": 22,
+      "sku": "MF-098-819",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-098.jpg",
+      "image_search_query": "Shorts Formal Black clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-099",
+      "name": "Red Formal Ethnic Wear 099",
+      "category": "Men's Fashion",
+      "subcategory": "Ethnic Wear",
+      "description": "Formal ethnic wear in red; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1425,
+      "compare_at_price_inr": 1710,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Red",
+        "Mustard"
+      ],
+      "stock_quantity": 39,
+      "sku": "MF-099-848",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-099.jpg",
+      "image_search_query": "Ethnic Wear Formal Red clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    },
+    {
+      "product_id": "MF-100",
+      "name": "Beige Formal Activewear 100",
+      "category": "Men's Fashion",
+      "subcategory": "Activewear",
+      "description": "Formal activewear in beige; sample catalog listing. Verify product specifications before publishing.",
+      "price_inr": 1562,
+      "compare_at_price_inr": 1870,
+      "currency": "INR",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Beige",
+        "Brown"
+      ],
+      "stock_quantity": 56,
+      "sku": "MF-100-877",
+      "status": "draft",
+      "image": "../images/mens_fashion/mf-100.jpg",
+      "image_search_query": "Activewear Formal Beige clothing product catalog photo",
+      "image_source_url": null,
+      "image_license": null,
+      "image_attribution": null
+    }
+  ]
+}
